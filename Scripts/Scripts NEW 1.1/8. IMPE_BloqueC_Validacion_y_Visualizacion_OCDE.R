@@ -25,12 +25,6 @@
 #       * Series temporales 1995-2024 de potencias y América Latina (Fig. 8).
 #       * Cuadrante de nivel actual (2024) vs. cambio histórico 1995-2024
 #         (Fig. 9 OCDE: líderes en ascenso, maduros, emergentes, rezagados).
-#
-# Trazabilidad total:
-#   Cada cálculo intermedio y final se guarda simultáneamente en:
-#     - DATA/IMPE_OCDE/BLOQUE_C/PARQUETS/  (.parquet)
-#     - DATA/IMPE_OCDE/BLOQUE_C/RDS/       (.rds)
-#     - DATA/IMPE_OCDE/BLOQUE_C/TABLAS/    (.csv para lectura rápida/tesis)
 # ==============================================================================
 
 library(tidyverse)
@@ -39,7 +33,7 @@ library(arrow)
 # ==============================================================================
 # 0. DIRECTORIOS, INSUMOS DEL BLOQUE A Y DETECCIÓN DE VARIABLES DE CONTROL
 # ==============================================================================
-dir_parquets   <- "DATA/PARQUETS"
+dir_parquets   <- "DATA/WORKENVS"
 dir_bloqueA_pq <- "DATA/IMPE_OCDE/BLOQUE_A/PARQUETS"
 dir_out        <- "DATA/IMPE_OCDE/BLOQUE_C"
 dir_tablas     <- file.path(dir_out, "TABLAS")

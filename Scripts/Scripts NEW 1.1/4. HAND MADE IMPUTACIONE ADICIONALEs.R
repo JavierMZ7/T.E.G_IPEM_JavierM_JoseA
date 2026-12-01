@@ -34,7 +34,7 @@ if (tiene_miceadds) {
           "Instálalo con install.packages('miceadds') para ejecutar 2l.pmm.")
 }
 
-dir_parquets <- "DATA/PARQUETS"
+dir_parquets <- "DATA/WORKENV"
 dir_diag     <- "DATA/DIAGNOSTICOS_MICE"
 dir.create(dir_parquets, recursive = TRUE, showWarnings = FALSE)
 dir.create(dir_diag,     recursive = TRUE, showWarnings = FALSE)

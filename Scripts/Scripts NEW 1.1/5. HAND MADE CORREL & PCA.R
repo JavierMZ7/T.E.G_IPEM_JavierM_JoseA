@@ -34,7 +34,7 @@ if (tiene_plotly)  library(plotly)
 # ==============================================================================
 # 0. DIRECTORIOS Y CATÁLOGO DE MODELOS DISPONIBLES
 # ==============================================================================
-dir_parquets <- "DATA/PARQUETS"
+dir_parquets <- "DATA/WORKENV"
 dir_out      <- "DATA/ANALISIS_PCA_CORR"
 dir_corr_pq  <- file.path(dir_out, "CORRELACIONES_PARQUET")
 dir_tablas   <- file.path(dir_out, "TABLAS_PCA")

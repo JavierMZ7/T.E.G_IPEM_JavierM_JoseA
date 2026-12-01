@@ -22,12 +22,6 @@
 #      clusters Ward y K-means, transición 1995-2024, cuadrante OCDE y residuos PIB).
 #   5. Exportación del libro Excel definitivo formateado con openxlsx listo para
 #      el Capítulo IV de la TEG: IMPE_Resultados_Definitivos_Capitulo4_TEG.xlsx
-#
-# Trazabilidad total:
-#   Cada cálculo intermedio y final se guarda simultáneamente en:
-#     - DATA/IMPE_OCDE/BLOQUE_D/PARQUETS/  (.parquet)
-#     - DATA/IMPE_OCDE/BLOQUE_D/RDS/       (.rds)
-#     - DATA/IMPE_OCDE/BLOQUE_D/TABLAS/    (.csv)
 # ==============================================================================
 
 library(tidyverse)

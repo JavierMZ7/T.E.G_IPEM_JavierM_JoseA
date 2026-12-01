@@ -6,7 +6,7 @@ library(lattice)
 # SCRIPT DE DIAGNÓSTICOS COMPARATIVOS DE VAN BUUREN (PMM vs BAYES vs RF)
 # Lee directamente los objetos *_mids.rds ya guardados sin volver a correr MICE.
 # ==============================================================================
-dir_parquets <- "DATA/PARQUETS"
+dir_parquets <- "DATA/WORKENV"
 dir_diag     <- "DATA/DIAGNOSTICOS_MICE"
 dir.create(dir_diag, recursive = TRUE, showWarnings = FALSE)
 

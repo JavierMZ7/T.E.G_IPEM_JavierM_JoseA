@@ -5,7 +5,7 @@ library(zoo)
 library(mice)
 
 
-df_raw <- arrow::read_parquet("DATA/PARQUETS/panel_data_parquet_RAW") %>%
+df_raw <- arrow::read_parquet("DATA/WORKENV/panel_data_parquet_RAW") %>%
   arrange(iso3c, year)
 
 no_agg_wb <- countrycode::codelist$iso3c[!is.na(countrycode::codelist$iso3c)]
@@ -14,7 +14,7 @@ df_dep <- df_raw %>%
   filter(year >= 1995 & year <= 2024) %>%
   filter(!is.na(iso3c) & iso3c %in% no_agg_wb)
 
-arrow::write_parquet(df_dep, "DATA/PARQUETS/panel_data_1995-2024_country")
+arrow::write_parquet(df_dep, "DATA/WORKENV/panel_data_1995-2024_country")
 
 # Identificadores y variables de control (detecta prefijos ctrl_ y crtl_)
 # Estas columnas NO se imputan, NO son predictores en MICE y NO entran en log1p
@@ -38,7 +38,7 @@ paises_ok <- df_dep %>%
 df_dep25 <- df_dep %>%
   filter(iso3c %in% paises_ok)
 
-arrow::write_parquet(df_dep25, "DATA/PARQUETS/panel_1995-2024_paises_depurados_25_na")
+arrow::write_parquet(df_dep25, "DATA/WORKENV/panel_1995-2024_paises_depurados_25_na")
 
 # Interpolación lineal respetando el eje temporal (x = year), sin tocar IDs ni ctrl
 df_int_25 <- df_dep25 %>%
@@ -49,7 +49,7 @@ df_int_25 <- df_dep25 %>%
   )) %>%
   ungroup()
 
-arrow::write_parquet(df_int_25, "DATA/PARQUETS/paises_dep_25_interp_3ano")
+arrow::write_parquet(df_int_25, "DATA/WORKENV/paises_dep_25_interp_3ano")
 
 df_int <- df_dep %>%
   group_by(iso3c) %>%
@@ -59,7 +59,7 @@ df_int <- df_dep %>%
   )) %>%
   ungroup()
 
-arrow::write_parquet(df_int, "DATA/PARQUETS/panel_data_1995-2024_interp_3ano")
+arrow::write_parquet(df_int, "DATA/WORKENV/panel_data_1995-2024_interp_3ano")
 # Se usa sign(x) * log1p(abs(x)): es idéntico a log1p(x) para x >= 0 y maneja
 # de forma segura los valores negativos (ej. fin_regalias_rec, fin_exp_serv_fin_seg).
 vars_log <- c(
@@ -87,7 +87,7 @@ for (v in vars_log_comp) {
   }
   df_int_log[[v]] <- sign(x) * log1p(abs(x))
 }
-arrow::write_parquet(df_int_log, "DATA/PARQUETS/panel_data_1995-2024_interp_3ano_log.parquet")
+arrow::write_parquet(df_int_log, "DATA/WORKENV/panel_data_1995-2024_interp_3ano_log.parquet")
 
 # Panel depurado 25% en log
 df_int_25_log <- df_int_25
@@ -101,7 +101,7 @@ for (v in vars_log_25) {
   }
   df_int_25_log[[v]] <- sign(x) * log1p(abs(x))
 }
-arrow::write_parquet(df_int_25_log, "DATA/PARQUETS/paises_dep_25_interp_3ano_log.parquet")
+arrow::write_parquet(df_int_25_log, "DATA/WORKENV/paises_dep_25_interp_3ano_log.parquet")
 
 # ==============================================================================
 # 3. CONFIGURACIÓN DE MICE (SIN ESTANDARIZAR, SOLO SOBRE DATOS EN LOG)
@@ -160,9 +160,9 @@ for (nombre_base in names(bases_entrada)) {
   
   for (imp_nom in names(metodos_mice)) {
     
-    ruta_imp     <- file.path("DATA/PARQUETS", paste0(prefijo, "_", imp_nom, ".parquet"))
-    ruta_imp_log <- file.path("DATA/PARQUETS", paste0(prefijo, "_", imp_nom, "_log.parquet"))
-    ruta_mids    <- file.path("DATA/PARQUETS", paste0(prefijo, "_", imp_nom, "_mids.rds"))
+    ruta_imp     <- file.path("DATA/WORKENV", paste0(prefijo, "_", imp_nom, ".parquet"))
+    ruta_imp_log <- file.path("DATA/WORKENV", paste0(prefijo, "_", imp_nom, "_log.parquet"))
+    ruta_mids    <- file.path("DATA/WORKENV", paste0(prefijo, "_", imp_nom, "_mids.rds"))
     
     cat("\n>>> Corriendo MICE [", nombre_base, "|", imp_nom, "] (m =", num_imp, ", maxit =", imp_iter, ")...\n")
     

@@ -25,12 +25,6 @@
 #   4. Métrica oficial OCDE de cambio promedio de rango (R_S, ec. 38, p. 118),
 #      correlaciones de Spearman/Pearson y bandas de incertidumbre p05-p95 por
 #      país (Figura 24 del manual OCDE 2008, p. 130).
-#
-# Trazabilidad total:
-#   Cada cálculo intermedio y final se guarda simultáneamente en:
-#     - DATA/IMPE_OCDE/BLOQUE_B/PARQUETS/  (.parquet)
-#     - DATA/IMPE_OCDE/BLOQUE_B/RDS/       (.rds)
-#     - DATA/IMPE_OCDE/BLOQUE_B/TABLAS/    (.csv para lectura rápida/tesis)
 # ==============================================================================
 
 library(tidyverse)
@@ -39,7 +33,7 @@ library(arrow)
 # ==============================================================================
 # 0. DIRECTORIOS, INSUMOS DEL BLOQUE A Y DEFINICIÓN DE VARIABLES
 # ==============================================================================
-dir_bloqueA_pq <- "DATA/IMPE_OCDE/BLOQUE_A/PARQUETS"
+dir_bloqueA_pq <- "DATA/WORKENV"
 dir_out        <- "DATA/IMPE_OCDE/BLOQUE_B"
 dir_tablas     <- file.path(dir_out, "TABLAS")
 dir_pq_out     <- file.path(dir_out, "PARQUETS")

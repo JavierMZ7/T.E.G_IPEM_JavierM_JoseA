@@ -25,12 +25,6 @@
 #   - Combinación MICE (Van Buuren 2012 / OCDE 2008 §3.5): el IMPE se calcula
 #     por separado en cada imputación (.imp = 1..25) y se combina al final
 #     mediante Reglas de Rubin (media, varianza entre imputaciones, EE e IC 95%).
-#
-# Trazabilidad total:
-#   Cada transformación y cálculo intermedio/final se guarda simultáneamente en:
-#     - DATA/IMPE_OCDE/BLOQUE_A/PARQUETS/  (.parquet)
-#     - DATA/IMPE_OCDE/BLOQUE_A/RDS/       (.rds)
-#     - DATA/IMPE_OCDE/BLOQUE_A/TABLAS/    (.csv para lectura rápida/tesis)
 # ==============================================================================
 
 library(tidyverse)
@@ -40,8 +34,8 @@ library(mice)
 # ==============================================================================
 # 0. DIRECTORIOS, MODELOS Y DEFINICIÓN DE DIMENSIONES
 # ==============================================================================
-dir_parquets_dep_25  <- "DATA/PARQUETS/PARQUETS_DEP_25_NAS/INTERPOLADO3ANOS/MICE"
-dir_parquets_completos <- "DATA/PARQUETS/PARQUETS_PAISES_COPLETOS/INTERPOLADO_3_ANOS/MICE"
+dir_parquets_dep_25  <- "DATA/WORKENV"
+dir_parquets_completos <- "DATA/WORKENV"
 dir_out      <- "DATA/IMPE_OCDE/BLOQUE_A"
 dir_tablas   <- file.path(dir_out, "TABLAS")
 dir_pq_out   <- file.path(dir_out, "PARQUETS")
