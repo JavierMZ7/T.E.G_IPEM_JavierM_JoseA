@@ -3,7 +3,7 @@
 
 df_auditoria_log <- panel_proc
 
-df_audi_z <- df_auditoria_log %>%
+df_audi_z  <- df_auditoria_log %>%
   mutate(across(all_of(vars_base16), ~ {
     mu <- mean(.x, na.rm = TRUE)
     sd_val <- sd(.x, na.rm = TRUE)

@@ -1,0 +1,13 @@
+"periodo","prueba","n_obs","cor_pearson","p_val_pearson","cor_spearman","p_val_spearman","r2_ols"
+"2024","IMPE vs. log(PIB nominal)",75,0.7285,1.29e-13,0.739,0,0.5307
+"2024","IMPE vs. PIB nominal (niveles)",75,0.4318,0.000109,0.739,0,0.1865
+"2024","IMPE vs. ECI Rank (completo)",73,-0.7773,6.21e-16,-0.7799,0,0.6041
+"2024","IMPE_sin_ECI vs. ECI Rank (sin doble conteo OCDE)",73,-0.743,5.22e-14,-0.7476,0,0.5521
+"2023","IMPE vs. log(PIB nominal)",75,0.7347,6.24e-14,0.742,0,0.5398
+"2023","IMPE vs. PIB nominal (niveles)",75,0.4334,0.000103,0.742,0,0.1878
+"2023","IMPE vs. ECI Rank (completo)",73,-0.7996,2.21e-17,-0.7987,0,0.6394
+"2023","IMPE_sin_ECI vs. ECI Rank (sin doble conteo OCDE)",73,-0.7676,2.34e-15,-0.7702,0,0.5892
+"1995-2024","IMPE vs. log(PIB nominal)",2250,0.7536,0,0.7569,0,0.5679
+"1995-2024","IMPE vs. PIB nominal (niveles)",2250,0.4298,7.43e-102,0.7569,0,0.1848
+"1995-2024","IMPE vs. ECI Rank (completo)",2185,-0.7842,0,-0.8033,0,0.615
+"1995-2024","IMPE_sin_ECI vs. ECI Rank (sin doble conteo OCDE)",2185,-0.7569,0,-0.776,0,0.573

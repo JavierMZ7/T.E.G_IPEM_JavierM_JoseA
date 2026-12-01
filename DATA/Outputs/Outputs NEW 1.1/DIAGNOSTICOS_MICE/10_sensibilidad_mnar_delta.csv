@@ -1,0 +1,4 @@
+"delta_pct","cor_spearman","cor_pearson_score","cambio_rango_med","cambio_rango_max"
+"0%",1,1,0,0
+"-10%",0.99997,1,0,1
+"-20%",0.99989,1,0,1

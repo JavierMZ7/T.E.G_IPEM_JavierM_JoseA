@@ -1,0 +1,5 @@
+"indice","beta_convergencia","error_estandar","p_valor","r2","velocidad_pct_ano","hay_convergencia"
+"IMPE",-0.00863,0.00122,8.056e-10,0.4058,0.863,TRUE
+"Productiva",-0.00795,0.0015,1.23e-06,0.2771,0.795,TRUE
+"Financiera",-0.01126,0.00229,5.417e-06,0.2482,1.126,TRUE
+"Tecnologica",-0.01073,0.00093,3.343e-18,0.6477,1.073,TRUE

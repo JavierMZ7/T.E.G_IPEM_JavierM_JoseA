@@ -3,7 +3,6 @@
 # SCRIPT MAESTRO CONSOLIDADO Y AUDITABLE (20 ÍNDICES: 4 FAMILIAS x 5 MÉTODOS)
 # ==============================================================================
 # Autor(es): Javier Morros & Jose A. (Escuela de Economía - UCV)
-# Revisión metodológica: Prof. Goncalves
 #
 # MEJORAS CLAVE RESPECTO A LA VERSIÓN ANTERIOR:
 #   1. PCA con base::eigen(R) y stats::prcomp() (R base):
@@ -42,19 +41,6 @@ MAXIT_MICE            <- 10     # Iteraciones por cadena en MICE
 MIN_COB_FILA          <- 0.50   # Mínimo 50% de variables no-NA para puntuar una fila en Raw/Interp
 SEMILLA               <- 2026
 
-# ------------------------------------------------------------------------------
-# 1. INSTALACIÓN Y CARGA DE PAQUETES (CON JUSTIFICACIÓN)
-# ------------------------------------------------------------------------------
-# - dplyr / tidyr / tibble : Manipulación ordenada de paneles de datos.
-# - readr                  : Lectura rápida de archivos CSV.
-# - arrow                  : Lectura/escritura en formato Apache Parquet (ligero y veloz).
-# - countrycode            : Filtra agregados regionales del Banco Mundial (WLD, EUU, etc.).
-# - zoo                    : Interpolación lineal estricta con na.approx(..., maxgap = 3).
-# - mice / ranger          : Imputación múltiple (PMM, Bayesiana 'norm' y Random Forest 'rf').
-# - psych                  : Solo para estadísticos de fiabilidad (Alfa de Cronbach, KMO, Bartlett).
-#                            NOTA: El PCA se calcula con R base (eigen y prcomp), NO con psych.
-# - Matrix                 : Provee nearPD() para proyectar matrices pairwise si tienen autovalor <= 0.
-# - openxlsx               : Exportación a Excel (.xlsx) con formato condicional y sin Java.
 
 paquetes_necesarios <- c(
   "dplyr", "tidyr", "tibble", "readr", "arrow", "countrycode",

@@ -44,29 +44,47 @@ wb_data = WDI(
 
 stringsAsfactors = FALSE
 
-eci_data <- read.csv("eci.csv") %>%
+eci_data <- read.csv("DATA/RAW/eci.csv") %>%
   select(iso3c = country_iso3_code, year, prod_eci = eci_hs92, crtl_eci_rank = eci_rank_hs92)
 
 
-unctad_export_data <- read.csv("UNCTAD_DE_DIG_SERVTRADE_ANN_EXP.csv", stringsAsFactors = FALSE) %>%
+unctad_export_data <- read.csv("DATA/RAW/UNCTAD_DE_DIG_SERVTRADE_ANN_EXP.csv", stringsAsFactors = FALSE) %>%
   select(iso3c = REF_AREA, year = TIME_PERIOD, tech_exp_serv_dig = OBS_VALUE) %>%
   mutate(year = as.numeric(year), tech_exp_serv_dig = as.numeric(tech_exp_serv_dig))
 
-unctad_import_data <- read.csv("UNCTAD_DE_DIG_SERVTRADE_ANN_IMP.csv", stringsAsFactors = FALSE) %>%
+unctad_import_data <- read.csv("DATA/RAW/UNCTAD_DE_DIG_SERVTRADE_ANN_IMP.csv", stringsAsFactors = FALSE) %>%
   select(iso3c = REF_AREA, year = TIME_PERIOD, tech_imp_serv_dig = OBS_VALUE) %>%
   mutate(year = as.numeric(year), tech_imp_serv_dig = as.numeric(tech_imp_serv_dig))
 
 
-wipo_data <- read.csv("P.csv") %>%
+wipo_data <- read.csv("DATA/RAW/WIPO_ICT_PAT_PUB_TOT.csv") %>%
   select(iso3c = REF_AREA, year = TIME_PERIOD, tech_patentes_tic = OBS_VALUE) %>%
   mutate(year = as.numeric(year), tech_patentes_tic = as.numeric(tech_patentes_tic))
 
 
-tech_manf_panel <- read_excel("API_NV.MNF.TECH.ZS.UN_DS2_es_excel_v2_94833.xls", sheet = "Data", skip = 3) %>%
+tech_manf_panel <- read_excel("DATA/RAW/API_NV.MNF.TECH.ZS.UN_DS2_es_excel_v2_94833.xls", sheet = "Data", skip = 3) %>%
   rename(iso3c = `Country Code`) %>%
   pivot_longer(cols = matches("^[12][0-9]{3}"), names_to = "year", values_to = "tech_mnf_val_added") %>%
   mutate(year = as.numeric(year)) %>%
   select(iso3c, year, tech_mnf_val_added)
+
+fin_exp_serv_fin_seg <- read_excel("DATA/RAW/API_TX.VAL.INSF.ZS.WT_DS2_es_excel_v2_90417.xls", sheet = "Data", skip = 3) %>%
+  rename(iso3c = `Country Code`) %>%
+  pivot_longer(cols = matches("^[12][0-9]{3}"), names_to = "year", values_to = "fin_exp_serv_fin_seg") %>%
+  mutate(year = as.numeric(year)) %>%
+  select(iso3c, year, fin_exp_serv_fin_seg)
+
+pord_exp_fuel <- read_excel("DATA/RAW/API_TX.VAL.FUEL.ZS.UN_DS2_es_excel_v2_57112.xls", sheet = "Data", skip = 3) %>%
+  rename(iso3c = `Country Code`) %>%
+  pivot_longer(cols = matches("^[12][0-9]{3}"), names_to = "year", values_to = "pord_exp_fuel") %>%
+  mutate(year = as.numeric(year)) %>%
+  select(iso3c, year, pord_exp_fuel)
+
+pord_exp_food <- read_excel("DATA/RAW/API_TX.VAL.FOOD.ZS.UN_DS2_es_excel_v2_90044.xls", sheet = "Data", skip = 3) %>%
+  rename(iso3c = `Country Code`) %>%
+  pivot_longer(cols = matches("^[12][0-9]{3}"), names_to = "year", values_to = "pord_exp_food") %>%
+  mutate(year = as.numeric(year)) %>%
+  select(iso3c, year, pord_exp_food)
 
 
 # 5. UNIÓN EN UNA SOLA TABLA MAESTRA
@@ -76,10 +94,13 @@ panel_data <- wb_data %>%
   left_join(unctad_import_data, by = c("iso3c", "year")) %>%
   left_join(wipo_data, by = c("iso3c", "year")) %>%
   left_join(tech_manf_panel, by = c("iso3c", "year")) %>%
+  left_join(fin_exp_serv_fin_seg, by = c("iso3c", "year")) %>%
+  left_join(pord_exp_fuel, by = c("iso3c", "year")) %>%
+  left_join(pord_exp_food, by = c("iso3c", "year")) %>%
   arrange(iso3c, year)
 
 # 6. GUARDAR Y REVISAR EL RESULTADO
-write.csv(panel_data, "panel_data_consolidado.csv", row.names = FALSE)
+write.csv(panel_data, "panel_data_consolidado_RAW.csv", row.names = FALSE)
 
-arrow::write_parquet(panel_data, sink = "panel_data_parquet") 
+arrow::write_parquet(panel_data, sink = "panel_data_parquet_RAW") 
 

@@ -1,0 +1,2251 @@
+"escenario","periodo","iso3c","country","score_rubin","rango"
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","ARG","Argentina",34.7687072357727,53
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","AUS","Australia",54.0989088408885,18
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","AUT","Austria",52.933425603249,20
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","BEL","Belgium",56.2016092514525,17
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","BGR","Bulgaria",40.1699477551397,46
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","BLR","Belarus",33.751710625824,55
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","BOL","Bolivia",19.9397244959038,74
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","BRA","Brazil",45.6652563612246,31
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","CAN","Canada",61.2904286842426,10
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","CHE","Switzerland",72.224732799873,1
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","CHL","Chile",38.8469663315394,47
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","CHN","China",65.7248358986052,6
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","COL","Colombia",33.1694107374864,57
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","CRI","Costa Rica",30.2544449711619,62
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","CYP","Cyprus",47.5421849476893,29
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","CZE","Czechia",47.6352093300338,28
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","DEU","Germany",62.4284717352258,8
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","DNK","Denmark",56.7456428144761,16
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","EGY","Egypt, Arab Rep.",31.3857637785337,60
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","ESP","Spain",49.7949466050734,26
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","EST","Estonia",42.6915020347468,38
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","FIN","Finland",54.0060476382121,19
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","FRA","France",59.7512272764618,13
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","GBR","United Kingdom",62.2071353975119,9
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","GEO","Georgia",31.1053404291368,61
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","GRC","Greece",38.5643310740481,48
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","GTM","Guatemala",27.1137230033038,67
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","HKG","Hong Kong SAR, China",60.4861973040647,11
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","HRV","Croatia",36.1290124832287,51
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","HUN","Hungary",42.7938363736782,37
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","IDN","Indonesia",41.400522173442,44
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","IND","India",52.0799670462183,22
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","IRL","Ireland",60.3712659578873,12
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","ISR","Israel",50.0900158020765,24
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","ITA","Italy",52.4715423261828,21
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","JPN","Japan",70.0852536024814,3
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","KAZ","Kazakhstan",37.359534953006,49
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","KEN","Kenya",24.888100621747,69
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","KOR","Korea, Rep.",69.5086685588083,4
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","KWT","Kuwait",45.9733997144498,30
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","LKA","Sri Lanka",24.4502890591601,71
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","LTU","Lithuania",40.6675791090648,45
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","LUX","Luxembourg",49.4219469228001,27
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","LVA","Latvia",34.9734885862784,52
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","MAR","Morocco",31.6168279687848,59
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","MDA","Moldova",24.0696283570233,72
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","MDG","Madagascar",14.1320731625108,75
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","MEX","Mexico",42.0876076907068,40
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","MKD","North Macedonia",29.7396850815005,63
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","MLT","Malta",42.3232776722613,39
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","MUS","Mauritius",26.3028628749479,68
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","MYS","Malaysia",51.7937239086161,23
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","NLD","Netherlands",58.5111685961303,14
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","NOR","Norway",57.400844199132,15
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","NZL","New Zealand",45.0459599722498,34
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","PAK","Pakistan",24.4683507230054,70
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","PAN","Panama",29.5046006278031,64
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","PER","Peru",27.8334898510776,66
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","PHL","Philippines",34.7028591070764,54
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","POL","Poland",45.0680299875516,33
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","PRT","Portugal",41.5698588947802,42
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","ROU","Romania",37.3193898959379,50
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","RUS","Russian Federation",45.365020760964,32
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","SGP","Singapore",67.2040244576692,5
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","SLV","El Salvador",23.5468082773148,73
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","SVK","Slovak Republic",41.6971782467239,41
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","SVN","Slovenia",41.4948094605938,43
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","SWE","Sweden",62.9449490512384,7
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","THA","Thailand",49.9423683894055,25
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","TUN","Tunisia",28.2905232862758,65
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","TUR","Turkiye",44.8241156121143,35
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","UKR","Ukraine",33.4463923826426,56
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","URY","Uruguay",32.3548032564163,58
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","USA","United States",70.9978926046404,2
+"E01_Base_2lpmm_MM_Varimax_Geom","2023","ZAF","South Africa",43.3286255746392,36
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","ARG","Argentina",36.0353339456843,52
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","AUS","Australia",54.096049639887,18
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","AUT","Austria",51.7890381541881,23
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","BEL","Belgium",55.4853389191349,17
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","BGR","Bulgaria",41.4061929913942,42
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","BLR","Belarus",34.4587385710095,55
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","BOL","Bolivia",22.5487345830132,74
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","BRA","Brazil",45.8536408137363,32
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","CAN","Canada",61.1173809923307,9
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","CHE","Switzerland",70.0892275666038,2
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","CHL","Chile",38.0584866354144,49
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","CHN","China",63.5576628735836,6
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","COL","Colombia",33.0368813307758,58
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","CRI","Costa Rica",31.0260534224046,61
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","CYP","Cyprus",47.3420120621103,29
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","CZE","Czechia",47.3099178089096,30
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","DEU","Germany",61.4865845307636,8
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","DNK","Denmark",57.0871766270983,15
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","EGY","Egypt, Arab Rep.",28.213272972081,65
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","ESP","Spain",49.7225333476086,26
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","EST","Estonia",40.4989059410082,45
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","FIN","Finland",53.00706741905,19
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","FRA","France",58.2326064087878,13
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","GBR","United Kingdom",59.7383552109973,10
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","GEO","Georgia",32.3593073522119,60
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","GRC","Greece",38.0776802293886,48
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","GTM","Guatemala",28.0167255457446,66
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","HKG","Hong Kong SAR, China",59.5991460348216,12
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","HRV","Croatia",36.6453303054695,51
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","HUN","Hungary",42.4801725327731,38
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","IDN","Indonesia",40.7756033724553,44
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","IND","India",52.3973960293689,20
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","IRL","Ireland",59.6433777580185,11
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","ISR","Israel",50.4753541903421,25
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","ITA","Italy",51.8014615339657,22
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","JPN","Japan",69.1988593219091,3
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","KAZ","Kazakhstan",38.593788553406,47
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","KEN","Kenya",25.6505795179009,70
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","KOR","Korea, Rep.",67.8101911703147,4
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","KWT","Kuwait",46.2930600671763,31
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","LKA","Sri Lanka",24.4226404676634,72
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","LTU","Lithuania",39.7572384576669,46
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","LUX","Luxembourg",52.3289986777221,21
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","LVA","Latvia",34.5017339152521,54
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","MAR","Morocco",32.5008570351868,59
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","MDA","Moldova",23.8966076930775,73
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","MDG","Madagascar",15.0099705588339,75
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","MEX","Mexico",43.2458872655611,35
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","MKD","North Macedonia",29.152180908923,63
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","MLT","Malta",43.2196843393351,36
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","MUS","Mauritius",27.2703887219108,68
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","MYS","Malaysia",50.9968090868252,24
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","NLD","Netherlands",57.4259947437577,14
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","NOR","Norway",56.5095626064586,16
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","NZL","New Zealand",43.0700417337226,37
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","PAK","Pakistan",25.7518694952298,69
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","PAN","Panama",29.4235129973649,62
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","PER","Peru",28.0111844802595,67
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","PHL","Philippines",35.2978936385025,53
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","POL","Poland",43.9872296197902,33
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","PRT","Portugal",41.0983645718121,43
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","ROU","Romania",37.3263327872082,50
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","RUS","Russian Federation",47.7356210893453,28
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","SGP","Singapore",65.9476996502982,5
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","SLV","El Salvador",25.3470171025543,71
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","SVK","Slovak Republic",42.1968981472592,40
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","SVN","Slovenia",41.4858539769695,41
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","SWE","Sweden",61.7524214424815,7
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","THA","Thailand",47.903701563536,27
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","TUN","Tunisia",28.6004756453478,64
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","TUR","Turkiye",42.3416653161195,39
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","UKR","Ukraine",33.8007292431947,56
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","URY","Uruguay",33.4533392177869,57
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","USA","United States",70.4234763383345,1
+"E01_Base_2lpmm_MM_Varimax_Geom","2024","ZAF","South Africa",43.3170261389719,34
+"E02_2lpmm_MM_Varimax_Lin","2023","ARG","Argentina",36.3183169580184,54
+"E02_2lpmm_MM_Varimax_Lin","2023","AUS","Australia",54.2548823632062,21
+"E02_2lpmm_MM_Varimax_Lin","2023","AUT","Austria",54.3327438713696,20
+"E02_2lpmm_MM_Varimax_Lin","2023","BEL","Belgium",57.5793480351468,16
+"E02_2lpmm_MM_Varimax_Lin","2023","BGR","Bulgaria",40.9007585342974,46
+"E02_2lpmm_MM_Varimax_Lin","2023","BLR","Belarus",37.3375414136044,52
+"E02_2lpmm_MM_Varimax_Lin","2023","BOL","Bolivia",20.7602184666239,74
+"E02_2lpmm_MM_Varimax_Lin","2023","BRA","Brazil",46.1388581287865,34
+"E02_2lpmm_MM_Varimax_Lin","2023","CAN","Canada",61.6166041003125,12
+"E02_2lpmm_MM_Varimax_Lin","2023","CHE","Switzerland",72.6019055586013,1
+"E02_2lpmm_MM_Varimax_Lin","2023","CHL","Chile",39.1847962781357,50
+"E02_2lpmm_MM_Varimax_Lin","2023","CHN","China",66.3976345508228,6
+"E02_2lpmm_MM_Varimax_Lin","2023","COL","Colombia",34.2767304615282,57
+"E02_2lpmm_MM_Varimax_Lin","2023","CRI","Costa Rica",31.2063302958839,61
+"E02_2lpmm_MM_Varimax_Lin","2023","CYP","Cyprus",47.6954406575619,29
+"E02_2lpmm_MM_Varimax_Lin","2023","CZE","Czechia",49.7207253259421,28
+"E02_2lpmm_MM_Varimax_Lin","2023","DEU","Germany",63.4735227561087,8
+"E02_2lpmm_MM_Varimax_Lin","2023","DNK","Denmark",57.1764686297598,17
+"E02_2lpmm_MM_Varimax_Lin","2023","EGY","Egypt, Arab Rep.",32.1430347120449,60
+"E02_2lpmm_MM_Varimax_Lin","2023","ESP","Spain",50.4007933205211,25
+"E02_2lpmm_MM_Varimax_Lin","2023","EST","Estonia",43.6958933527058,38
+"E02_2lpmm_MM_Varimax_Lin","2023","FIN","Finland",55.9053803041861,18
+"E02_2lpmm_MM_Varimax_Lin","2023","FRA","France",60.4749411371534,13
+"E02_2lpmm_MM_Varimax_Lin","2023","GBR","United Kingdom",63.1567535419665,9
+"E02_2lpmm_MM_Varimax_Lin","2023","GEO","Georgia",31.1771307408266,62
+"E02_2lpmm_MM_Varimax_Lin","2023","GRC","Greece",39.4672577903511,48
+"E02_2lpmm_MM_Varimax_Lin","2023","GTM","Guatemala",27.2790719179829,67
+"E02_2lpmm_MM_Varimax_Lin","2023","HKG","Hong Kong SAR, China",63.1489011113948,10
+"E02_2lpmm_MM_Varimax_Lin","2023","HRV","Croatia",37.3744965880068,51
+"E02_2lpmm_MM_Varimax_Lin","2023","HUN","Hungary",44.8290174063792,36
+"E02_2lpmm_MM_Varimax_Lin","2023","IDN","Indonesia",42.0155741360538,44
+"E02_2lpmm_MM_Varimax_Lin","2023","IND","India",53.8843643756943,22
+"E02_2lpmm_MM_Varimax_Lin","2023","IRL","Ireland",63.1192692650326,11
+"E02_2lpmm_MM_Varimax_Lin","2023","ISR","Israel",54.6128634627732,19
+"E02_2lpmm_MM_Varimax_Lin","2023","ITA","Italy",53.0323766485931,23
+"E02_2lpmm_MM_Varimax_Lin","2023","JPN","Japan",70.4844886866225,3
+"E02_2lpmm_MM_Varimax_Lin","2023","KAZ","Kazakhstan",39.3483193518742,49
+"E02_2lpmm_MM_Varimax_Lin","2023","KEN","Kenya",25.4101534515565,71
+"E02_2lpmm_MM_Varimax_Lin","2023","KOR","Korea, Rep.",69.9129653824671,4
+"E02_2lpmm_MM_Varimax_Lin","2023","KWT","Kuwait",46.2333694729679,32
+"E02_2lpmm_MM_Varimax_Lin","2023","LKA","Sri Lanka",25.0277941200332,72
+"E02_2lpmm_MM_Varimax_Lin","2023","LTU","Lithuania",41.7164001380195,45
+"E02_2lpmm_MM_Varimax_Lin","2023","LUX","Luxembourg",49.9801655539591,27
+"E02_2lpmm_MM_Varimax_Lin","2023","LVA","Latvia",36.3743931908804,53
+"E02_2lpmm_MM_Varimax_Lin","2023","MAR","Morocco",32.2021268664476,59
+"E02_2lpmm_MM_Varimax_Lin","2023","MDA","Moldova",25.4240784844259,70
+"E02_2lpmm_MM_Varimax_Lin","2023","MDG","Madagascar",14.7643217440833,75
+"E02_2lpmm_MM_Varimax_Lin","2023","MEX","Mexico",42.660104132263,41
+"E02_2lpmm_MM_Varimax_Lin","2023","MKD","North Macedonia",30.5528745260458,63
+"E02_2lpmm_MM_Varimax_Lin","2023","MLT","Malta",42.5272201227099,42
+"E02_2lpmm_MM_Varimax_Lin","2023","MUS","Mauritius",26.7609671667646,68
+"E02_2lpmm_MM_Varimax_Lin","2023","MYS","Malaysia",52.0623089103819,24
+"E02_2lpmm_MM_Varimax_Lin","2023","NLD","Netherlands",59.4804759213164,14
+"E02_2lpmm_MM_Varimax_Lin","2023","NOR","Norway",57.7108353214278,15
+"E02_2lpmm_MM_Varimax_Lin","2023","NZL","New Zealand",45.09451027995,35
+"E02_2lpmm_MM_Varimax_Lin","2023","PAK","Pakistan",26.2591562064892,69
+"E02_2lpmm_MM_Varimax_Lin","2023","PAN","Panama",30.1395501107202,64
+"E02_2lpmm_MM_Varimax_Lin","2023","PER","Peru",27.9136001284272,66
+"E02_2lpmm_MM_Varimax_Lin","2023","PHL","Philippines",36.1959149638342,55
+"E02_2lpmm_MM_Varimax_Lin","2023","POL","Poland",47.1147303643416,31
+"E02_2lpmm_MM_Varimax_Lin","2023","PRT","Portugal",42.442689373977,43
+"E02_2lpmm_MM_Varimax_Lin","2023","ROU","Romania",40.7280921840186,47
+"E02_2lpmm_MM_Varimax_Lin","2023","RUS","Russian Federation",47.1483879212379,30
+"E02_2lpmm_MM_Varimax_Lin","2023","SGP","Singapore",67.4662799527348,5
+"E02_2lpmm_MM_Varimax_Lin","2023","SLV","El Salvador",24.0747489312831,73
+"E02_2lpmm_MM_Varimax_Lin","2023","SVK","Slovak Republic",42.7860369648524,40
+"E02_2lpmm_MM_Varimax_Lin","2023","SVN","Slovenia",43.3121003052503,39
+"E02_2lpmm_MM_Varimax_Lin","2023","SWE","Sweden",63.9529639000781,7
+"E02_2lpmm_MM_Varimax_Lin","2023","THA","Thailand",49.9951878044079,26
+"E02_2lpmm_MM_Varimax_Lin","2023","TUN","Tunisia",28.6583573634291,65
+"E02_2lpmm_MM_Varimax_Lin","2023","TUR","Turkiye",46.1545507533784,33
+"E02_2lpmm_MM_Varimax_Lin","2023","UKR","Ukraine",35.6215928106287,56
+"E02_2lpmm_MM_Varimax_Lin","2023","URY","Uruguay",32.5775709583669,58
+"E02_2lpmm_MM_Varimax_Lin","2023","USA","United States",71.8370624392126,2
+"E02_2lpmm_MM_Varimax_Lin","2023","ZAF","South Africa",44.3794018540815,37
+"E02_2lpmm_MM_Varimax_Lin","2024","ARG","Argentina",37.0056434342215,53
+"E02_2lpmm_MM_Varimax_Lin","2024","AUS","Australia",54.255511149448,21
+"E02_2lpmm_MM_Varimax_Lin","2024","AUT","Austria",53.0941855386471,23
+"E02_2lpmm_MM_Varimax_Lin","2024","BEL","Belgium",56.4373032270963,17
+"E02_2lpmm_MM_Varimax_Lin","2024","BGR","Bulgaria",42.1961064280579,42
+"E02_2lpmm_MM_Varimax_Lin","2024","BLR","Belarus",38.1636720445526,51
+"E02_2lpmm_MM_Varimax_Lin","2024","BOL","Bolivia",23.431411521016,74
+"E02_2lpmm_MM_Varimax_Lin","2024","BRA","Brazil",46.33836049943,32
+"E02_2lpmm_MM_Varimax_Lin","2024","CAN","Canada",61.4046119970305,11
+"E02_2lpmm_MM_Varimax_Lin","2024","CHE","Switzerland",70.4223822084178,2
+"E02_2lpmm_MM_Varimax_Lin","2024","CHL","Chile",38.2807888420366,50
+"E02_2lpmm_MM_Varimax_Lin","2024","CHN","China",64.0905916389255,6
+"E02_2lpmm_MM_Varimax_Lin","2024","COL","Colombia",34.0531159495794,57
+"E02_2lpmm_MM_Varimax_Lin","2024","CRI","Costa Rica",31.9848964889931,61
+"E02_2lpmm_MM_Varimax_Lin","2024","CYP","Cyprus",47.4740536170566,30
+"E02_2lpmm_MM_Varimax_Lin","2024","CZE","Czechia",49.1178707977049,28
+"E02_2lpmm_MM_Varimax_Lin","2024","DEU","Germany",62.3746041659543,8
+"E02_2lpmm_MM_Varimax_Lin","2024","DNK","Denmark",57.3187840784475,15
+"E02_2lpmm_MM_Varimax_Lin","2024","EGY","Egypt, Arab Rep.",30.0027222089444,64
+"E02_2lpmm_MM_Varimax_Lin","2024","ESP","Spain",50.2883532972373,26
+"E02_2lpmm_MM_Varimax_Lin","2024","EST","Estonia",41.6445047723636,44
+"E02_2lpmm_MM_Varimax_Lin","2024","FIN","Finland",54.8494871981706,18
+"E02_2lpmm_MM_Varimax_Lin","2024","FRA","France",59.0070043920535,13
+"E02_2lpmm_MM_Varimax_Lin","2024","GBR","United Kingdom",60.5621751022309,12
+"E02_2lpmm_MM_Varimax_Lin","2024","GEO","Georgia",32.5016118090421,60
+"E02_2lpmm_MM_Varimax_Lin","2024","GRC","Greece",38.9254344590207,49
+"E02_2lpmm_MM_Varimax_Lin","2024","GTM","Guatemala",28.2033533245481,67
+"E02_2lpmm_MM_Varimax_Lin","2024","HKG","Hong Kong SAR, China",62.2381281480819,9
+"E02_2lpmm_MM_Varimax_Lin","2024","HRV","Croatia",37.7964371392624,52
+"E02_2lpmm_MM_Varimax_Lin","2024","HUN","Hungary",44.4985156428819,34
+"E02_2lpmm_MM_Varimax_Lin","2024","IDN","Indonesia",41.5246167230873,45
+"E02_2lpmm_MM_Varimax_Lin","2024","IND","India",54.2728997290333,20
+"E02_2lpmm_MM_Varimax_Lin","2024","IRL","Ireland",62.1828976513129,10
+"E02_2lpmm_MM_Varimax_Lin","2024","ISR","Israel",54.8077026575078,19
+"E02_2lpmm_MM_Varimax_Lin","2024","ITA","Italy",52.3357190992992,24
+"E02_2lpmm_MM_Varimax_Lin","2024","JPN","Japan",69.5631253795503,3
+"E02_2lpmm_MM_Varimax_Lin","2024","KAZ","Kazakhstan",40.2188280186641,48
+"E02_2lpmm_MM_Varimax_Lin","2024","KEN","Kenya",26.069668738005,70
+"E02_2lpmm_MM_Varimax_Lin","2024","KOR","Korea, Rep.",68.3347522728273,4
+"E02_2lpmm_MM_Varimax_Lin","2024","KWT","Kuwait",46.5803845456352,31
+"E02_2lpmm_MM_Varimax_Lin","2024","LKA","Sri Lanka",25.4377654693888,72
+"E02_2lpmm_MM_Varimax_Lin","2024","LTU","Lithuania",40.5823231963688,47
+"E02_2lpmm_MM_Varimax_Lin","2024","LUX","Luxembourg",53.4529616124037,22
+"E02_2lpmm_MM_Varimax_Lin","2024","LVA","Latvia",35.7124316061091,56
+"E02_2lpmm_MM_Varimax_Lin","2024","MAR","Morocco",33.2186832206519,59
+"E02_2lpmm_MM_Varimax_Lin","2024","MDA","Moldova",25.320586689743,73
+"E02_2lpmm_MM_Varimax_Lin","2024","MDG","Madagascar",15.5686185358537,75
+"E02_2lpmm_MM_Varimax_Lin","2024","MEX","Mexico",43.7004687990985,37
+"E02_2lpmm_MM_Varimax_Lin","2024","MKD","North Macedonia",30.12697941743,63
+"E02_2lpmm_MM_Varimax_Lin","2024","MLT","Malta",43.3983439409867,38
+"E02_2lpmm_MM_Varimax_Lin","2024","MUS","Mauritius",27.767142867989,69
+"E02_2lpmm_MM_Varimax_Lin","2024","MYS","Malaysia",51.2066149029945,25
+"E02_2lpmm_MM_Varimax_Lin","2024","NLD","Netherlands",58.2279810830368,14
+"E02_2lpmm_MM_Varimax_Lin","2024","NOR","Norway",56.8523091640719,16
+"E02_2lpmm_MM_Varimax_Lin","2024","NZL","New Zealand",43.2720401769452,39
+"E02_2lpmm_MM_Varimax_Lin","2024","PAK","Pakistan",28.5394325928193,66
+"E02_2lpmm_MM_Varimax_Lin","2024","PAN","Panama",30.6363295970931,62
+"E02_2lpmm_MM_Varimax_Lin","2024","PER","Peru",28.1844658423257,68
+"E02_2lpmm_MM_Varimax_Lin","2024","PHL","Philippines",36.7891906623441,54
+"E02_2lpmm_MM_Varimax_Lin","2024","POL","Poland",45.9177055525914,33
+"E02_2lpmm_MM_Varimax_Lin","2024","PRT","Portugal",41.7026621284859,43
+"E02_2lpmm_MM_Varimax_Lin","2024","ROU","Romania",40.5878932231598,46
+"E02_2lpmm_MM_Varimax_Lin","2024","RUS","Russian Federation",49.2247848252497,27
+"E02_2lpmm_MM_Varimax_Lin","2024","SGP","Singapore",66.2639968184456,5
+"E02_2lpmm_MM_Varimax_Lin","2024","SLV","El Salvador",25.9134210119788,71
+"E02_2lpmm_MM_Varimax_Lin","2024","SVK","Slovak Republic",43.2047435912547,40
+"E02_2lpmm_MM_Varimax_Lin","2024","SVN","Slovenia",43.186505006079,41
+"E02_2lpmm_MM_Varimax_Lin","2024","SWE","Sweden",62.6032578660356,7
+"E02_2lpmm_MM_Varimax_Lin","2024","THA","Thailand",48.0036562565973,29
+"E02_2lpmm_MM_Varimax_Lin","2024","TUN","Tunisia",29.004033567895,65
+"E02_2lpmm_MM_Varimax_Lin","2024","TUR","Turkiye",43.764515330063,36
+"E02_2lpmm_MM_Varimax_Lin","2024","UKR","Ukraine",35.8348879892681,55
+"E02_2lpmm_MM_Varimax_Lin","2024","URY","Uruguay",33.6492948068279,58
+"E02_2lpmm_MM_Varimax_Lin","2024","USA","United States",71.3162453373909,1
+"E02_2lpmm_MM_Varimax_Lin","2024","ZAF","South Africa",44.359016291674,35
+"E03_2lpmm_MM_PesosIguales_Geom","2023","ARG","Argentina",35.0202782450005,54
+"E03_2lpmm_MM_PesosIguales_Geom","2023","AUS","Australia",52.3248343442335,18
+"E03_2lpmm_MM_PesosIguales_Geom","2023","AUT","Austria",50.7959876014969,20
+"E03_2lpmm_MM_PesosIguales_Geom","2023","BEL","Belgium",53.9540448243623,17
+"E03_2lpmm_MM_PesosIguales_Geom","2023","BGR","Bulgaria",38.7834865600111,47
+"E03_2lpmm_MM_PesosIguales_Geom","2023","BLR","Belarus",32.5731460002506,57
+"E03_2lpmm_MM_PesosIguales_Geom","2023","BOL","Bolivia",20.2539000062977,74
+"E03_2lpmm_MM_PesosIguales_Geom","2023","BRA","Brazil",44.7784413620549,30
+"E03_2lpmm_MM_PesosIguales_Geom","2023","CAN","Canada",58.7310179655876,11
+"E03_2lpmm_MM_PesosIguales_Geom","2023","CHE","Switzerland",69.5415467317461,1
+"E03_2lpmm_MM_PesosIguales_Geom","2023","CHL","Chile",38.9030962673595,46
+"E03_2lpmm_MM_PesosIguales_Geom","2023","CHN","China",63.0452844696366,6
+"E03_2lpmm_MM_PesosIguales_Geom","2023","COL","Colombia",31.2642368514504,60
+"E03_2lpmm_MM_PesosIguales_Geom","2023","CRI","Costa Rica",30.6147298818639,61
+"E03_2lpmm_MM_PesosIguales_Geom","2023","CYP","Cyprus",44.5883530669575,31
+"E03_2lpmm_MM_PesosIguales_Geom","2023","CZE","Czechia",46.4957397607004,27
+"E03_2lpmm_MM_PesosIguales_Geom","2023","DEU","Germany",59.7096273473869,9
+"E03_2lpmm_MM_PesosIguales_Geom","2023","DNK","Denmark",54.781019927898,15
+"E03_2lpmm_MM_PesosIguales_Geom","2023","EGY","Egypt, Arab Rep.",30.4205611863317,62
+"E03_2lpmm_MM_PesosIguales_Geom","2023","ESP","Spain",48.096037773267,26
+"E03_2lpmm_MM_PesosIguales_Geom","2023","EST","Estonia",41.8414733482831,36
+"E03_2lpmm_MM_PesosIguales_Geom","2023","FIN","Finland",50.5786159329865,21
+"E03_2lpmm_MM_PesosIguales_Geom","2023","FRA","France",57.8214383531565,13
+"E03_2lpmm_MM_PesosIguales_Geom","2023","GBR","United Kingdom",59.5682803738517,10
+"E03_2lpmm_MM_PesosIguales_Geom","2023","GEO","Georgia",31.2761620224284,59
+"E03_2lpmm_MM_PesosIguales_Geom","2023","GRC","Greece",37.4429830540767,48
+"E03_2lpmm_MM_PesosIguales_Geom","2023","GTM","Guatemala",27.4442404187643,67
+"E03_2lpmm_MM_PesosIguales_Geom","2023","HKG","Hong Kong SAR, China",60.5503227427542,7
+"E03_2lpmm_MM_PesosIguales_Geom","2023","HRV","Croatia",35.4015295935267,52
+"E03_2lpmm_MM_PesosIguales_Geom","2023","HUN","Hungary",41.686509187827,38
+"E03_2lpmm_MM_PesosIguales_Geom","2023","IDN","Indonesia",40.8278273739957,41
+"E03_2lpmm_MM_PesosIguales_Geom","2023","IND","India",50.487819173089,23
+"E03_2lpmm_MM_PesosIguales_Geom","2023","IRL","Ireland",58.4857238479415,12
+"E03_2lpmm_MM_PesosIguales_Geom","2023","ISR","Israel",48.1026026748387,25
+"E03_2lpmm_MM_PesosIguales_Geom","2023","ITA","Italy",50.4908262624955,22
+"E03_2lpmm_MM_PesosIguales_Geom","2023","JPN","Japan",66.906228344814,3
+"E03_2lpmm_MM_PesosIguales_Geom","2023","KAZ","Kazakhstan",37.298513203308,49
+"E03_2lpmm_MM_PesosIguales_Geom","2023","KEN","Kenya",26.2704198300664,69
+"E03_2lpmm_MM_PesosIguales_Geom","2023","KOR","Korea, Rep.",66.7770105571076,4
+"E03_2lpmm_MM_PesosIguales_Geom","2023","KWT","Kuwait",41.8389665343422,37
+"E03_2lpmm_MM_PesosIguales_Geom","2023","LKA","Sri Lanka",23.8086839178184,72
+"E03_2lpmm_MM_PesosIguales_Geom","2023","LTU","Lithuania",40.1503570089142,42
+"E03_2lpmm_MM_PesosIguales_Geom","2023","LUX","Luxembourg",46.064715281467,28
+"E03_2lpmm_MM_PesosIguales_Geom","2023","LVA","Latvia",35.1288683827389,53
+"E03_2lpmm_MM_PesosIguales_Geom","2023","MAR","Morocco",31.5003732299294,58
+"E03_2lpmm_MM_PesosIguales_Geom","2023","MDA","Moldova",24.7252149285545,70
+"E03_2lpmm_MM_PesosIguales_Geom","2023","MDG","Madagascar",14.7098619913398,75
+"E03_2lpmm_MM_PesosIguales_Geom","2023","MEX","Mexico",41.4664247371365,39
+"E03_2lpmm_MM_PesosIguales_Geom","2023","MKD","North Macedonia",28.9112601812065,64
+"E03_2lpmm_MM_PesosIguales_Geom","2023","MLT","Malta",43.9727276035612,32
+"E03_2lpmm_MM_PesosIguales_Geom","2023","MUS","Mauritius",26.3259656591589,68
+"E03_2lpmm_MM_PesosIguales_Geom","2023","MYS","Malaysia",51.2441934059303,19
+"E03_2lpmm_MM_PesosIguales_Geom","2023","NLD","Netherlands",56.1563655593071,14
+"E03_2lpmm_MM_PesosIguales_Geom","2023","NOR","Norway",54.5105742953529,16
+"E03_2lpmm_MM_PesosIguales_Geom","2023","NZL","New Zealand",45.4680373995717,29
+"E03_2lpmm_MM_PesosIguales_Geom","2023","PAK","Pakistan",24.2227201088269,71
+"E03_2lpmm_MM_PesosIguales_Geom","2023","PAN","Panama",29.0526760923433,63
+"E03_2lpmm_MM_PesosIguales_Geom","2023","PER","Peru",28.0064275970522,65
+"E03_2lpmm_MM_PesosIguales_Geom","2023","PHL","Philippines",35.4555951107249,51
+"E03_2lpmm_MM_PesosIguales_Geom","2023","POL","Poland",43.5587706459909,34
+"E03_2lpmm_MM_PesosIguales_Geom","2023","PRT","Portugal",40.009445020421,43
+"E03_2lpmm_MM_PesosIguales_Geom","2023","ROU","Romania",36.3707073754601,50
+"E03_2lpmm_MM_PesosIguales_Geom","2023","RUS","Russian Federation",42.9983634655541,35
+"E03_2lpmm_MM_PesosIguales_Geom","2023","SGP","Singapore",65.8526385865744,5
+"E03_2lpmm_MM_PesosIguales_Geom","2023","SLV","El Salvador",23.2510294101407,73
+"E03_2lpmm_MM_PesosIguales_Geom","2023","SVK","Slovak Republic",39.8284939303669,45
+"E03_2lpmm_MM_PesosIguales_Geom","2023","SVN","Slovenia",39.9840767510401,44
+"E03_2lpmm_MM_PesosIguales_Geom","2023","SWE","Sweden",60.2173629472646,8
+"E03_2lpmm_MM_PesosIguales_Geom","2023","THA","Thailand",49.287453114137,24
+"E03_2lpmm_MM_PesosIguales_Geom","2023","TUN","Tunisia",27.553479278622,66
+"E03_2lpmm_MM_PesosIguales_Geom","2023","TUR","Turkiye",43.8211471124962,33
+"E03_2lpmm_MM_PesosIguales_Geom","2023","UKR","Ukraine",33.9761487721308,55
+"E03_2lpmm_MM_PesosIguales_Geom","2023","URY","Uruguay",33.0615164764847,56
+"E03_2lpmm_MM_PesosIguales_Geom","2023","USA","United States",67.4548632830294,2
+"E03_2lpmm_MM_PesosIguales_Geom","2023","ZAF","South Africa",41.3699381501492,40
+"E03_2lpmm_MM_PesosIguales_Geom","2024","ARG","Argentina",36.1151614254957,51
+"E03_2lpmm_MM_PesosIguales_Geom","2024","AUS","Australia",52.4148385961282,18
+"E03_2lpmm_MM_PesosIguales_Geom","2024","AUT","Austria",49.9528184647829,23
+"E03_2lpmm_MM_PesosIguales_Geom","2024","BEL","Belgium",53.7053987214295,16
+"E03_2lpmm_MM_PesosIguales_Geom","2024","BGR","Bulgaria",39.8095117338152,43
+"E03_2lpmm_MM_PesosIguales_Geom","2024","BLR","Belarus",33.1513076595988,57
+"E03_2lpmm_MM_PesosIguales_Geom","2024","BOL","Bolivia",22.6804548743016,74
+"E03_2lpmm_MM_PesosIguales_Geom","2024","BRA","Brazil",44.9277024529128,30
+"E03_2lpmm_MM_PesosIguales_Geom","2024","CAN","Canada",58.6074056995777,10
+"E03_2lpmm_MM_PesosIguales_Geom","2024","CHE","Switzerland",67.3128059158417,1
+"E03_2lpmm_MM_PesosIguales_Geom","2024","CHL","Chile",37.7474766612271,48
+"E03_2lpmm_MM_PesosIguales_Geom","2024","CHN","China",60.9634352551365,6
+"E03_2lpmm_MM_PesosIguales_Geom","2024","COL","Colombia",31.3691931808979,60
+"E03_2lpmm_MM_PesosIguales_Geom","2024","CRI","Costa Rica",31.0909110059024,61
+"E03_2lpmm_MM_PesosIguales_Geom","2024","CYP","Cyprus",44.3340957557563,32
+"E03_2lpmm_MM_PesosIguales_Geom","2024","CZE","Czechia",46.3606122366907,28
+"E03_2lpmm_MM_PesosIguales_Geom","2024","DEU","Germany",58.7063057748045,9
+"E03_2lpmm_MM_PesosIguales_Geom","2024","DNK","Denmark",55.512964463392,14
+"E03_2lpmm_MM_PesosIguales_Geom","2024","EGY","Egypt, Arab Rep.",27.5122679615293,67
+"E03_2lpmm_MM_PesosIguales_Geom","2024","ESP","Spain",48.206846703999,26
+"E03_2lpmm_MM_PesosIguales_Geom","2024","EST","Estonia",39.0623071458155,46
+"E03_2lpmm_MM_PesosIguales_Geom","2024","FIN","Finland",49.9218838126007,24
+"E03_2lpmm_MM_PesosIguales_Geom","2024","FRA","France",56.3765988729729,13
+"E03_2lpmm_MM_PesosIguales_Geom","2024","GBR","United Kingdom",57.130483780838,12
+"E03_2lpmm_MM_PesosIguales_Geom","2024","GEO","Georgia",32.9821162860818,58
+"E03_2lpmm_MM_PesosIguales_Geom","2024","GRC","Greece",36.9418675027712,49
+"E03_2lpmm_MM_PesosIguales_Geom","2024","GTM","Guatemala",28.2594665023514,63
+"E03_2lpmm_MM_PesosIguales_Geom","2024","HKG","Hong Kong SAR, China",59.5826581087907,7
+"E03_2lpmm_MM_PesosIguales_Geom","2024","HRV","Croatia",36.0230553068256,52
+"E03_2lpmm_MM_PesosIguales_Geom","2024","HUN","Hungary",41.363036938109,39
+"E03_2lpmm_MM_PesosIguales_Geom","2024","IDN","Indonesia",40.2013184395884,41
+"E03_2lpmm_MM_PesosIguales_Geom","2024","IND","India",51.0605698008803,19
+"E03_2lpmm_MM_PesosIguales_Geom","2024","IRL","Ireland",57.8937960777275,11
+"E03_2lpmm_MM_PesosIguales_Geom","2024","ISR","Israel",48.488667535659,25
+"E03_2lpmm_MM_PesosIguales_Geom","2024","ITA","Italy",50.0125272566843,22
+"E03_2lpmm_MM_PesosIguales_Geom","2024","JPN","Japan",66.2204820139409,3
+"E03_2lpmm_MM_PesosIguales_Geom","2024","KAZ","Kazakhstan",38.5822224609836,47
+"E03_2lpmm_MM_PesosIguales_Geom","2024","KEN","Kenya",27.0367801125375,69
+"E03_2lpmm_MM_PesosIguales_Geom","2024","KOR","Korea, Rep.",65.4069842434151,4
+"E03_2lpmm_MM_PesosIguales_Geom","2024","KWT","Kuwait",42.5082471629941,35
+"E03_2lpmm_MM_PesosIguales_Geom","2024","LKA","Sri Lanka",23.9088305357353,73
+"E03_2lpmm_MM_PesosIguales_Geom","2024","LTU","Lithuania",39.299036873618,45
+"E03_2lpmm_MM_PesosIguales_Geom","2024","LUX","Luxembourg",50.7415298923012,21
+"E03_2lpmm_MM_PesosIguales_Geom","2024","LVA","Latvia",34.3382798461333,55
+"E03_2lpmm_MM_PesosIguales_Geom","2024","MAR","Morocco",32.3374617028088,59
+"E03_2lpmm_MM_PesosIguales_Geom","2024","MDA","Moldova",24.5221007357135,72
+"E03_2lpmm_MM_PesosIguales_Geom","2024","MDG","Madagascar",15.6651919222605,75
+"E03_2lpmm_MM_PesosIguales_Geom","2024","MEX","Mexico",42.7430535146853,34
+"E03_2lpmm_MM_PesosIguales_Geom","2024","MKD","North Macedonia",28.2246809804643,64
+"E03_2lpmm_MM_PesosIguales_Geom","2024","MLT","Malta",44.7285734571346,31
+"E03_2lpmm_MM_PesosIguales_Geom","2024","MUS","Mauritius",27.1419470173206,68
+"E03_2lpmm_MM_PesosIguales_Geom","2024","MYS","Malaysia",50.8371265212532,20
+"E03_2lpmm_MM_PesosIguales_Geom","2024","NLD","Netherlands",55.3068339984953,15
+"E03_2lpmm_MM_PesosIguales_Geom","2024","NOR","Norway",53.5919136685716,17
+"E03_2lpmm_MM_PesosIguales_Geom","2024","NZL","New Zealand",43.3181361660489,33
+"E03_2lpmm_MM_PesosIguales_Geom","2024","PAK","Pakistan",25.4099029942947,70
+"E03_2lpmm_MM_PesosIguales_Geom","2024","PAN","Panama",29.8013432104086,62
+"E03_2lpmm_MM_PesosIguales_Geom","2024","PER","Peru",28.2167423521339,65
+"E03_2lpmm_MM_PesosIguales_Geom","2024","PHL","Philippines",36.0164522049122,53
+"E03_2lpmm_MM_PesosIguales_Geom","2024","POL","Poland",42.4908875185355,36
+"E03_2lpmm_MM_PesosIguales_Geom","2024","PRT","Portugal",39.6439244607635,44
+"E03_2lpmm_MM_PesosIguales_Geom","2024","ROU","Romania",36.3489609127138,50
+"E03_2lpmm_MM_PesosIguales_Geom","2024","RUS","Russian Federation",45.2080504900215,29
+"E03_2lpmm_MM_PesosIguales_Geom","2024","SGP","Singapore",64.7293708292079,5
+"E03_2lpmm_MM_PesosIguales_Geom","2024","SLV","El Salvador",25.2596588515754,71
+"E03_2lpmm_MM_PesosIguales_Geom","2024","SVK","Slovak Republic",40.5202257114777,40
+"E03_2lpmm_MM_PesosIguales_Geom","2024","SVN","Slovenia",40.0186286982484,42
+"E03_2lpmm_MM_PesosIguales_Geom","2024","SWE","Sweden",59.0732148796326,8
+"E03_2lpmm_MM_PesosIguales_Geom","2024","THA","Thailand",47.3383032379077,27
+"E03_2lpmm_MM_PesosIguales_Geom","2024","TUN","Tunisia",28.0360107295034,66
+"E03_2lpmm_MM_PesosIguales_Geom","2024","TUR","Turkiye",41.3945111615048,38
+"E03_2lpmm_MM_PesosIguales_Geom","2024","UKR","Ukraine",34.3621721431122,54
+"E03_2lpmm_MM_PesosIguales_Geom","2024","URY","Uruguay",34.0735270166034,56
+"E03_2lpmm_MM_PesosIguales_Geom","2024","USA","United States",67.1715157316756,2
+"E03_2lpmm_MM_PesosIguales_Geom","2024","ZAF","South Africa",41.4242878225309,37
+"E04_2lpmm_MM_PesosIguales_Lin","2023","ARG","Argentina",36.8013951385529,52
+"E04_2lpmm_MM_PesosIguales_Lin","2023","AUS","Australia",52.6141552777238,19
+"E04_2lpmm_MM_PesosIguales_Lin","2023","AUT","Austria",52.3649004450152,21
+"E04_2lpmm_MM_PesosIguales_Lin","2023","BEL","Belgium",55.5005168526168,15
+"E04_2lpmm_MM_PesosIguales_Lin","2023","BGR","Bulgaria",39.5584323605,47
+"E04_2lpmm_MM_PesosIguales_Lin","2023","BLR","Belarus",35.9454978151822,56
+"E04_2lpmm_MM_PesosIguales_Lin","2023","BOL","Bolivia",20.9966715468975,74
+"E04_2lpmm_MM_PesosIguales_Lin","2023","BRA","Brazil",45.2766975473026,32
+"E04_2lpmm_MM_PesosIguales_Lin","2023","CAN","Canada",59.0714356640351,12
+"E04_2lpmm_MM_PesosIguales_Lin","2023","CHE","Switzerland",69.9906298319011,1
+"E04_2lpmm_MM_PesosIguales_Lin","2023","CHL","Chile",39.0777051623733,48
+"E04_2lpmm_MM_PesosIguales_Lin","2023","CHN","China",63.9007043071285,6
+"E04_2lpmm_MM_PesosIguales_Lin","2023","COL","Colombia",32.1461468809899,59
+"E04_2lpmm_MM_PesosIguales_Lin","2023","CRI","Costa Rica",31.8667932568054,60
+"E04_2lpmm_MM_PesosIguales_Lin","2023","CYP","Cyprus",44.7992815000922,33
+"E04_2lpmm_MM_PesosIguales_Lin","2023","CZE","Czechia",48.6927612512558,27
+"E04_2lpmm_MM_PesosIguales_Lin","2023","DEU","Germany",60.8445245630871,10
+"E04_2lpmm_MM_PesosIguales_Lin","2023","DNK","Denmark",55.3923863581939,16
+"E04_2lpmm_MM_PesosIguales_Lin","2023","EGY","Egypt, Arab Rep.",31.1820082393663,62
+"E04_2lpmm_MM_PesosIguales_Lin","2023","ESP","Spain",48.7061930605628,26
+"E04_2lpmm_MM_PesosIguales_Lin","2023","EST","Estonia",42.8599911434996,37
+"E04_2lpmm_MM_PesosIguales_Lin","2023","FIN","Finland",52.4752841953653,20
+"E04_2lpmm_MM_PesosIguales_Lin","2023","FRA","France",58.629839504943,13
+"E04_2lpmm_MM_PesosIguales_Lin","2023","GBR","United Kingdom",60.7610029375665,11
+"E04_2lpmm_MM_PesosIguales_Lin","2023","GEO","Georgia",31.4589198176991,61
+"E04_2lpmm_MM_PesosIguales_Lin","2023","GRC","Greece",38.433586040876,50
+"E04_2lpmm_MM_PesosIguales_Lin","2023","GTM","Guatemala",27.8853178479336,67
+"E04_2lpmm_MM_PesosIguales_Lin","2023","HKG","Hong Kong SAR, China",63.4681361004059,7
+"E04_2lpmm_MM_PesosIguales_Lin","2023","HRV","Croatia",36.7052979111344,53
+"E04_2lpmm_MM_PesosIguales_Lin","2023","HUN","Hungary",44.0306180389902,36
+"E04_2lpmm_MM_PesosIguales_Lin","2023","IDN","Indonesia",41.6171880421697,42
+"E04_2lpmm_MM_PesosIguales_Lin","2023","IND","India",51.8752646815259,22
+"E04_2lpmm_MM_PesosIguales_Lin","2023","IRL","Ireland",61.5558359221182,8
+"E04_2lpmm_MM_PesosIguales_Lin","2023","ISR","Israel",52.781229866816,18
+"E04_2lpmm_MM_PesosIguales_Lin","2023","ITA","Italy",51.0943529255475,24
+"E04_2lpmm_MM_PesosIguales_Lin","2023","JPN","Japan",67.3187024311362,4
+"E04_2lpmm_MM_PesosIguales_Lin","2023","KAZ","Kazakhstan",38.6893569108513,49
+"E04_2lpmm_MM_PesosIguales_Lin","2023","KEN","Kenya",26.3700148753537,70
+"E04_2lpmm_MM_PesosIguales_Lin","2023","KOR","Korea, Rep.",67.4368159482937,3
+"E04_2lpmm_MM_PesosIguales_Lin","2023","KWT","Kuwait",42.0205852930853,40
+"E04_2lpmm_MM_PesosIguales_Lin","2023","LKA","Sri Lanka",24.5368081363337,72
+"E04_2lpmm_MM_PesosIguales_Lin","2023","LTU","Lithuania",41.1955771610436,43
+"E04_2lpmm_MM_PesosIguales_Lin","2023","LUX","Luxembourg",46.6903889803701,28
+"E04_2lpmm_MM_PesosIguales_Lin","2023","LVA","Latvia",36.6250342291097,54
+"E04_2lpmm_MM_PesosIguales_Lin","2023","MAR","Morocco",32.2333397358607,58
+"E04_2lpmm_MM_PesosIguales_Lin","2023","MDA","Moldova",26.3980916115601,69
+"E04_2lpmm_MM_PesosIguales_Lin","2023","MDG","Madagascar",15.3812337385635,75
+"E04_2lpmm_MM_PesosIguales_Lin","2023","MEX","Mexico",42.0900794129588,39
+"E04_2lpmm_MM_PesosIguales_Lin","2023","MKD","North Macedonia",29.7624810144856,64
+"E04_2lpmm_MM_PesosIguales_Lin","2023","MLT","Malta",44.7154247928336,34
+"E04_2lpmm_MM_PesosIguales_Lin","2023","MUS","Mauritius",27.1504066364857,68
+"E04_2lpmm_MM_PesosIguales_Lin","2023","MYS","Malaysia",51.8524524568101,23
+"E04_2lpmm_MM_PesosIguales_Lin","2023","NLD","Netherlands",57.3809875335069,14
+"E04_2lpmm_MM_PesosIguales_Lin","2023","NOR","Norway",54.8860607670531,17
+"E04_2lpmm_MM_PesosIguales_Lin","2023","NZL","New Zealand",45.7727267246763,29
+"E04_2lpmm_MM_PesosIguales_Lin","2023","PAK","Pakistan",25.4934379710657,71
+"E04_2lpmm_MM_PesosIguales_Lin","2023","PAN","Panama",29.9503780409213,63
+"E04_2lpmm_MM_PesosIguales_Lin","2023","PER","Peru",28.1918805191453,65
+"E04_2lpmm_MM_PesosIguales_Lin","2023","PHL","Philippines",37.596446400073,51
+"E04_2lpmm_MM_PesosIguales_Lin","2023","POL","Poland",45.5415758510998,30
+"E04_2lpmm_MM_PesosIguales_Lin","2023","PRT","Portugal",40.9840011157027,45
+"E04_2lpmm_MM_PesosIguales_Lin","2023","ROU","Romania",39.6626576355112,46
+"E04_2lpmm_MM_PesosIguales_Lin","2023","RUS","Russian Federation",44.5017557730939,35
+"E04_2lpmm_MM_PesosIguales_Lin","2023","SGP","Singapore",66.5244102344404,5
+"E04_2lpmm_MM_PesosIguales_Lin","2023","SLV","El Salvador",23.9610615912393,73
+"E04_2lpmm_MM_PesosIguales_Lin","2023","SVK","Slovak Republic",40.9960264872265,44
+"E04_2lpmm_MM_PesosIguales_Lin","2023","SVN","Slovenia",41.7277467611796,41
+"E04_2lpmm_MM_PesosIguales_Lin","2023","SWE","Sweden",61.266221168296,9
+"E04_2lpmm_MM_PesosIguales_Lin","2023","THA","Thailand",49.3620497988755,25
+"E04_2lpmm_MM_PesosIguales_Lin","2023","TUN","Tunisia",28.0309491377991,66
+"E04_2lpmm_MM_PesosIguales_Lin","2023","TUR","Turkiye",45.3512657870512,31
+"E04_2lpmm_MM_PesosIguales_Lin","2023","UKR","Ukraine",36.1033464268056,55
+"E04_2lpmm_MM_PesosIguales_Lin","2023","URY","Uruguay",33.5552253697262,57
+"E04_2lpmm_MM_PesosIguales_Lin","2023","USA","United States",68.3146064837752,2
+"E04_2lpmm_MM_PesosIguales_Lin","2023","ZAF","South Africa",42.3558860619027,38
+"E04_2lpmm_MM_PesosIguales_Lin","2024","ARG","Argentina",37.1800591068064,53
+"E04_2lpmm_MM_PesosIguales_Lin","2024","AUS","Australia",52.7088675027531,19
+"E04_2lpmm_MM_PesosIguales_Lin","2024","AUT","Austria",51.4510370757609,23
+"E04_2lpmm_MM_PesosIguales_Lin","2024","BEL","Belgium",54.7792715247367,16
+"E04_2lpmm_MM_PesosIguales_Lin","2024","BGR","Bulgaria",40.6446571295679,43
+"E04_2lpmm_MM_PesosIguales_Lin","2024","BLR","Belarus",36.5460113169069,54
+"E04_2lpmm_MM_PesosIguales_Lin","2024","BOL","Bolivia",23.3820963948307,74
+"E04_2lpmm_MM_PesosIguales_Lin","2024","BRA","Brazil",45.4315498055704,31
+"E04_2lpmm_MM_PesosIguales_Lin","2024","CAN","Canada",58.907918644567,11
+"E04_2lpmm_MM_PesosIguales_Lin","2024","CHE","Switzerland",67.7059534479167,2
+"E04_2lpmm_MM_PesosIguales_Lin","2024","CHL","Chile",37.8869770668509,50
+"E04_2lpmm_MM_PesosIguales_Lin","2024","CHN","China",61.7062805581016,7
+"E04_2lpmm_MM_PesosIguales_Lin","2024","COL","Colombia",32.2061773176375,61
+"E04_2lpmm_MM_PesosIguales_Lin","2024","CRI","Costa Rica",32.3361252320584,60
+"E04_2lpmm_MM_PesosIguales_Lin","2024","CYP","Cyprus",44.5126100018396,32
+"E04_2lpmm_MM_PesosIguales_Lin","2024","CZE","Czechia",48.2689521181057,27
+"E04_2lpmm_MM_PesosIguales_Lin","2024","DEU","Germany",59.7029226956563,10
+"E04_2lpmm_MM_PesosIguales_Lin","2024","DNK","Denmark",55.8523839470796,15
+"E04_2lpmm_MM_PesosIguales_Lin","2024","EGY","Egypt, Arab Rep.",29.2971339151966,63
+"E04_2lpmm_MM_PesosIguales_Lin","2024","ESP","Spain",48.7629597503999,26
+"E04_2lpmm_MM_PesosIguales_Lin","2024","EST","Estonia",40.4578971310007,44
+"E04_2lpmm_MM_PesosIguales_Lin","2024","FIN","Finland",51.6715403184378,22
+"E04_2lpmm_MM_PesosIguales_Lin","2024","FRA","France",57.2637600435314,13
+"E04_2lpmm_MM_PesosIguales_Lin","2024","GBR","United Kingdom",58.1877382853451,12
+"E04_2lpmm_MM_PesosIguales_Lin","2024","GEO","Georgia",33.1995268708476,59
+"E04_2lpmm_MM_PesosIguales_Lin","2024","GRC","Greece",37.8584104548556,51
+"E04_2lpmm_MM_PesosIguales_Lin","2024","GTM","Guatemala",28.6690184705009,65
+"E04_2lpmm_MM_PesosIguales_Lin","2024","HKG","Hong Kong SAR, China",62.3732810642388,6
+"E04_2lpmm_MM_PesosIguales_Lin","2024","HRV","Croatia",37.207557679947,52
+"E04_2lpmm_MM_PesosIguales_Lin","2024","HUN","Hungary",43.716375764214,35
+"E04_2lpmm_MM_PesosIguales_Lin","2024","IDN","Indonesia",41.1382612605408,42
+"E04_2lpmm_MM_PesosIguales_Lin","2024","IND","India",52.517461656321,20
+"E04_2lpmm_MM_PesosIguales_Lin","2024","IRL","Ireland",60.7319852663624,8
+"E04_2lpmm_MM_PesosIguales_Lin","2024","ISR","Israel",53.0291450490288,18
+"E04_2lpmm_MM_PesosIguales_Lin","2024","ITA","Italy",50.5953957995208,25
+"E04_2lpmm_MM_PesosIguales_Lin","2024","JPN","Japan",66.5860329715736,3
+"E04_2lpmm_MM_PesosIguales_Lin","2024","KAZ","Kazakhstan",39.7968301184765,47
+"E04_2lpmm_MM_PesosIguales_Lin","2024","KEN","Kenya",27.0963747921386,70
+"E04_2lpmm_MM_PesosIguales_Lin","2024","KOR","Korea, Rep.",66.2700972852728,4
+"E04_2lpmm_MM_PesosIguales_Lin","2024","KWT","Kuwait",42.6310585366726,38
+"E04_2lpmm_MM_PesosIguales_Lin","2024","LKA","Sri Lanka",25.0815657862159,73
+"E04_2lpmm_MM_PesosIguales_Lin","2024","LTU","Lithuania",40.1702096410922,46
+"E04_2lpmm_MM_PesosIguales_Lin","2024","LUX","Luxembourg",52.4375218043256,21
+"E04_2lpmm_MM_PesosIguales_Lin","2024","LVA","Latvia",35.6617119601373,56
+"E04_2lpmm_MM_PesosIguales_Lin","2024","MAR","Morocco",33.2414130436224,58
+"E04_2lpmm_MM_PesosIguales_Lin","2024","MDA","Moldova",26.2604576295517,71
+"E04_2lpmm_MM_PesosIguales_Lin","2024","MDG","Madagascar",16.2562671264071,75
+"E04_2lpmm_MM_PesosIguales_Lin","2024","MEX","Mexico",43.2493664992367,36
+"E04_2lpmm_MM_PesosIguales_Lin","2024","MKD","North Macedonia",29.27964318091,64
+"E04_2lpmm_MM_PesosIguales_Lin","2024","MLT","Malta",45.4553144095035,30
+"E04_2lpmm_MM_PesosIguales_Lin","2024","MUS","Mauritius",28.0592757248795,68
+"E04_2lpmm_MM_PesosIguales_Lin","2024","MYS","Malaysia",51.3065165974127,24
+"E04_2lpmm_MM_PesosIguales_Lin","2024","NLD","Netherlands",56.2957188619283,14
+"E04_2lpmm_MM_PesosIguales_Lin","2024","NOR","Norway",53.9821794817371,17
+"E04_2lpmm_MM_PesosIguales_Lin","2024","NZL","New Zealand",43.9685742803843,34
+"E04_2lpmm_MM_PesosIguales_Lin","2024","PAK","Pakistan",27.459302187194,69
+"E04_2lpmm_MM_PesosIguales_Lin","2024","PAN","Panama",32.0844869190691,62
+"E04_2lpmm_MM_PesosIguales_Lin","2024","PER","Peru",28.5195521177675,67
+"E04_2lpmm_MM_PesosIguales_Lin","2024","PHL","Philippines",38.1511318989213,49
+"E04_2lpmm_MM_PesosIguales_Lin","2024","POL","Poland",44.3777675609162,33
+"E04_2lpmm_MM_PesosIguales_Lin","2024","PRT","Portugal",40.3193658204925,45
+"E04_2lpmm_MM_PesosIguales_Lin","2024","ROU","Romania",39.4907163399906,48
+"E04_2lpmm_MM_PesosIguales_Lin","2024","RUS","Russian Federation",46.4904052573002,29
+"E04_2lpmm_MM_PesosIguales_Lin","2024","SGP","Singapore",65.4795924919129,5
+"E04_2lpmm_MM_PesosIguales_Lin","2024","SLV","El Salvador",25.9746847056974,72
+"E04_2lpmm_MM_PesosIguales_Lin","2024","SVK","Slovak Republic",41.5531632972471,41
+"E04_2lpmm_MM_PesosIguales_Lin","2024","SVN","Slovenia",41.6261023299173,40
+"E04_2lpmm_MM_PesosIguales_Lin","2024","SWE","Sweden",59.9713753786971,9
+"E04_2lpmm_MM_PesosIguales_Lin","2024","THA","Thailand",47.4663515356038,28
+"E04_2lpmm_MM_PesosIguales_Lin","2024","TUN","Tunisia",28.595326900543,66
+"E04_2lpmm_MM_PesosIguales_Lin","2024","TUR","Turkiye",42.9860163780961,37
+"E04_2lpmm_MM_PesosIguales_Lin","2024","UKR","Ukraine",36.2611261495144,55
+"E04_2lpmm_MM_PesosIguales_Lin","2024","URY","Uruguay",34.4812313294121,57
+"E04_2lpmm_MM_PesosIguales_Lin","2024","USA","United States",68.0431538051209,1
+"E04_2lpmm_MM_PesosIguales_Lin","2024","ZAF","South Africa",42.3989837399641,39
+"E05_2lpmm_Zscore_Varimax_Lin","2023","ARG","Argentina",-0.177994146586158,55
+"E05_2lpmm_Zscore_Varimax_Lin","2023","AUS","Australia",0.513586165271804,22
+"E05_2lpmm_Zscore_Varimax_Lin","2023","AUT","Austria",0.516301996107872,21
+"E05_2lpmm_Zscore_Varimax_Lin","2023","BEL","Belgium",0.640778635576165,16
+"E05_2lpmm_Zscore_Varimax_Lin","2023","BGR","Bulgaria",0.00737214138169781,46
+"E05_2lpmm_Zscore_Varimax_Lin","2023","BLR","Belarus",-0.120655721662011,51
+"E05_2lpmm_Zscore_Varimax_Lin","2023","BOL","Bolivia",-0.79225683585258,74
+"E05_2lpmm_Zscore_Varimax_Lin","2023","BRA","Brazil",0.198355991908603,34
+"E05_2lpmm_Zscore_Varimax_Lin","2023","CAN","Canada",0.82657534515418,12
+"E05_2lpmm_Zscore_Varimax_Lin","2023","CHE","Switzerland",1.26259486760083,1
+"E05_2lpmm_Zscore_Varimax_Lin","2023","CHL","Chile",-0.069511472811658,50
+"E05_2lpmm_Zscore_Varimax_Lin","2023","CHN","China",1.00760205612595,6
+"E05_2lpmm_Zscore_Varimax_Lin","2023","COL","Colombia",-0.24947196093405,57
+"E05_2lpmm_Zscore_Varimax_Lin","2023","CRI","Costa Rica",-0.383295669821364,62
+"E05_2lpmm_Zscore_Varimax_Lin","2023","CYP","Cyprus",0.288347912784201,29
+"E05_2lpmm_Zscore_Varimax_Lin","2023","CZE","Czechia",0.357662627670007,27
+"E05_2lpmm_Zscore_Varimax_Lin","2023","DEU","Germany",0.876277917635329,10
+"E05_2lpmm_Zscore_Varimax_Lin","2023","DNK","Denmark",0.627313243139141,17
+"E05_2lpmm_Zscore_Varimax_Lin","2023","EGY","Egypt, Arab Rep.",-0.358347599875358,60
+"E05_2lpmm_Zscore_Varimax_Lin","2023","ESP","Spain",0.362940055524597,25
+"E05_2lpmm_Zscore_Varimax_Lin","2023","EST","Estonia",0.131654048780116,38
+"E05_2lpmm_Zscore_Varimax_Lin","2023","FIN","Finland",0.591985211141821,18
+"E05_2lpmm_Zscore_Varimax_Lin","2023","FRA","France",0.753958716175073,13
+"E05_2lpmm_Zscore_Varimax_Lin","2023","GBR","United Kingdom",0.859554449689305,11
+"E05_2lpmm_Zscore_Varimax_Lin","2023","GEO","Georgia",-0.377824332005878,61
+"E05_2lpmm_Zscore_Varimax_Lin","2023","GRC","Greece",-0.0688212904268274,49
+"E05_2lpmm_Zscore_Varimax_Lin","2023","GTM","Guatemala",-0.526934055844815,67
+"E05_2lpmm_Zscore_Varimax_Lin","2023","HKG","Hong Kong SAR, China",0.920288558200756,7
+"E05_2lpmm_Zscore_Varimax_Lin","2023","HRV","Croatia",-0.139498044373759,52
+"E05_2lpmm_Zscore_Varimax_Lin","2023","HUN","Hungary",0.14682739975027,36
+"E05_2lpmm_Zscore_Varimax_Lin","2023","IDN","Indonesia",0.0620963715512872,43
+"E05_2lpmm_Zscore_Varimax_Lin","2023","IND","India",0.554305733680103,19
+"E05_2lpmm_Zscore_Varimax_Lin","2023","IRL","Ireland",0.905409557810318,9
+"E05_2lpmm_Zscore_Varimax_Lin","2023","ISR","Israel",0.551298949083128,20
+"E05_2lpmm_Zscore_Varimax_Lin","2023","ITA","Italy",0.468173128451082,23
+"E05_2lpmm_Zscore_Varimax_Lin","2023","JPN","Japan",1.16130046493482,3
+"E05_2lpmm_Zscore_Varimax_Lin","2023","KAZ","Kazakhstan",-0.0330510340347292,48
+"E05_2lpmm_Zscore_Varimax_Lin","2023","KEN","Kenya",-0.619481525943103,71
+"E05_2lpmm_Zscore_Varimax_Lin","2023","KOR","Korea, Rep.",1.14966560907668,4
+"E05_2lpmm_Zscore_Varimax_Lin","2023","KWT","Kuwait",0.280403199940087,30
+"E05_2lpmm_Zscore_Varimax_Lin","2023","LKA","Sri Lanka",-0.620770378670542,72
+"E05_2lpmm_Zscore_Varimax_Lin","2023","LTU","Lithuania",0.0461839681916557,44
+"E05_2lpmm_Zscore_Varimax_Lin","2023","LUX","Luxembourg",0.324531926245363,28
+"E05_2lpmm_Zscore_Varimax_Lin","2023","LVA","Latvia",-0.163464584992146,53
+"E05_2lpmm_Zscore_Varimax_Lin","2023","MAR","Morocco",-0.350409765324422,59
+"E05_2lpmm_Zscore_Varimax_Lin","2023","MDA","Moldova",-0.596456631669305,70
+"E05_2lpmm_Zscore_Varimax_Lin","2023","MDG","Madagascar",-1.01991411439242,75
+"E05_2lpmm_Zscore_Varimax_Lin","2023","MEX","Mexico",0.0714769036609221,42
+"E05_2lpmm_Zscore_Varimax_Lin","2023","MKD","North Macedonia",-0.389024327625595,63
+"E05_2lpmm_Zscore_Varimax_Lin","2023","MLT","Malta",0.122293195432745,39
+"E05_2lpmm_Zscore_Varimax_Lin","2023","MUS","Mauritius",-0.562672486302574,68
+"E05_2lpmm_Zscore_Varimax_Lin","2023","MYS","Malaysia",0.452258465064141,24
+"E05_2lpmm_Zscore_Varimax_Lin","2023","NLD","Netherlands",0.707728346290752,14
+"E05_2lpmm_Zscore_Varimax_Lin","2023","NOR","Norway",0.671670451922044,15
+"E05_2lpmm_Zscore_Varimax_Lin","2023","NZL","New Zealand",0.144401514249311,37
+"E05_2lpmm_Zscore_Varimax_Lin","2023","PAK","Pakistan",-0.567903457223696,69
+"E05_2lpmm_Zscore_Varimax_Lin","2023","PAN","Panama",-0.426465970354626,64
+"E05_2lpmm_Zscore_Varimax_Lin","2023","PER","Peru",-0.524107328825973,66
+"E05_2lpmm_Zscore_Varimax_Lin","2023","PHL","Philippines",-0.174963354268273,54
+"E05_2lpmm_Zscore_Varimax_Lin","2023","POL","Poland",0.236702627554819,32
+"E05_2lpmm_Zscore_Varimax_Lin","2023","PRT","Portugal",0.0456274354189326,45
+"E05_2lpmm_Zscore_Varimax_Lin","2023","ROU","Romania",0.00677898136823303,47
+"E05_2lpmm_Zscore_Varimax_Lin","2023","RUS","Russian Federation",0.255699384562809,31
+"E05_2lpmm_Zscore_Varimax_Lin","2023","SGP","Singapore",1.06501039707734,5
+"E05_2lpmm_Zscore_Varimax_Lin","2023","SLV","El Salvador",-0.653528528262195,73
+"E05_2lpmm_Zscore_Varimax_Lin","2023","SVK","Slovak Republic",0.0755242456598506,41
+"E05_2lpmm_Zscore_Varimax_Lin","2023","SVN","Slovenia",0.0926426267234988,40
+"E05_2lpmm_Zscore_Varimax_Lin","2023","SWE","Sweden",0.914975991199367,8
+"E05_2lpmm_Zscore_Varimax_Lin","2023","THA","Thailand",0.360377395223568,26
+"E05_2lpmm_Zscore_Varimax_Lin","2023","TUN","Tunisia",-0.494660049143902,65
+"E05_2lpmm_Zscore_Varimax_Lin","2023","TUR","Turkiye",0.205618875994538,33
+"E05_2lpmm_Zscore_Varimax_Lin","2023","UKR","Ukraine",-0.18963537287015,56
+"E05_2lpmm_Zscore_Varimax_Lin","2023","URY","Uruguay",-0.330426379114388,58
+"E05_2lpmm_Zscore_Varimax_Lin","2023","USA","United States",1.20690211215276,2
+"E05_2lpmm_Zscore_Varimax_Lin","2023","ZAF","South Africa",0.149703528741144,35
+"E05_2lpmm_Zscore_Varimax_Lin","2024","ARG","Argentina",-0.153335330069148,54
+"E05_2lpmm_Zscore_Varimax_Lin","2024","AUS","Australia",0.513010794330021,22
+"E05_2lpmm_Zscore_Varimax_Lin","2024","AUT","Austria",0.469412730551702,23
+"E05_2lpmm_Zscore_Varimax_Lin","2024","BEL","Belgium",0.605110162335432,17
+"E05_2lpmm_Zscore_Varimax_Lin","2024","BGR","Bulgaria",0.0581828698360033,42
+"E05_2lpmm_Zscore_Varimax_Lin","2024","BLR","Belarus",-0.0842280469337029,49
+"E05_2lpmm_Zscore_Varimax_Lin","2024","BOL","Bolivia",-0.686469422085672,74
+"E05_2lpmm_Zscore_Varimax_Lin","2024","BRA","Brazil",0.203754495804758,32
+"E05_2lpmm_Zscore_Varimax_Lin","2024","CAN","Canada",0.819280845604571,11
+"E05_2lpmm_Zscore_Varimax_Lin","2024","CHE","Switzerland",1.16775831808287,2
+"E05_2lpmm_Zscore_Varimax_Lin","2024","CHL","Chile",-0.109684475918432,51
+"E05_2lpmm_Zscore_Varimax_Lin","2024","CHN","China",0.92022704938406,6
+"E05_2lpmm_Zscore_Varimax_Lin","2024","COL","Colombia",-0.258916249317095,57
+"E05_2lpmm_Zscore_Varimax_Lin","2024","CRI","Costa Rica",-0.35768198725594,61
+"E05_2lpmm_Zscore_Varimax_Lin","2024","CYP","Cyprus",0.277645081635999,31
+"E05_2lpmm_Zscore_Varimax_Lin","2024","CZE","Czechia",0.335099302442741,27
+"E05_2lpmm_Zscore_Varimax_Lin","2024","DEU","Germany",0.830621600963688,10
+"E05_2lpmm_Zscore_Varimax_Lin","2024","DNK","Denmark",0.645911439746085,15
+"E05_2lpmm_Zscore_Varimax_Lin","2024","EGY","Egypt, Arab Rep.",-0.447571165570645,64
+"E05_2lpmm_Zscore_Varimax_Lin","2024","ESP","Spain",0.359877902712624,26
+"E05_2lpmm_Zscore_Varimax_Lin","2024","EST","Estonia",0.0353747266146514,44
+"E05_2lpmm_Zscore_Varimax_Lin","2024","FIN","Finland",0.557713233933341,20
+"E05_2lpmm_Zscore_Varimax_Lin","2024","FRA","France",0.690673881543455,13
+"E05_2lpmm_Zscore_Varimax_Lin","2024","GBR","United Kingdom",0.752755841589537,12
+"E05_2lpmm_Zscore_Varimax_Lin","2024","GEO","Georgia",-0.324389396167393,60
+"E05_2lpmm_Zscore_Varimax_Lin","2024","GRC","Greece",-0.089951455129832,50
+"E05_2lpmm_Zscore_Varimax_Lin","2024","GTM","Guatemala",-0.493912554482542,67
+"E05_2lpmm_Zscore_Varimax_Lin","2024","HKG","Hong Kong SAR, China",0.872896771303508,7
+"E05_2lpmm_Zscore_Varimax_Lin","2024","HRV","Croatia",-0.12051951874788,52
+"E05_2lpmm_Zscore_Varimax_Lin","2024","HUN","Hungary",0.131422833699457,36
+"E05_2lpmm_Zscore_Varimax_Lin","2024","IDN","Indonesia",0.0415522618538701,43
+"E05_2lpmm_Zscore_Varimax_Lin","2024","IND","India",0.568962179875668,18
+"E05_2lpmm_Zscore_Varimax_Lin","2024","IRL","Ireland",0.872250132286087,8
+"E05_2lpmm_Zscore_Varimax_Lin","2024","ISR","Israel",0.559830542943265,19
+"E05_2lpmm_Zscore_Varimax_Lin","2024","ITA","Italy",0.438916170491228,24
+"E05_2lpmm_Zscore_Varimax_Lin","2024","JPN","Japan",1.12829188491886,3
+"E05_2lpmm_Zscore_Varimax_Lin","2024","KAZ","Kazakhstan",-0.00134478724925889,46
+"E05_2lpmm_Zscore_Varimax_Lin","2024","KEN","Kenya",-0.594396147499043,71
+"E05_2lpmm_Zscore_Varimax_Lin","2024","KOR","Korea, Rep.",1.08646987672714,4
+"E05_2lpmm_Zscore_Varimax_Lin","2024","KWT","Kuwait",0.295716000596075,29
+"E05_2lpmm_Zscore_Varimax_Lin","2024","LKA","Sri Lanka",-0.607933766114463,73
+"E05_2lpmm_Zscore_Varimax_Lin","2024","LTU","Lithuania",-0.00161663887056593,47
+"E05_2lpmm_Zscore_Varimax_Lin","2024","LUX","Luxembourg",0.536901747003615,21
+"E05_2lpmm_Zscore_Varimax_Lin","2024","LVA","Latvia",-0.194125573146997,56
+"E05_2lpmm_Zscore_Varimax_Lin","2024","MAR","Morocco",-0.310063640002399,59
+"E05_2lpmm_Zscore_Varimax_Lin","2024","MDA","Moldova",-0.59878988130302,72
+"E05_2lpmm_Zscore_Varimax_Lin","2024","MDG","Madagascar",-0.990961312324145,75
+"E05_2lpmm_Zscore_Varimax_Lin","2024","MEX","Mexico",0.115479549566284,37
+"E05_2lpmm_Zscore_Varimax_Lin","2024","MKD","North Macedonia",-0.409649700495193,63
+"E05_2lpmm_Zscore_Varimax_Lin","2024","MLT","Malta",0.158731199868682,34
+"E05_2lpmm_Zscore_Varimax_Lin","2024","MUS","Mauritius",-0.523881480475204,69
+"E05_2lpmm_Zscore_Varimax_Lin","2024","MYS","Malaysia",0.422691047157493,25
+"E05_2lpmm_Zscore_Varimax_Lin","2024","NLD","Netherlands",0.662277039293414,14
+"E05_2lpmm_Zscore_Varimax_Lin","2024","NOR","Norway",0.635855442448626,16
+"E05_2lpmm_Zscore_Varimax_Lin","2024","NZL","New Zealand",0.0748082072254583,41
+"E05_2lpmm_Zscore_Varimax_Lin","2024","PAK","Pakistan",-0.474181678848883,65
+"E05_2lpmm_Zscore_Varimax_Lin","2024","PAN","Panama",-0.408319656275401,62
+"E05_2lpmm_Zscore_Varimax_Lin","2024","PER","Peru",-0.51562993219108,68
+"E05_2lpmm_Zscore_Varimax_Lin","2024","PHL","Philippines",-0.150821271975182,53
+"E05_2lpmm_Zscore_Varimax_Lin","2024","POL","Poland",0.188909417249134,33
+"E05_2lpmm_Zscore_Varimax_Lin","2024","PRT","Portugal",0.0219832406129643,45
+"E05_2lpmm_Zscore_Varimax_Lin","2024","ROU","Romania",-0.00221339804235256,48
+"E05_2lpmm_Zscore_Varimax_Lin","2024","RUS","Russian Federation",0.334591546266403,28
+"E05_2lpmm_Zscore_Varimax_Lin","2024","SGP","Singapore",1.01680498419574,5
+"E05_2lpmm_Zscore_Varimax_Lin","2024","SLV","El Salvador",-0.581201054006382,70
+"E05_2lpmm_Zscore_Varimax_Lin","2024","SVK","Slovak Republic",0.0966447022684165,39
+"E05_2lpmm_Zscore_Varimax_Lin","2024","SVN","Slovenia",0.0880574995349344,40
+"E05_2lpmm_Zscore_Varimax_Lin","2024","SWE","Sweden",0.86070361847458,9
+"E05_2lpmm_Zscore_Varimax_Lin","2024","THA","Thailand",0.279781376285677,30
+"E05_2lpmm_Zscore_Varimax_Lin","2024","TUN","Tunisia",-0.481549791708304,66
+"E05_2lpmm_Zscore_Varimax_Lin","2024","TUR","Turkiye",0.111076851807378,38
+"E05_2lpmm_Zscore_Varimax_Lin","2024","UKR","Ukraine",-0.185926585284779,55
+"E05_2lpmm_Zscore_Varimax_Lin","2024","URY","Uruguay",-0.283234473352498,58
+"E05_2lpmm_Zscore_Varimax_Lin","2024","USA","United States",1.19379480929404,1
+"E05_2lpmm_Zscore_Varimax_Lin","2024","ZAF","South Africa",0.148067669083563,35
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","ARG","Argentina",-0.136236953291238,53
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","AUS","Australia",0.478728174912454,20
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","AUT","Austria",0.467241179264021,23
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","BEL","Belgium",0.584051816503945,17
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","BGR","Bulgaria",-0.0240264001155473,47
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","BLR","Belarus",-0.156284829395994,56
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","BOL","Bolivia",-0.759111896036339,74
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","BRA","Brazil",0.188920330759618,34
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","CAN","Canada",0.755456106379219,12
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","CHE","Switzerland",1.19246269495132,1
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","CHL","Chile",-0.0420361657349782,49
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","CHN","China",0.944122632075576,7
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","COL","Colombia",-0.315264261266858,58
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","CRI","Costa Rica",-0.32933247792168,60
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","CYP","Cyprus",0.189771955333238,33
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","CZE","Czechia",0.346071571289172,26
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","DEU","Germany",0.801899752738671,10
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","DNK","Denmark",0.588750753614056,15
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","EGY","Egypt, Arab Rep.",-0.375363421906869,62
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","ESP","Spain",0.324106567939862,27
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","EST","Estonia",0.128449301602211,37
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","FIN","Finland",0.477526116495864,22
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","FRA","France",0.713714059355194,13
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","GBR","United Kingdom",0.795243442317646,11
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","GEO","Georgia",-0.341627253153993,61
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","GRC","Greece",-0.0855338216713329,51
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","GTM","Guatemala",-0.479215158067167,65
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","HKG","Hong Kong SAR, China",0.992997683901099,6
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","HRV","Croatia",-0.138941234619015,54
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","HUN","Hungary",0.139284379165217,36
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","IDN","Indonesia",0.0730230268130602,41
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","IND","India",0.498314878545583,19
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","IRL","Ireland",0.867273279008828,8
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","ISR","Israel",0.505839067504754,18
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","ITA","Italy",0.419253412530956,24
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","JPN","Japan",1.07246503928565,4
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","KAZ","Kazakhstan",-0.0333191560321245,48
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","KEN","Kenya",-0.557266302926801,70
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","KOR","Korea, Rep.",1.08641222453834,3
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","KWT","Kuwait",0.127993108343754,38
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","LKA","Sri Lanka",-0.619853602077688,72
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","LTU","Lithuania",0.0530177332792158,43
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","LUX","Luxembourg",0.21625713099312,29
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","LVA","Latvia",-0.125712199380573,52
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","MAR","Morocco",-0.321672419708634,59
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","MDA","Moldova",-0.537015738519167,69
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","MDG","Madagascar",-0.973114513847631,75
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","MEX","Mexico",0.076680897549372,40
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","MKD","North Macedonia",-0.397535584847038,63
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","MLT","Malta",0.278425970467982,28
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","MUS","Mauritius",-0.521117203642131,68
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","MYS","Malaysia",0.477948479729596,21
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","NLD","Netherlands",0.649940032276426,14
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","NOR","Norway",0.585798819742059,16
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","NZL","New Zealand",0.20217532746527,31
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","PAK","Pakistan",-0.58293394368453,71
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","PAN","Panama",-0.402474843221341,64
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","PER","Peru",-0.487071834340367,66
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","PHL","Philippines",-0.0842163712276112,50
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","POL","Poland",0.198678753939524,32
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","PRT","Portugal",0.0140922685019516,45
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","ROU","Romania",-0.0112161540131423,46
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","RUS","Russian Federation",0.170391923395316,35
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","SGP","Singapore",1.07187257464177,5
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","SLV","El Salvador",-0.632982913901172,73
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","SVK","Slovak Republic",0.0261117685655943,44
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","SVN","Slovenia",0.0537294662982938,42
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","SWE","Sweden",0.84282356964387,9
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","THA","Thailand",0.369467825433116,25
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","TUN","Tunisia",-0.497463898198913,67
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","TUR","Turkiye",0.203159085488128,30
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","UKR","Ukraine",-0.151264612195937,55
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","URY","Uruguay",-0.271315579136367,57
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","USA","United States",1.09851320526724,2
+"E06_2lpmm_Zscore_PesosIguales_Lin","2023","ZAF","South Africa",0.0909722660833122,39
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","ARG","Argentina",-0.124831926235045,53
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","AUS","Australia",0.48254338594877,21
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","AUT","Austria",0.434430818769227,24
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","BEL","Belgium",0.567649651733902,16
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","BGR","Bulgaria",0.0180143278545054,43
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","BLR","Belarus",-0.129595601037952,54
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","BOL","Bolivia",-0.665212015426676,74
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","BRA","Brazil",0.193118412394718,31
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","CAN","Canada",0.749642291574496,11
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","CHE","Switzerland",1.08951316204851,2
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","CHL","Chile",-0.0956876581850739,50
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","CHN","China",0.860710426704966,7
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","COL","Colombia",-0.312203631220303,60
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","CRI","Costa Rica",-0.317163144393855,61
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","CYP","Cyprus",0.17585513942074,32
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","CZE","Czechia",0.331929528161924,26
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","DEU","Germany",0.753704439288035,10
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","DNK","Denmark",0.624643021226971,14
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","EGY","Egypt, Arab Rep.",-0.454481311449355,65
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","ESP","Spain",0.32882675284013,27
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","EST","Estonia",0.00892686276119152,44
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","FIN","Finland",0.45677455221793,23
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","FRA","France",0.65409642795849,13
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","GBR","United Kingdom",0.686281372238828,12
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","GEO","Georgia",-0.27091203407972,58
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","GRC","Greece",-0.108532945829387,51
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","GTM","Guatemala",-0.451485981094076,64
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","HKG","Hong Kong SAR, China",0.932912450384506,6
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","HRV","Croatia",-0.11499871051006,52
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","HUN","Hungary",0.124498058828219,37
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","IDN","Indonesia",0.0529820602110501,41
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","IND","India",0.524444653284337,19
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","IRL","Ireland",0.841398734731631,8
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","ISR","Israel",0.516800244242816,20
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","ITA","Italy",0.39849500626295,25
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","JPN","Japan",1.04749428446754,3
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","KAZ","Kazakhstan",0.0076460913992486,45
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","KEN","Kenya",-0.529622894505405,70
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","KOR","Korea, Rep.",1.04112297703702,4
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","KWT","Kuwait",0.154468488258594,33
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","LKA","Sri Lanka",-0.600487276062803,73
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","LTU","Lithuania",0.00727077112211278,46
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","LUX","Luxembourg",0.557729194848142,17
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","LVA","Latvia",-0.171030318665511,56
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","MAR","Morocco",-0.280790356727167,59
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","MDA","Moldova",-0.539928115951632,71
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","MDG","Madagascar",-0.941397198947526,75
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","MEX","Mexico",0.126562575901262,36
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","MKD","North Macedonia",-0.421750118740637,63
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","MLT","Malta",0.309303894692955,28
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","MUS","Mauritius",-0.486182744087545,68
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","MYS","Malaysia",0.46311864428538,22
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","NLD","Netherlands",0.612541331084844,15
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","NOR","Norway",0.547361740864811,18
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","NZL","New Zealand",0.133280419434569,35
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","PAK","Pakistan",-0.502522033240802,69
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","PAN","Panama",-0.319659753357083,62
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","PER","Peru",-0.476542339411673,67
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","PHL","Philippines",-0.0618876651350702,49
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","POL","Poland",0.151565085633588,34
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","PRT","Portugal",-0.00647899896197659,47
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","ROU","Romania",-0.0219303739481483,48
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","RUS","Russian Federation",0.246663197984735,30
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","SGP","Singapore",1.03083289067384,5
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","SLV","El Salvador",-0.552409244383264,72
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","SVK","Slovak Republic",0.0549719616918703,40
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","SVN","Slovenia",0.0508121409875712,42
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","SWE","Sweden",0.788611478697853,9
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","THA","Thailand",0.291732434150686,29
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","TUN","Tunisia",-0.474963147212715,66
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","TUR","Turkiye",0.10917950112886,38
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","UKR","Ukraine",-0.149449030949304,55
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","URY","Uruguay",-0.229293854616215,57
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","USA","United States",1.09509987621069,1
+"E06_2lpmm_Zscore_PesosIguales_Lin","2024","ZAF","South Africa",0.0922782804272287,39
+"E07_2lpmm_PCA_Global20_Lin","2023","ARG","Argentina",40.1336508891484,52
+"E07_2lpmm_PCA_Global20_Lin","2023","AUS","Australia",55.8901982760458,23
+"E07_2lpmm_PCA_Global20_Lin","2023","AUT","Austria",59.2416590622172,19
+"E07_2lpmm_PCA_Global20_Lin","2023","BEL","Belgium",62.6790630929275,14
+"E07_2lpmm_PCA_Global20_Lin","2023","BGR","Bulgaria",43.5477226096046,45
+"E07_2lpmm_PCA_Global20_Lin","2023","BLR","Belarus",41.3324960979568,50
+"E07_2lpmm_PCA_Global20_Lin","2023","BOL","Bolivia",19.9047377209059,74
+"E07_2lpmm_PCA_Global20_Lin","2023","BRA","Brazil",48.9864103126388,33
+"E07_2lpmm_PCA_Global20_Lin","2023","CAN","Canada",63.4051425899545,12
+"E07_2lpmm_PCA_Global20_Lin","2023","CHE","Switzerland",73.224800090075,2
+"E07_2lpmm_PCA_Global20_Lin","2023","CHL","Chile",37.1756970881521,56
+"E07_2lpmm_PCA_Global20_Lin","2023","CHN","China",69.0940825736848,7
+"E07_2lpmm_PCA_Global20_Lin","2023","COL","Colombia",36.7924727649802,57
+"E07_2lpmm_PCA_Global20_Lin","2023","CRI","Costa Rica",33.2539249618786,61
+"E07_2lpmm_PCA_Global20_Lin","2023","CYP","Cyprus",48.1155181676774,34
+"E07_2lpmm_PCA_Global20_Lin","2023","CZE","Czechia",54.7285858285644,25
+"E07_2lpmm_PCA_Global20_Lin","2023","DEU","Germany",68.7860283705413,8
+"E07_2lpmm_PCA_Global20_Lin","2023","DNK","Denmark",60.0635272503497,17
+"E07_2lpmm_PCA_Global20_Lin","2023","EGY","Egypt, Arab Rep.",35.5497757599823,58
+"E07_2lpmm_PCA_Global20_Lin","2023","ESP","Spain",53.8117573554571,26
+"E07_2lpmm_PCA_Global20_Lin","2023","EST","Estonia",46.5712865074256,36
+"E07_2lpmm_PCA_Global20_Lin","2023","FIN","Finland",60.7473342903188,16
+"E07_2lpmm_PCA_Global20_Lin","2023","FRA","France",63.2756659031373,13
+"E07_2lpmm_PCA_Global20_Lin","2023","GBR","United Kingdom",65.2729614950144,10
+"E07_2lpmm_PCA_Global20_Lin","2023","GEO","Georgia",30.5000100356684,64
+"E07_2lpmm_PCA_Global20_Lin","2023","GRC","Greece",43.3575158587679,46
+"E07_2lpmm_PCA_Global20_Lin","2023","GTM","Guatemala",26.455657015928,69
+"E07_2lpmm_PCA_Global20_Lin","2023","HKG","Hong Kong SAR, China",59.1985513158751,20
+"E07_2lpmm_PCA_Global20_Lin","2023","HRV","Croatia",40.5978890369973,51
+"E07_2lpmm_PCA_Global20_Lin","2023","HUN","Hungary",50.1580030007893,30
+"E07_2lpmm_PCA_Global20_Lin","2023","IDN","Indonesia",43.958947842484,44
+"E07_2lpmm_PCA_Global20_Lin","2023","IND","India",57.3667609543901,21
+"E07_2lpmm_PCA_Global20_Lin","2023","IRL","Ireland",69.5380218388129,6
+"E07_2lpmm_PCA_Global20_Lin","2023","ISR","Israel",61.5913298149605,15
+"E07_2lpmm_PCA_Global20_Lin","2023","ITA","Italy",56.7269671520486,22
+"E07_2lpmm_PCA_Global20_Lin","2023","JPN","Japan",72.0929030967153,4
+"E07_2lpmm_PCA_Global20_Lin","2023","KAZ","Kazakhstan",41.4317444099897,49
+"E07_2lpmm_PCA_Global20_Lin","2023","KEN","Kenya",24.4971040253209,72
+"E07_2lpmm_PCA_Global20_Lin","2023","KOR","Korea, Rep.",73.2934153897894,1
+"E07_2lpmm_PCA_Global20_Lin","2023","KWT","Kuwait",46.2471024384157,37
+"E07_2lpmm_PCA_Global20_Lin","2023","LKA","Sri Lanka",26.2265915634056,70
+"E07_2lpmm_PCA_Global20_Lin","2023","LTU","Lithuania",44.1697410804831,43
+"E07_2lpmm_PCA_Global20_Lin","2023","LUX","Luxembourg",49.8530980874292,32
+"E07_2lpmm_PCA_Global20_Lin","2023","LVA","Latvia",38.8921446141372,54
+"E07_2lpmm_PCA_Global20_Lin","2023","MAR","Morocco",34.1058654663305,59
+"E07_2lpmm_PCA_Global20_Lin","2023","MDA","Moldova",26.6166969442163,68
+"E07_2lpmm_PCA_Global20_Lin","2023","MDG","Madagascar",15.0810206420808,75
+"E07_2lpmm_PCA_Global20_Lin","2023","MEX","Mexico",45.2996833937116,41
+"E07_2lpmm_PCA_Global20_Lin","2023","MKD","North Macedonia",31.8971546746262,62
+"E07_2lpmm_PCA_Global20_Lin","2023","MLT","Malta",42.9483732110542,47
+"E07_2lpmm_PCA_Global20_Lin","2023","MUS","Mauritius",24.9167753127853,71
+"E07_2lpmm_PCA_Global20_Lin","2023","MYS","Malaysia",54.8901448571956,24
+"E07_2lpmm_PCA_Global20_Lin","2023","NLD","Netherlands",64.2775870152753,11
+"E07_2lpmm_PCA_Global20_Lin","2023","NOR","Norway",59.6854479258284,18
+"E07_2lpmm_PCA_Global20_Lin","2023","NZL","New Zealand",45.4819434001474,40
+"E07_2lpmm_PCA_Global20_Lin","2023","PAK","Pakistan",28.4984028723467,66
+"E07_2lpmm_PCA_Global20_Lin","2023","PAN","Panama",27.076407284215,67
+"E07_2lpmm_PCA_Global20_Lin","2023","PER","Peru",29.0419019564929,65
+"E07_2lpmm_PCA_Global20_Lin","2023","PHL","Philippines",39.7850784618223,53
+"E07_2lpmm_PCA_Global20_Lin","2023","POL","Poland",52.8916999195482,27
+"E07_2lpmm_PCA_Global20_Lin","2023","PRT","Portugal",45.9092823475699,38
+"E07_2lpmm_PCA_Global20_Lin","2023","ROU","Romania",44.9295122399374,42
+"E07_2lpmm_PCA_Global20_Lin","2023","RUS","Russian Federation",51.9355525549682,28
+"E07_2lpmm_PCA_Global20_Lin","2023","SGP","Singapore",70.2688126315654,5
+"E07_2lpmm_PCA_Global20_Lin","2023","SLV","El Salvador",22.5246472303824,73
+"E07_2lpmm_PCA_Global20_Lin","2023","SVK","Slovak Republic",45.8702185147842,39
+"E07_2lpmm_PCA_Global20_Lin","2023","SVN","Slovenia",48.1127565015018,35
+"E07_2lpmm_PCA_Global20_Lin","2023","SWE","Sweden",67.0613081553887,9
+"E07_2lpmm_PCA_Global20_Lin","2023","THA","Thailand",50.7584707454415,29
+"E07_2lpmm_PCA_Global20_Lin","2023","TUN","Tunisia",30.8822989243397,63
+"E07_2lpmm_PCA_Global20_Lin","2023","TUR","Turkiye",50.0736126012563,31
+"E07_2lpmm_PCA_Global20_Lin","2023","UKR","Ukraine",38.247795550283,55
+"E07_2lpmm_PCA_Global20_Lin","2023","URY","Uruguay",33.4798852385018,60
+"E07_2lpmm_PCA_Global20_Lin","2023","USA","United States",72.2721957112916,3
+"E07_2lpmm_PCA_Global20_Lin","2023","ZAF","South Africa",42.8343126716078,48
+"E07_2lpmm_PCA_Global20_Lin","2024","ARG","Argentina",40.5028202459104,52
+"E07_2lpmm_PCA_Global20_Lin","2024","AUS","Australia",55.9683192863516,23
+"E07_2lpmm_PCA_Global20_Lin","2024","AUT","Austria",57.7988724587004,21
+"E07_2lpmm_PCA_Global20_Lin","2024","BEL","Belgium",60.588468079708,15
+"E07_2lpmm_PCA_Global20_Lin","2024","BGR","Bulgaria",44.9729560893784,40
+"E07_2lpmm_PCA_Global20_Lin","2024","BLR","Belarus",42.3268714941428,50
+"E07_2lpmm_PCA_Global20_Lin","2024","BOL","Bolivia",21.9359007461038,74
+"E07_2lpmm_PCA_Global20_Lin","2024","BRA","Brazil",49.0457816969425,31
+"E07_2lpmm_PCA_Global20_Lin","2024","CAN","Canada",63.015596096733,10
+"E07_2lpmm_PCA_Global20_Lin","2024","CHE","Switzerland",71.0649940709991,2
+"E07_2lpmm_PCA_Global20_Lin","2024","CHL","Chile",36.6223693937532,56
+"E07_2lpmm_PCA_Global20_Lin","2024","CHN","China",66.2808621030892,8
+"E07_2lpmm_PCA_Global20_Lin","2024","COL","Colombia",36.5191852379837,57
+"E07_2lpmm_PCA_Global20_Lin","2024","CRI","Costa Rica",34.364282681551,59
+"E07_2lpmm_PCA_Global20_Lin","2024","CYP","Cyprus",47.9923879365359,33
+"E07_2lpmm_PCA_Global20_Lin","2024","CZE","Czechia",53.9492283551052,24
+"E07_2lpmm_PCA_Global20_Lin","2024","DEU","Germany",67.0041207952906,7
+"E07_2lpmm_PCA_Global20_Lin","2024","DNK","Denmark",59.81621378583,16
+"E07_2lpmm_PCA_Global20_Lin","2024","EGY","Egypt, Arab Rep.",33.4238729097978,61
+"E07_2lpmm_PCA_Global20_Lin","2024","ESP","Spain",53.6249022000423,27
+"E07_2lpmm_PCA_Global20_Lin","2024","EST","Estonia",44.3993886737512,42
+"E07_2lpmm_PCA_Global20_Lin","2024","FIN","Finland",59.4923786001455,17
+"E07_2lpmm_PCA_Global20_Lin","2024","FRA","France",62.1362605695236,13
+"E07_2lpmm_PCA_Global20_Lin","2024","GBR","United Kingdom",62.5660999635282,12
+"E07_2lpmm_PCA_Global20_Lin","2024","GEO","Georgia",31.5853189369195,63
+"E07_2lpmm_PCA_Global20_Lin","2024","GRC","Greece",42.3958399430354,48
+"E07_2lpmm_PCA_Global20_Lin","2024","GTM","Guatemala",27.8048274100703,67
+"E07_2lpmm_PCA_Global20_Lin","2024","HKG","Hong Kong SAR, China",58.4847440424611,19
+"E07_2lpmm_PCA_Global20_Lin","2024","HRV","Croatia",40.8783614127751,51
+"E07_2lpmm_PCA_Global20_Lin","2024","HUN","Hungary",49.9480883042232,30
+"E07_2lpmm_PCA_Global20_Lin","2024","IDN","Indonesia",43.7989501720914,45
+"E07_2lpmm_PCA_Global20_Lin","2024","IND","India",57.8717905952368,20
+"E07_2lpmm_PCA_Global20_Lin","2024","IRL","Ireland",68.8464911467954,6
+"E07_2lpmm_PCA_Global20_Lin","2024","ISR","Israel",61.742029862659,14
+"E07_2lpmm_PCA_Global20_Lin","2024","ITA","Italy",56.0479254510581,22
+"E07_2lpmm_PCA_Global20_Lin","2024","JPN","Japan",70.7466753834608,4
+"E07_2lpmm_PCA_Global20_Lin","2024","KAZ","Kazakhstan",42.3408919567436,49
+"E07_2lpmm_PCA_Global20_Lin","2024","KEN","Kenya",25.7963573111638,72
+"E07_2lpmm_PCA_Global20_Lin","2024","KOR","Korea, Rep.",72.2195940646258,1
+"E07_2lpmm_PCA_Global20_Lin","2024","KWT","Kuwait",46.8824041973009,36
+"E07_2lpmm_PCA_Global20_Lin","2024","LKA","Sri Lanka",27.0474629288458,69
+"E07_2lpmm_PCA_Global20_Lin","2024","LTU","Lithuania",42.7030534859432,47
+"E07_2lpmm_PCA_Global20_Lin","2024","LUX","Luxembourg",52.4166077425806,28
+"E07_2lpmm_PCA_Global20_Lin","2024","LVA","Latvia",38.1445512934911,55
+"E07_2lpmm_PCA_Global20_Lin","2024","MAR","Morocco",35.3696216385901,58
+"E07_2lpmm_PCA_Global20_Lin","2024","MDA","Moldova",26.3505328362192,70
+"E07_2lpmm_PCA_Global20_Lin","2024","MDG","Madagascar",16.2791880459193,75
+"E07_2lpmm_PCA_Global20_Lin","2024","MEX","Mexico",46.1336787893923,38
+"E07_2lpmm_PCA_Global20_Lin","2024","MKD","North Macedonia",31.6003559449469,62
+"E07_2lpmm_PCA_Global20_Lin","2024","MLT","Malta",43.8470442715413,44
+"E07_2lpmm_PCA_Global20_Lin","2024","MUS","Mauritius",25.9189160245626,71
+"E07_2lpmm_PCA_Global20_Lin","2024","MYS","Malaysia",53.6490753390691,26
+"E07_2lpmm_PCA_Global20_Lin","2024","NLD","Netherlands",62.6634705785946,11
+"E07_2lpmm_PCA_Global20_Lin","2024","NOR","Norway",58.6959338208837,18
+"E07_2lpmm_PCA_Global20_Lin","2024","NZL","New Zealand",44.351699200473,43
+"E07_2lpmm_PCA_Global20_Lin","2024","PAK","Pakistan",31.4495376460935,65
+"E07_2lpmm_PCA_Global20_Lin","2024","PAN","Panama",27.4935708826151,68
+"E07_2lpmm_PCA_Global20_Lin","2024","PER","Peru",29.7245504808909,66
+"E07_2lpmm_PCA_Global20_Lin","2024","PHL","Philippines",40.2117544889745,53
+"E07_2lpmm_PCA_Global20_Lin","2024","POL","Poland",51.4142829020655,29
+"E07_2lpmm_PCA_Global20_Lin","2024","PRT","Portugal",44.5278463729355,41
+"E07_2lpmm_PCA_Global20_Lin","2024","ROU","Romania",45.0199632697846,39
+"E07_2lpmm_PCA_Global20_Lin","2024","RUS","Russian Federation",53.8320886333483,25
+"E07_2lpmm_PCA_Global20_Lin","2024","SGP","Singapore",69.055122078174,5
+"E07_2lpmm_PCA_Global20_Lin","2024","SLV","El Salvador",24.8301964712201,73
+"E07_2lpmm_PCA_Global20_Lin","2024","SVK","Slovak Republic",46.2866076899039,37
+"E07_2lpmm_PCA_Global20_Lin","2024","SVN","Slovenia",47.8956224737617,34
+"E07_2lpmm_PCA_Global20_Lin","2024","SWE","Sweden",65.3873006468283,9
+"E07_2lpmm_PCA_Global20_Lin","2024","THA","Thailand",48.8731465504344,32
+"E07_2lpmm_PCA_Global20_Lin","2024","TUN","Tunisia",31.455775526033,64
+"E07_2lpmm_PCA_Global20_Lin","2024","TUR","Turkiye",47.4490915310855,35
+"E07_2lpmm_PCA_Global20_Lin","2024","UKR","Ukraine",38.5832583873671,54
+"E07_2lpmm_PCA_Global20_Lin","2024","URY","Uruguay",34.3482269343092,60
+"E07_2lpmm_PCA_Global20_Lin","2024","USA","United States",70.967052577704,3
+"E07_2lpmm_PCA_Global20_Lin","2024","ZAF","South Africa",42.9734369879665,46
+"E08_2lpmm_PCA_Global20_Geom","2023","ARG","Argentina",34.8492661319476,45
+"E08_2lpmm_PCA_Global20_Geom","2023","AUS","Australia",40.5392254005155,31
+"E08_2lpmm_PCA_Global20_Geom","2023","AUT","Austria",44.5026133546255,20
+"E08_2lpmm_PCA_Global20_Geom","2023","BEL","Belgium",50.9848815546788,10
+"E08_2lpmm_PCA_Global20_Geom","2023","BGR","Bulgaria",37.6907216599753,38
+"E08_2lpmm_PCA_Global20_Geom","2023","BLR","Belarus",35.7229263759824,42
+"E08_2lpmm_PCA_Global20_Geom","2023","BOL","Bolivia",19.1448865976135,73
+"E08_2lpmm_PCA_Global20_Geom","2023","BRA","Brazil",41.8893443512966,24
+"E08_2lpmm_PCA_Global20_Geom","2023","CAN","Canada",54.365647052231,7
+"E08_2lpmm_PCA_Global20_Geom","2023","CHE","Switzerland",54.5433721061371,5
+"E08_2lpmm_PCA_Global20_Geom","2023","CHL","Chile",29.3117514040651,55
+"E08_2lpmm_PCA_Global20_Geom","2023","CHN","China",52.194529783306,9
+"E08_2lpmm_PCA_Global20_Geom","2023","COL","Colombia",31.6881097514629,51
+"E08_2lpmm_PCA_Global20_Geom","2023","CRI","Costa Rica",25.0670094139282,63
+"E08_2lpmm_PCA_Global20_Geom","2023","CYP","Cyprus",41.3873600081337,27
+"E08_2lpmm_PCA_Global20_Geom","2023","CZE","Czechia",42.2442976139276,23
+"E08_2lpmm_PCA_Global20_Geom","2023","DEU","Germany",49.2720531530992,15
+"E08_2lpmm_PCA_Global20_Geom","2023","DNK","Denmark",43.980826766869,21
+"E08_2lpmm_PCA_Global20_Geom","2023","EGY","Egypt, Arab Rep.",29.5826156236287,54
+"E08_2lpmm_PCA_Global20_Geom","2023","ESP","Spain",41.4348606083863,26
+"E08_2lpmm_PCA_Global20_Geom","2023","EST","Estonia",41.1175639850676,28
+"E08_2lpmm_PCA_Global20_Geom","2023","FIN","Finland",49.5413240560564,13
+"E08_2lpmm_PCA_Global20_Geom","2023","FRA","France",45.6266265007954,19
+"E08_2lpmm_PCA_Global20_Geom","2023","GBR","United Kingdom",47.5106580637305,17
+"E08_2lpmm_PCA_Global20_Geom","2023","GEO","Georgia",26.5025217838651,60
+"E08_2lpmm_PCA_Global20_Geom","2023","GRC","Greece",32.5090200183323,50
+"E08_2lpmm_PCA_Global20_Geom","2023","GTM","Guatemala",23.6905185607989,65
+"E08_2lpmm_PCA_Global20_Geom","2023","HKG","Hong Kong SAR, China",29.8923352728268,53
+"E08_2lpmm_PCA_Global20_Geom","2023","HRV","Croatia",34.0158494006896,46
+"E08_2lpmm_PCA_Global20_Geom","2023","HUN","Hungary",37.9235205649185,37
+"E08_2lpmm_PCA_Global20_Geom","2023","IDN","Indonesia",40.8937129206129,30
+"E08_2lpmm_PCA_Global20_Geom","2023","IND","India",54.4449170492114,6
+"E08_2lpmm_PCA_Global20_Geom","2023","IRL","Ireland",52.9366001264257,8
+"E08_2lpmm_PCA_Global20_Geom","2023","ISR","Israel",47.7966652956787,16
+"E08_2lpmm_PCA_Global20_Geom","2023","ITA","Italy",41.621131221894,25
+"E08_2lpmm_PCA_Global20_Geom","2023","JPN","Japan",49.7249856421237,12
+"E08_2lpmm_PCA_Global20_Geom","2023","KAZ","Kazakhstan",38.2285117920452,34
+"E08_2lpmm_PCA_Global20_Geom","2023","KEN","Kenya",20.6635330619521,71
+"E08_2lpmm_PCA_Global20_Geom","2023","KOR","Korea, Rep.",60.5195565330868,1
+"E08_2lpmm_PCA_Global20_Geom","2023","KWT","Kuwait",41.0870885180107,29
+"E08_2lpmm_PCA_Global20_Geom","2023","LKA","Sri Lanka",23.4454075751638,67
+"E08_2lpmm_PCA_Global20_Geom","2023","LTU","Lithuania",40.3998888321413,32
+"E08_2lpmm_PCA_Global20_Geom","2023","LUX","Luxembourg",24.6044260583545,64
+"E08_2lpmm_PCA_Global20_Geom","2023","LVA","Latvia",34.9341196367183,44
+"E08_2lpmm_PCA_Global20_Geom","2023","MAR","Morocco",26.7054209067958,59
+"E08_2lpmm_PCA_Global20_Geom","2023","MDA","Moldova",21.6030296080461,70
+"E08_2lpmm_PCA_Global20_Geom","2023","MDG","Madagascar",13.7365461521695,75
+"E08_2lpmm_PCA_Global20_Geom","2023","MEX","Mexico",33.9958825603327,47
+"E08_2lpmm_PCA_Global20_Geom","2023","MKD","North Macedonia",27.9893369815892,58
+"E08_2lpmm_PCA_Global20_Geom","2023","MLT","Malta",28.0076254673535,57
+"E08_2lpmm_PCA_Global20_Geom","2023","MUS","Mauritius",18.8516855847934,74
+"E08_2lpmm_PCA_Global20_Geom","2023","MYS","Malaysia",49.8202028803742,11
+"E08_2lpmm_PCA_Global20_Geom","2023","NLD","Netherlands",49.4134020111328,14
+"E08_2lpmm_PCA_Global20_Geom","2023","NOR","Norway",46.5138568782477,18
+"E08_2lpmm_PCA_Global20_Geom","2023","NZL","New Zealand",30.8521608509344,52
+"E08_2lpmm_PCA_Global20_Geom","2023","PAK","Pakistan",22.6305294390583,68
+"E08_2lpmm_PCA_Global20_Geom","2023","PAN","Panama",19.4308914565805,72
+"E08_2lpmm_PCA_Global20_Geom","2023","PER","Peru",23.5983449676481,66
+"E08_2lpmm_PCA_Global20_Geom","2023","PHL","Philippines",32.9104837656461,49
+"E08_2lpmm_PCA_Global20_Geom","2023","POL","Poland",40.2879400904078,33
+"E08_2lpmm_PCA_Global20_Geom","2023","PRT","Portugal",35.2108164131498,43
+"E08_2lpmm_PCA_Global20_Geom","2023","ROU","Romania",37.1539976983184,41
+"E08_2lpmm_PCA_Global20_Geom","2023","RUS","Russian Federation",43.4013525133016,22
+"E08_2lpmm_PCA_Global20_Geom","2023","SGP","Singapore",57.5945740478399,2
+"E08_2lpmm_PCA_Global20_Geom","2023","SLV","El Salvador",21.6701429551812,69
+"E08_2lpmm_PCA_Global20_Geom","2023","SVK","Slovak Republic",37.4017705283918,39
+"E08_2lpmm_PCA_Global20_Geom","2023","SVN","Slovenia",38.1096237376596,35
+"E08_2lpmm_PCA_Global20_Geom","2023","SWE","Sweden",54.5708474782277,4
+"E08_2lpmm_PCA_Global20_Geom","2023","THA","Thailand",33.1338968305696,48
+"E08_2lpmm_PCA_Global20_Geom","2023","TUN","Tunisia",25.231634580996,61
+"E08_2lpmm_PCA_Global20_Geom","2023","TUR","Turkiye",37.3736379583831,40
+"E08_2lpmm_PCA_Global20_Geom","2023","UKR","Ukraine",28.2898677662859,56
+"E08_2lpmm_PCA_Global20_Geom","2023","URY","Uruguay",25.2019127684966,62
+"E08_2lpmm_PCA_Global20_Geom","2023","USA","United States",55.6380232463614,3
+"E08_2lpmm_PCA_Global20_Geom","2023","ZAF","South Africa",38.0963225051075,36
+"E08_2lpmm_PCA_Global20_Geom","2024","ARG","Argentina",35.2548085202382,44
+"E08_2lpmm_PCA_Global20_Geom","2024","AUS","Australia",40.4920208233295,28
+"E08_2lpmm_PCA_Global20_Geom","2024","AUT","Austria",42.8551324075302,22
+"E08_2lpmm_PCA_Global20_Geom","2024","BEL","Belgium",49.8855717638358,10
+"E08_2lpmm_PCA_Global20_Geom","2024","BGR","Bulgaria",38.8121328143053,33
+"E08_2lpmm_PCA_Global20_Geom","2024","BLR","Belarus",36.7618085708969,41
+"E08_2lpmm_PCA_Global20_Geom","2024","BOL","Bolivia",21.0920147967345,72
+"E08_2lpmm_PCA_Global20_Geom","2024","BRA","Brazil",41.4436850353258,25
+"E08_2lpmm_PCA_Global20_Geom","2024","CAN","Canada",53.9425696307698,5
+"E08_2lpmm_PCA_Global20_Geom","2024","CHE","Switzerland",52.5429473225449,7
+"E08_2lpmm_PCA_Global20_Geom","2024","CHL","Chile",27.9179800488431,56
+"E08_2lpmm_PCA_Global20_Geom","2024","CHN","China",49.9095944758693,9
+"E08_2lpmm_PCA_Global20_Geom","2024","COL","Colombia",31.4378713112312,51
+"E08_2lpmm_PCA_Global20_Geom","2024","CRI","Costa Rica",25.1499610030588,64
+"E08_2lpmm_PCA_Global20_Geom","2024","CYP","Cyprus",40.3868209463013,30
+"E08_2lpmm_PCA_Global20_Geom","2024","CZE","Czechia",41.5645569984034,24
+"E08_2lpmm_PCA_Global20_Geom","2024","DEU","Germany",48.3040858674829,12
+"E08_2lpmm_PCA_Global20_Geom","2024","DNK","Denmark",44.7253013946425,20
+"E08_2lpmm_PCA_Global20_Geom","2024","EGY","Egypt, Arab Rep.",28.4251555550439,55
+"E08_2lpmm_PCA_Global20_Geom","2024","ESP","Spain",40.6501390907497,27
+"E08_2lpmm_PCA_Global20_Geom","2024","EST","Estonia",38.7197498468072,35
+"E08_2lpmm_PCA_Global20_Geom","2024","FIN","Finland",47.8918697410643,14
+"E08_2lpmm_PCA_Global20_Geom","2024","FRA","France",43.5324573580439,21
+"E08_2lpmm_PCA_Global20_Geom","2024","GBR","United Kingdom",45.5639481107417,18
+"E08_2lpmm_PCA_Global20_Geom","2024","GEO","Georgia",26.2525758766043,61
+"E08_2lpmm_PCA_Global20_Geom","2024","GRC","Greece",32.4617853108382,49
+"E08_2lpmm_PCA_Global20_Geom","2024","GTM","Guatemala",24.9197545210334,66
+"E08_2lpmm_PCA_Global20_Geom","2024","HKG","Hong Kong SAR, China",28.9488782827918,54
+"E08_2lpmm_PCA_Global20_Geom","2024","HRV","Croatia",34.1983020666123,46
+"E08_2lpmm_PCA_Global20_Geom","2024","HUN","Hungary",38.2520180524893,37
+"E08_2lpmm_PCA_Global20_Geom","2024","IDN","Indonesia",40.7935476313973,26
+"E08_2lpmm_PCA_Global20_Geom","2024","IND","India",54.478746472145,4
+"E08_2lpmm_PCA_Global20_Geom","2024","IRL","Ireland",52.0023335006698,8
+"E08_2lpmm_PCA_Global20_Geom","2024","ISR","Israel",46.4998628685114,16
+"E08_2lpmm_PCA_Global20_Geom","2024","ITA","Italy",40.4538901736651,29
+"E08_2lpmm_PCA_Global20_Geom","2024","JPN","Japan",47.9717596119896,13
+"E08_2lpmm_PCA_Global20_Geom","2024","KAZ","Kazakhstan",39.7608757384875,31
+"E08_2lpmm_PCA_Global20_Geom","2024","KEN","Kenya",21.1087432454055,71
+"E08_2lpmm_PCA_Global20_Geom","2024","KOR","Korea, Rep.",59.1431545992151,1
+"E08_2lpmm_PCA_Global20_Geom","2024","KWT","Kuwait",41.5883182764739,23
+"E08_2lpmm_PCA_Global20_Geom","2024","LKA","Sri Lanka",23.6244785031962,67
+"E08_2lpmm_PCA_Global20_Geom","2024","LTU","Lithuania",39.336304402046,32
+"E08_2lpmm_PCA_Global20_Geom","2024","LUX","Luxembourg",24.9693095052726,65
+"E08_2lpmm_PCA_Global20_Geom","2024","LVA","Latvia",33.7748528918174,47
+"E08_2lpmm_PCA_Global20_Geom","2024","MAR","Morocco",27.1485776934791,59
+"E08_2lpmm_PCA_Global20_Geom","2024","MDA","Moldova",21.6035374064174,70
+"E08_2lpmm_PCA_Global20_Geom","2024","MDG","Madagascar",14.7086455240893,75
+"E08_2lpmm_PCA_Global20_Geom","2024","MEX","Mexico",35.2586983071534,43
+"E08_2lpmm_PCA_Global20_Geom","2024","MKD","North Macedonia",26.905885486316,60
+"E08_2lpmm_PCA_Global20_Geom","2024","MLT","Malta",29.3829092838389,52
+"E08_2lpmm_PCA_Global20_Geom","2024","MUS","Mauritius",19.3368234181168,74
+"E08_2lpmm_PCA_Global20_Geom","2024","MYS","Malaysia",48.6429282071297,11
+"E08_2lpmm_PCA_Global20_Geom","2024","NLD","Netherlands",47.8318996412704,15
+"E08_2lpmm_PCA_Global20_Geom","2024","NOR","Norway",46.1147881806059,17
+"E08_2lpmm_PCA_Global20_Geom","2024","NZL","New Zealand",29.038105202609,53
+"E08_2lpmm_PCA_Global20_Geom","2024","PAK","Pakistan",25.1963873906148,63
+"E08_2lpmm_PCA_Global20_Geom","2024","PAN","Panama",20.4527732112836,73
+"E08_2lpmm_PCA_Global20_Geom","2024","PER","Peru",23.3989794662399,68
+"E08_2lpmm_PCA_Global20_Geom","2024","PHL","Philippines",33.4777723886217,48
+"E08_2lpmm_PCA_Global20_Geom","2024","POL","Poland",38.7856748005587,34
+"E08_2lpmm_PCA_Global20_Geom","2024","PRT","Portugal",35.1515386875431,45
+"E08_2lpmm_PCA_Global20_Geom","2024","ROU","Romania",36.8820910871468,40
+"E08_2lpmm_PCA_Global20_Geom","2024","RUS","Russian Federation",44.7340953778539,19
+"E08_2lpmm_PCA_Global20_Geom","2024","SGP","Singapore",56.0398869220447,2
+"E08_2lpmm_PCA_Global20_Geom","2024","SLV","El Salvador",23.0367383305863,69
+"E08_2lpmm_PCA_Global20_Geom","2024","SVK","Slovak Republic",38.3696971648014,36
+"E08_2lpmm_PCA_Global20_Geom","2024","SVN","Slovenia",37.7871924468592,39
+"E08_2lpmm_PCA_Global20_Geom","2024","SWE","Sweden",53.4155659563733,6
+"E08_2lpmm_PCA_Global20_Geom","2024","THA","Thailand",31.7875835624776,50
+"E08_2lpmm_PCA_Global20_Geom","2024","TUN","Tunisia",25.7283620559612,62
+"E08_2lpmm_PCA_Global20_Geom","2024","TUR","Turkiye",35.9797966696356,42
+"E08_2lpmm_PCA_Global20_Geom","2024","UKR","Ukraine",27.4163835027193,58
+"E08_2lpmm_PCA_Global20_Geom","2024","URY","Uruguay",27.4393648534599,57
+"E08_2lpmm_PCA_Global20_Geom","2024","USA","United States",55.5076593055196,3
+"E08_2lpmm_PCA_Global20_Geom","2024","ZAF","South Africa",37.8270529778803,38
+"E09_rfpuro_MM_Varimax_Geom","2023","ARG","Argentina",33.5541885615887,54
+"E09_rfpuro_MM_Varimax_Geom","2023","AUS","Australia",53.9124109618859,19
+"E09_rfpuro_MM_Varimax_Geom","2023","AUT","Austria",52.6690526361916,20
+"E09_rfpuro_MM_Varimax_Geom","2023","BEL","Belgium",57.7973833959459,16
+"E09_rfpuro_MM_Varimax_Geom","2023","BGR","Bulgaria",39.4614925121301,46
+"E09_rfpuro_MM_Varimax_Geom","2023","BLR","Belarus",32.6988078388963,55
+"E09_rfpuro_MM_Varimax_Geom","2023","BOL","Bolivia",18.0378422512224,74
+"E09_rfpuro_MM_Varimax_Geom","2023","BRA","Brazil",45.0366863283144,31
+"E09_rfpuro_MM_Varimax_Geom","2023","CAN","Canada",60.9311905081349,12
+"E09_rfpuro_MM_Varimax_Geom","2023","CHE","Switzerland",73.0644891092921,1
+"E09_rfpuro_MM_Varimax_Geom","2023","CHL","Chile",38.6965566449892,47
+"E09_rfpuro_MM_Varimax_Geom","2023","CHN","China",65.6509680788145,6
+"E09_rfpuro_MM_Varimax_Geom","2023","COL","Colombia",33.6218168515955,53
+"E09_rfpuro_MM_Varimax_Geom","2023","CRI","Costa Rica",28.2514550893594,63
+"E09_rfpuro_MM_Varimax_Geom","2023","CYP","Cyprus",46.9090956374919,29
+"E09_rfpuro_MM_Varimax_Geom","2023","CZE","Czechia",47.1227812077863,27
+"E09_rfpuro_MM_Varimax_Geom","2023","DEU","Germany",61.9443812396441,10
+"E09_rfpuro_MM_Varimax_Geom","2023","DNK","Denmark",57.9125092788295,15
+"E09_rfpuro_MM_Varimax_Geom","2023","EGY","Egypt, Arab Rep.",30.0520237122462,59
+"E09_rfpuro_MM_Varimax_Geom","2023","ESP","Spain",49.5710469175267,26
+"E09_rfpuro_MM_Varimax_Geom","2023","EST","Estonia",41.3129352756263,40
+"E09_rfpuro_MM_Varimax_Geom","2023","FIN","Finland",54.4063268542698,18
+"E09_rfpuro_MM_Varimax_Geom","2023","FRA","France",60.5280580226402,13
+"E09_rfpuro_MM_Varimax_Geom","2023","GBR","United Kingdom",62.7174053551,8
+"E09_rfpuro_MM_Varimax_Geom","2023","GEO","Georgia",29.1700246704495,61
+"E09_rfpuro_MM_Varimax_Geom","2023","GRC","Greece",37.9319280620995,48
+"E09_rfpuro_MM_Varimax_Geom","2023","GTM","Guatemala",25.1361356052841,68
+"E09_rfpuro_MM_Varimax_Geom","2023","HKG","Hong Kong SAR, China",62.0370314010492,9
+"E09_rfpuro_MM_Varimax_Geom","2023","HRV","Croatia",35.9875006190399,51
+"E09_rfpuro_MM_Varimax_Geom","2023","HUN","Hungary",42.1469827006423,38
+"E09_rfpuro_MM_Varimax_Geom","2023","IDN","Indonesia",41.1354500353303,41
+"E09_rfpuro_MM_Varimax_Geom","2023","IND","India",52.3459411843156,23
+"E09_rfpuro_MM_Varimax_Geom","2023","IRL","Ireland",61.1838592082679,11
+"E09_rfpuro_MM_Varimax_Geom","2023","ISR","Israel",49.8947800853007,25
+"E09_rfpuro_MM_Varimax_Geom","2023","ITA","Italy",52.6078486977235,21
+"E09_rfpuro_MM_Varimax_Geom","2023","JPN","Japan",70.5834409279243,3
+"E09_rfpuro_MM_Varimax_Geom","2023","KAZ","Kazakhstan",37.5452646317381,49
+"E09_rfpuro_MM_Varimax_Geom","2023","KEN","Kenya",23.8416680126976,70
+"E09_rfpuro_MM_Varimax_Geom","2023","KOR","Korea, Rep.",69.8658819613965,4
+"E09_rfpuro_MM_Varimax_Geom","2023","KWT","Kuwait",42.5139149704743,36
+"E09_rfpuro_MM_Varimax_Geom","2023","LKA","Sri Lanka",23.8840903701002,69
+"E09_rfpuro_MM_Varimax_Geom","2023","LTU","Lithuania",40.4787349550591,43
+"E09_rfpuro_MM_Varimax_Geom","2023","LUX","Luxembourg",47.0355860989031,28
+"E09_rfpuro_MM_Varimax_Geom","2023","LVA","Latvia",32.6212290878466,56
+"E09_rfpuro_MM_Varimax_Geom","2023","MAR","Morocco",29.9059036704029,60
+"E09_rfpuro_MM_Varimax_Geom","2023","MDA","Moldova",20.7243232071003,73
+"E09_rfpuro_MM_Varimax_Geom","2023","MDG","Madagascar",12.4321276354414,75
+"E09_rfpuro_MM_Varimax_Geom","2023","MEX","Mexico",41.6814383310903,39
+"E09_rfpuro_MM_Varimax_Geom","2023","MKD","North Macedonia",27.1553115551242,65
+"E09_rfpuro_MM_Varimax_Geom","2023","MLT","Malta",40.4544728253896,44
+"E09_rfpuro_MM_Varimax_Geom","2023","MUS","Mauritius",25.6056447182341,67
+"E09_rfpuro_MM_Varimax_Geom","2023","MYS","Malaysia",52.52883943804,22
+"E09_rfpuro_MM_Varimax_Geom","2023","NLD","Netherlands",59.2281627909774,14
+"E09_rfpuro_MM_Varimax_Geom","2023","NOR","Norway",57.5232122707517,17
+"E09_rfpuro_MM_Varimax_Geom","2023","NZL","New Zealand",45.0840543093675,30
+"E09_rfpuro_MM_Varimax_Geom","2023","PAK","Pakistan",23.6719634687205,71
+"E09_rfpuro_MM_Varimax_Geom","2023","PAN","Panama",28.4983846391583,62
+"E09_rfpuro_MM_Varimax_Geom","2023","PER","Peru",25.6330016982454,66
+"E09_rfpuro_MM_Varimax_Geom","2023","PHL","Philippines",35.1629355490408,52
+"E09_rfpuro_MM_Varimax_Geom","2023","POL","Poland",44.5373835012336,32
+"E09_rfpuro_MM_Varimax_Geom","2023","PRT","Portugal",42.5516056256025,35
+"E09_rfpuro_MM_Varimax_Geom","2023","ROU","Romania",36.6286282831515,50
+"E09_rfpuro_MM_Varimax_Geom","2023","RUS","Russian Federation",42.6945171919867,34
+"E09_rfpuro_MM_Varimax_Geom","2023","SGP","Singapore",68.2763930176629,5
+"E09_rfpuro_MM_Varimax_Geom","2023","SLV","El Salvador",21.4870136721499,72
+"E09_rfpuro_MM_Varimax_Geom","2023","SVK","Slovak Republic",40.9429962879656,42
+"E09_rfpuro_MM_Varimax_Geom","2023","SVN","Slovenia",40.411818795599,45
+"E09_rfpuro_MM_Varimax_Geom","2023","SWE","Sweden",63.0481203693224,7
+"E09_rfpuro_MM_Varimax_Geom","2023","THA","Thailand",50.3553782704324,24
+"E09_rfpuro_MM_Varimax_Geom","2023","TUN","Tunisia",27.8881185994145,64
+"E09_rfpuro_MM_Varimax_Geom","2023","TUR","Turkiye",44.1692598773666,33
+"E09_rfpuro_MM_Varimax_Geom","2023","UKR","Ukraine",32.4421676479726,57
+"E09_rfpuro_MM_Varimax_Geom","2023","URY","Uruguay",31.2251689671993,58
+"E09_rfpuro_MM_Varimax_Geom","2023","USA","United States",72.2315342119889,2
+"E09_rfpuro_MM_Varimax_Geom","2023","ZAF","South Africa",42.2493851776452,37
+"E09_rfpuro_MM_Varimax_Geom","2024","ARG","Argentina",33.0117171560632,54
+"E09_rfpuro_MM_Varimax_Geom","2024","AUS","Australia",53.7473049151949,18
+"E09_rfpuro_MM_Varimax_Geom","2024","AUT","Austria",50.7295544655497,23
+"E09_rfpuro_MM_Varimax_Geom","2024","BEL","Belgium",55.8272940635059,17
+"E09_rfpuro_MM_Varimax_Geom","2024","BGR","Bulgaria",40.7496627417172,41
+"E09_rfpuro_MM_Varimax_Geom","2024","BLR","Belarus",33.6459792377455,53
+"E09_rfpuro_MM_Varimax_Geom","2024","BOL","Bolivia",20.6495504157509,74
+"E09_rfpuro_MM_Varimax_Geom","2024","BRA","Brazil",44.6859232002774,31
+"E09_rfpuro_MM_Varimax_Geom","2024","CAN","Canada",60.7362335788265,11
+"E09_rfpuro_MM_Varimax_Geom","2024","CHE","Switzerland",70.9457374031548,2
+"E09_rfpuro_MM_Varimax_Geom","2024","CHL","Chile",38.1622739204737,48
+"E09_rfpuro_MM_Varimax_Geom","2024","CHN","China",63.9813855807439,6
+"E09_rfpuro_MM_Varimax_Geom","2024","COL","Colombia",33.0005501178456,55
+"E09_rfpuro_MM_Varimax_Geom","2024","CRI","Costa Rica",28.9279802927882,61
+"E09_rfpuro_MM_Varimax_Geom","2024","CYP","Cyprus",47.5958257908978,28
+"E09_rfpuro_MM_Varimax_Geom","2024","CZE","Czechia",46.7335716559488,29
+"E09_rfpuro_MM_Varimax_Geom","2024","DEU","Germany",61.0574843172409,8
+"E09_rfpuro_MM_Varimax_Geom","2024","DNK","Denmark",58.6423912800066,14
+"E09_rfpuro_MM_Varimax_Geom","2024","EGY","Egypt, Arab Rep.",25.9956181914598,68
+"E09_rfpuro_MM_Varimax_Geom","2024","ESP","Spain",49.1908586166041,25
+"E09_rfpuro_MM_Varimax_Geom","2024","EST","Estonia",38.2816364675658,46
+"E09_rfpuro_MM_Varimax_Geom","2024","FIN","Finland",53.5016931116829,19
+"E09_rfpuro_MM_Varimax_Geom","2024","FRA","France",59.2014921423939,12
+"E09_rfpuro_MM_Varimax_Geom","2024","GBR","United Kingdom",60.8837248654472,10
+"E09_rfpuro_MM_Varimax_Geom","2024","GEO","Georgia",29.4911912797128,59
+"E09_rfpuro_MM_Varimax_Geom","2024","GRC","Greece",36.0875267261654,51
+"E09_rfpuro_MM_Varimax_Geom","2024","GTM","Guatemala",26.9199626934218,65
+"E09_rfpuro_MM_Varimax_Geom","2024","HKG","Hong Kong SAR, China",61.2352474189207,7
+"E09_rfpuro_MM_Varimax_Geom","2024","HRV","Croatia",36.3093511410272,50
+"E09_rfpuro_MM_Varimax_Geom","2024","HUN","Hungary",42.0379378711015,38
+"E09_rfpuro_MM_Varimax_Geom","2024","IDN","Indonesia",40.5199490349862,43
+"E09_rfpuro_MM_Varimax_Geom","2024","IND","India",51.8774491841021,22
+"E09_rfpuro_MM_Varimax_Geom","2024","IRL","Ireland",59.014441101051,13
+"E09_rfpuro_MM_Varimax_Geom","2024","ISR","Israel",50.4939049874938,24
+"E09_rfpuro_MM_Varimax_Geom","2024","ITA","Italy",52.6891950661466,20
+"E09_rfpuro_MM_Varimax_Geom","2024","JPN","Japan",69.6870683793986,3
+"E09_rfpuro_MM_Varimax_Geom","2024","KAZ","Kazakhstan",38.2336204298843,47
+"E09_rfpuro_MM_Varimax_Geom","2024","KEN","Kenya",24.4004811552128,69
+"E09_rfpuro_MM_Varimax_Geom","2024","KOR","Korea, Rep.",68.2816292058115,4
+"E09_rfpuro_MM_Varimax_Geom","2024","KWT","Kuwait",42.6443390107787,36
+"E09_rfpuro_MM_Varimax_Geom","2024","LKA","Sri Lanka",24.100389959684,70
+"E09_rfpuro_MM_Varimax_Geom","2024","LTU","Lithuania",38.3574830715741,45
+"E09_rfpuro_MM_Varimax_Geom","2024","LUX","Luxembourg",48.503925629909,27
+"E09_rfpuro_MM_Varimax_Geom","2024","LVA","Latvia",31.9243838132341,57
+"E09_rfpuro_MM_Varimax_Geom","2024","MAR","Morocco",28.9541789303748,60
+"E09_rfpuro_MM_Varimax_Geom","2024","MDA","Moldova",20.9357664775613,73
+"E09_rfpuro_MM_Varimax_Geom","2024","MDG","Madagascar",12.9077194154611,75
+"E09_rfpuro_MM_Varimax_Geom","2024","MEX","Mexico",42.6808246287798,35
+"E09_rfpuro_MM_Varimax_Geom","2024","MKD","North Macedonia",27.3867408872943,64
+"E09_rfpuro_MM_Varimax_Geom","2024","MLT","Malta",40.9152869353651,40
+"E09_rfpuro_MM_Varimax_Geom","2024","MUS","Mauritius",26.0377320140971,67
+"E09_rfpuro_MM_Varimax_Geom","2024","MYS","Malaysia",52.0296894346571,21
+"E09_rfpuro_MM_Varimax_Geom","2024","NLD","Netherlands",57.6307478866521,15
+"E09_rfpuro_MM_Varimax_Geom","2024","NOR","Norway",56.6927729421812,16
+"E09_rfpuro_MM_Varimax_Geom","2024","NZL","New Zealand",43.8961138733437,32
+"E09_rfpuro_MM_Varimax_Geom","2024","PAK","Pakistan",23.7044700681207,71
+"E09_rfpuro_MM_Varimax_Geom","2024","PAN","Panama",28.3271878391631,62
+"E09_rfpuro_MM_Varimax_Geom","2024","PER","Peru",26.1304570686495,66
+"E09_rfpuro_MM_Varimax_Geom","2024","PHL","Philippines",34.3879896286249,52
+"E09_rfpuro_MM_Varimax_Geom","2024","POL","Poland",42.9714960557842,34
+"E09_rfpuro_MM_Varimax_Geom","2024","PRT","Portugal",40.9294123498521,39
+"E09_rfpuro_MM_Varimax_Geom","2024","ROU","Romania",36.7295731157318,49
+"E09_rfpuro_MM_Varimax_Geom","2024","RUS","Russian Federation",45.5137661739501,30
+"E09_rfpuro_MM_Varimax_Geom","2024","SGP","Singapore",65.9231852791991,5
+"E09_rfpuro_MM_Varimax_Geom","2024","SLV","El Salvador",23.5297098929659,72
+"E09_rfpuro_MM_Varimax_Geom","2024","SVK","Slovak Republic",40.7342064166566,42
+"E09_rfpuro_MM_Varimax_Geom","2024","SVN","Slovenia",40.1503261641992,44
+"E09_rfpuro_MM_Varimax_Geom","2024","SWE","Sweden",60.976170769303,9
+"E09_rfpuro_MM_Varimax_Geom","2024","THA","Thailand",48.8433191471888,26
+"E09_rfpuro_MM_Varimax_Geom","2024","TUN","Tunisia",28.2400283246108,63
+"E09_rfpuro_MM_Varimax_Geom","2024","TUR","Turkiye",42.4141538695761,37
+"E09_rfpuro_MM_Varimax_Geom","2024","UKR","Ukraine",31.9073482527836,58
+"E09_rfpuro_MM_Varimax_Geom","2024","URY","Uruguay",32.7557756493221,56
+"E09_rfpuro_MM_Varimax_Geom","2024","USA","United States",72.1297733348145,1
+"E09_rfpuro_MM_Varimax_Geom","2024","ZAF","South Africa",43.8780044309924,33
+"E10_rfpuro_MM_Varimax_Lin","2023","ARG","Argentina",35.5288669743231,53
+"E10_rfpuro_MM_Varimax_Lin","2023","AUS","Australia",54.0627790515026,21
+"E10_rfpuro_MM_Varimax_Lin","2023","AUT","Austria",54.2224761406546,19
+"E10_rfpuro_MM_Varimax_Lin","2023","BEL","Belgium",59.0425065232297,15
+"E10_rfpuro_MM_Varimax_Lin","2023","BGR","Bulgaria",40.3014403412438,46
+"E10_rfpuro_MM_Varimax_Lin","2023","BLR","Belarus",35.2852120852023,54
+"E10_rfpuro_MM_Varimax_Lin","2023","BOL","Bolivia",18.916396466682,74
+"E10_rfpuro_MM_Varimax_Lin","2023","BRA","Brazil",45.4670080869922,32
+"E10_rfpuro_MM_Varimax_Lin","2023","CAN","Canada",61.179456109858,12
+"E10_rfpuro_MM_Varimax_Lin","2023","CHE","Switzerland",73.4903112776883,1
+"E10_rfpuro_MM_Varimax_Lin","2023","CHL","Chile",39.0473643749968,49
+"E10_rfpuro_MM_Varimax_Lin","2023","CHN","China",66.3154224893125,6
+"E10_rfpuro_MM_Varimax_Lin","2023","COL","Colombia",34.8877845103824,55
+"E10_rfpuro_MM_Varimax_Lin","2023","CRI","Costa Rica",29.4375057853132,61
+"E10_rfpuro_MM_Varimax_Lin","2023","CYP","Cyprus",47.1178417139689,29
+"E10_rfpuro_MM_Varimax_Lin","2023","CZE","Czechia",49.4688689732229,27
+"E10_rfpuro_MM_Varimax_Lin","2023","DEU","Germany",63.0447843004145,11
+"E10_rfpuro_MM_Varimax_Lin","2023","DNK","Denmark",58.3123266080124,16
+"E10_rfpuro_MM_Varimax_Lin","2023","EGY","Egypt, Arab Rep.",30.7839291366161,59
+"E10_rfpuro_MM_Varimax_Lin","2023","ESP","Spain",50.2009257829391,26
+"E10_rfpuro_MM_Varimax_Lin","2023","EST","Estonia",42.6639123556403,39
+"E10_rfpuro_MM_Varimax_Lin","2023","FIN","Finland",56.0169896479421,18
+"E10_rfpuro_MM_Varimax_Lin","2023","FRA","France",61.1562204062931,13
+"E10_rfpuro_MM_Varimax_Lin","2023","GBR","United Kingdom",63.6507710892032,10
+"E10_rfpuro_MM_Varimax_Lin","2023","GEO","Georgia",29.2857515390087,62
+"E10_rfpuro_MM_Varimax_Lin","2023","GRC","Greece",38.8849381096832,50
+"E10_rfpuro_MM_Varimax_Lin","2023","GTM","Guatemala",25.424099730333,68
+"E10_rfpuro_MM_Varimax_Lin","2023","HKG","Hong Kong SAR, China",64.6028206313039,7
+"E10_rfpuro_MM_Varimax_Lin","2023","HRV","Croatia",37.3118216866428,51
+"E10_rfpuro_MM_Varimax_Lin","2023","HUN","Hungary",44.2680523214814,34
+"E10_rfpuro_MM_Varimax_Lin","2023","IDN","Indonesia",41.8770784737332,43
+"E10_rfpuro_MM_Varimax_Lin","2023","IND","India",53.8905570488649,22
+"E10_rfpuro_MM_Varimax_Lin","2023","IRL","Ireland",63.7832490015997,9
+"E10_rfpuro_MM_Varimax_Lin","2023","ISR","Israel",54.192413379951,20
+"E10_rfpuro_MM_Varimax_Lin","2023","ITA","Italy",53.0359595308014,23
+"E10_rfpuro_MM_Varimax_Lin","2023","JPN","Japan",70.9950170449911,3
+"E10_rfpuro_MM_Varimax_Lin","2023","KAZ","Kazakhstan",39.6133010242356,48
+"E10_rfpuro_MM_Varimax_Lin","2023","KEN","Kenya",24.2056882889854,71
+"E10_rfpuro_MM_Varimax_Lin","2023","KOR","Korea, Rep.",70.2682969541778,4
+"E10_rfpuro_MM_Varimax_Lin","2023","KWT","Kuwait",43.1859858249994,37
+"E10_rfpuro_MM_Varimax_Lin","2023","LKA","Sri Lanka",24.4865161343097,70
+"E10_rfpuro_MM_Varimax_Lin","2023","LTU","Lithuania",41.7354296054927,44
+"E10_rfpuro_MM_Varimax_Lin","2023","LUX","Luxembourg",47.9002701989186,28
+"E10_rfpuro_MM_Varimax_Lin","2023","LVA","Latvia",34.3276809744248,57
+"E10_rfpuro_MM_Varimax_Lin","2023","MAR","Morocco",30.1943119722237,60
+"E10_rfpuro_MM_Varimax_Lin","2023","MDA","Moldova",22.6201119045027,72
+"E10_rfpuro_MM_Varimax_Lin","2023","MDG","Madagascar",12.732685450316,75
+"E10_rfpuro_MM_Varimax_Lin","2023","MEX","Mexico",42.3737993195396,40
+"E10_rfpuro_MM_Varimax_Lin","2023","MKD","North Macedonia",28.4626584424588,64
+"E10_rfpuro_MM_Varimax_Lin","2023","MLT","Malta",40.7739324548836,45
+"E10_rfpuro_MM_Varimax_Lin","2023","MUS","Mauritius",26.1743870929828,66
+"E10_rfpuro_MM_Varimax_Lin","2023","MYS","Malaysia",52.8100109119964,24
+"E10_rfpuro_MM_Varimax_Lin","2023","NLD","Netherlands",60.0287588075474,14
+"E10_rfpuro_MM_Varimax_Lin","2023","NOR","Norway",57.8310795752949,17
+"E10_rfpuro_MM_Varimax_Lin","2023","NZL","New Zealand",45.1384135207275,33
+"E10_rfpuro_MM_Varimax_Lin","2023","PAK","Pakistan",25.3790909930774,69
+"E10_rfpuro_MM_Varimax_Lin","2023","PAN","Panama",29.2620582861463,63
+"E10_rfpuro_MM_Varimax_Lin","2023","PER","Peru",25.8939485810053,67
+"E10_rfpuro_MM_Varimax_Lin","2023","PHL","Philippines",36.7876870761155,52
+"E10_rfpuro_MM_Varimax_Lin","2023","POL","Poland",46.6545834214475,30
+"E10_rfpuro_MM_Varimax_Lin","2023","PRT","Portugal",43.1548983424939,38
+"E10_rfpuro_MM_Varimax_Lin","2023","ROU","Romania",40.1849443974872,47
+"E10_rfpuro_MM_Varimax_Lin","2023","RUS","Russian Federation",43.4388498906706,36
+"E10_rfpuro_MM_Varimax_Lin","2023","SGP","Singapore",68.6064853936114,5
+"E10_rfpuro_MM_Varimax_Lin","2023","SLV","El Salvador",22.1562930932267,73
+"E10_rfpuro_MM_Varimax_Lin","2023","SVK","Slovak Republic",42.1612924886945,42
+"E10_rfpuro_MM_Varimax_Lin","2023","SVN","Slovenia",42.338257640861,41
+"E10_rfpuro_MM_Varimax_Lin","2023","SWE","Sweden",64.0060529752431,8
+"E10_rfpuro_MM_Varimax_Lin","2023","THA","Thailand",50.4055980966827,25
+"E10_rfpuro_MM_Varimax_Lin","2023","TUN","Tunisia",28.3307053372881,65
+"E10_rfpuro_MM_Varimax_Lin","2023","TUR","Turkiye",45.589921415498,31
+"E10_rfpuro_MM_Varimax_Lin","2023","UKR","Ukraine",34.365699073748,56
+"E10_rfpuro_MM_Varimax_Lin","2023","URY","Uruguay",31.5353467516143,58
+"E10_rfpuro_MM_Varimax_Lin","2023","USA","United States",73.0406136006435,2
+"E10_rfpuro_MM_Varimax_Lin","2023","ZAF","South Africa",43.5939496695982,35
+"E10_rfpuro_MM_Varimax_Lin","2024","ARG","Argentina",34.2001033096155,55
+"E10_rfpuro_MM_Varimax_Lin","2024","AUS","Australia",53.9212714601423,20
+"E10_rfpuro_MM_Varimax_Lin","2024","AUT","Austria",52.0182741180842,24
+"E10_rfpuro_MM_Varimax_Lin","2024","BEL","Belgium",56.5994175269794,17
+"E10_rfpuro_MM_Varimax_Lin","2024","BGR","Bulgaria",41.6231897941944,41
+"E10_rfpuro_MM_Varimax_Lin","2024","BLR","Belarus",35.5374469483888,53
+"E10_rfpuro_MM_Varimax_Lin","2024","BOL","Bolivia",21.3850583678489,74
+"E10_rfpuro_MM_Varimax_Lin","2024","BRA","Brazil",45.108527506062,32
+"E10_rfpuro_MM_Varimax_Lin","2024","CAN","Canada",60.9326068790374,12
+"E10_rfpuro_MM_Varimax_Lin","2024","CHE","Switzerland",71.3111338939942,2
+"E10_rfpuro_MM_Varimax_Lin","2024","CHL","Chile",38.3931464558103,49
+"E10_rfpuro_MM_Varimax_Lin","2024","CHN","China",64.5894981807946,6
+"E10_rfpuro_MM_Varimax_Lin","2024","COL","Colombia",34.2039541654996,54
+"E10_rfpuro_MM_Varimax_Lin","2024","CRI","Costa Rica",29.7583097475813,59
+"E10_rfpuro_MM_Varimax_Lin","2024","CYP","Cyprus",47.9580389311163,29
+"E10_rfpuro_MM_Varimax_Lin","2024","CZE","Czechia",48.7837204624434,28
+"E10_rfpuro_MM_Varimax_Lin","2024","DEU","Germany",61.920036507193,8
+"E10_rfpuro_MM_Varimax_Lin","2024","DNK","Denmark",58.9046717414814,14
+"E10_rfpuro_MM_Varimax_Lin","2024","EGY","Egypt, Arab Rep.",27.5873740473364,65
+"E10_rfpuro_MM_Varimax_Lin","2024","ESP","Spain",49.7387649675611,26
+"E10_rfpuro_MM_Varimax_Lin","2024","EST","Estonia",39.6199088616095,48
+"E10_rfpuro_MM_Varimax_Lin","2024","FIN","Finland",54.980013405462,18
+"E10_rfpuro_MM_Varimax_Lin","2024","FRA","France",59.826534116511,13
+"E10_rfpuro_MM_Varimax_Lin","2024","GBR","United Kingdom",61.7910560210804,9
+"E10_rfpuro_MM_Varimax_Lin","2024","GEO","Georgia",29.6622067006071,61
+"E10_rfpuro_MM_Varimax_Lin","2024","GRC","Greece",36.9677324605812,51
+"E10_rfpuro_MM_Varimax_Lin","2024","GTM","Guatemala",27.1560527110461,66
+"E10_rfpuro_MM_Varimax_Lin","2024","HKG","Hong Kong SAR, China",63.7452627203636,7
+"E10_rfpuro_MM_Varimax_Lin","2024","HRV","Croatia",37.542924312738,50
+"E10_rfpuro_MM_Varimax_Lin","2024","HUN","Hungary",44.2009667168215,35
+"E10_rfpuro_MM_Varimax_Lin","2024","IDN","Indonesia",41.393688776601,43
+"E10_rfpuro_MM_Varimax_Lin","2024","IND","India",53.1753110704084,22
+"E10_rfpuro_MM_Varimax_Lin","2024","IRL","Ireland",61.6573348324826,11
+"E10_rfpuro_MM_Varimax_Lin","2024","ISR","Israel",54.2638506813353,19
+"E10_rfpuro_MM_Varimax_Lin","2024","ITA","Italy",53.1836003742733,21
+"E10_rfpuro_MM_Varimax_Lin","2024","JPN","Japan",70.0503332431653,3
+"E10_rfpuro_MM_Varimax_Lin","2024","KAZ","Kazakhstan",40.0006569106466,46
+"E10_rfpuro_MM_Varimax_Lin","2024","KEN","Kenya",24.6812656752206,71
+"E10_rfpuro_MM_Varimax_Lin","2024","KOR","Korea, Rep.",68.8661464629868,4
+"E10_rfpuro_MM_Varimax_Lin","2024","KWT","Kuwait",43.3885924757619,37
+"E10_rfpuro_MM_Varimax_Lin","2024","LKA","Sri Lanka",25.0859207798877,70
+"E10_rfpuro_MM_Varimax_Lin","2024","LTU","Lithuania",39.7018270164588,47
+"E10_rfpuro_MM_Varimax_Lin","2024","LUX","Luxembourg",49.7443011002954,25
+"E10_rfpuro_MM_Varimax_Lin","2024","LVA","Latvia",33.3526008552796,57
+"E10_rfpuro_MM_Varimax_Lin","2024","MAR","Morocco",29.2307693332777,62
+"E10_rfpuro_MM_Varimax_Lin","2024","MDA","Moldova",22.4615335017984,73
+"E10_rfpuro_MM_Varimax_Lin","2024","MDG","Madagascar",13.1005717454632,75
+"E10_rfpuro_MM_Varimax_Lin","2024","MEX","Mexico",43.2446072790109,38
+"E10_rfpuro_MM_Varimax_Lin","2024","MKD","North Macedonia",28.8468152430939,63
+"E10_rfpuro_MM_Varimax_Lin","2024","MLT","Malta",41.2092169282517,44
+"E10_rfpuro_MM_Varimax_Lin","2024","MUS","Mauritius",26.8411060684447,67
+"E10_rfpuro_MM_Varimax_Lin","2024","MYS","Malaysia",52.2850085149708,23
+"E10_rfpuro_MM_Varimax_Lin","2024","NLD","Netherlands",58.2661480521365,15
+"E10_rfpuro_MM_Varimax_Lin","2024","NOR","Norway",57.0013005049965,16
+"E10_rfpuro_MM_Varimax_Lin","2024","NZL","New Zealand",44.2299884542028,34
+"E10_rfpuro_MM_Varimax_Lin","2024","PAK","Pakistan",25.4501147429085,69
+"E10_rfpuro_MM_Varimax_Lin","2024","PAN","Panama",29.7455156221602,60
+"E10_rfpuro_MM_Varimax_Lin","2024","PER","Peru",26.3628866044118,68
+"E10_rfpuro_MM_Varimax_Lin","2024","PHL","Philippines",35.5647302755679,52
+"E10_rfpuro_MM_Varimax_Lin","2024","POL","Poland",44.8319965210795,33
+"E10_rfpuro_MM_Varimax_Lin","2024","PRT","Portugal",41.4828008285294,42
+"E10_rfpuro_MM_Varimax_Lin","2024","ROU","Romania",40.217303966468,45
+"E10_rfpuro_MM_Varimax_Lin","2024","RUS","Russian Federation",45.9943333865286,30
+"E10_rfpuro_MM_Varimax_Lin","2024","SGP","Singapore",66.2602255794501,5
+"E10_rfpuro_MM_Varimax_Lin","2024","SLV","El Salvador",24.2156644554929,72
+"E10_rfpuro_MM_Varimax_Lin","2024","SVK","Slovak Republic",42.0559445189703,39
+"E10_rfpuro_MM_Varimax_Lin","2024","SVN","Slovenia",41.8996072573292,40
+"E10_rfpuro_MM_Varimax_Lin","2024","SWE","Sweden",61.7689142913147,10
+"E10_rfpuro_MM_Varimax_Lin","2024","THA","Thailand",48.9198204817839,27
+"E10_rfpuro_MM_Varimax_Lin","2024","TUN","Tunisia",28.7527576609967,64
+"E10_rfpuro_MM_Varimax_Lin","2024","TUR","Turkiye",44.0276898738112,36
+"E10_rfpuro_MM_Varimax_Lin","2024","UKR","Ukraine",33.4247327568435,56
+"E10_rfpuro_MM_Varimax_Lin","2024","URY","Uruguay",33.1077259877126,58
+"E10_rfpuro_MM_Varimax_Lin","2024","USA","United States",73.0347938350595,1
+"E10_rfpuro_MM_Varimax_Lin","2024","ZAF","South Africa",45.1098281337462,31
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","ARG","Argentina",30.5617999912616,52
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","AUS","Australia",51.1933268904735,19
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","AUT","Austria",50.3479786325034,21
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","BEL","Belgium",53.0998401164966,15
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","BGR","Bulgaria",31.7495429320585,49
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","BLR","Belarus",29.5387134272979,56
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","BOL","Bolivia",20.2229436935914,74
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","BRA","Brazil",40.8968818297947,34
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","CAN","Canada",58.1426006814744,8
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","CHE","Switzerland",68.5382069681569,1
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","CHL","Chile",34.4768728282279,45
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","CHN","China",52.6124875835255,16
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","COL","Colombia",29.8809233837253,54
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","CRI","Costa Rica",22.4809889386887,68
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","CYP","Cyprus",39.7153437405981,36
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","CZE","Czechia",42.2638816675821,30
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","DEU","Germany",60.0379920904946,7
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","DNK","Denmark",51.5338522762547,17
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","EGY","Egypt, Arab Rep.",29.4816275245374,57
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","ESP","Spain",49.4342456032202,22
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","EST","Estonia",34.6094562771136,44
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","FIN","Finland",51.1192432096832,20
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","FRA","France",55.3817954905852,13
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","GBR","United Kingdom",61.1962620831415,5
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","GEO","Georgia",22.8299714304845,66
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","GRC","Greece",34.7168353130365,43
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","GTM","Guatemala",23.6788204177104,64
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","HKG","Hong Kong SAR, China",56.1055231613057,12
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","HRV","Croatia",31.0894041385724,51
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","HUN","Hungary",40.9160149143649,33
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","IDN","Indonesia",33.4835490879944,47
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","IND","India",43.645351018844,28
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","IRL","Ireland",60.9102354997248,6
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","ISR","Israel",46.0482312837096,25
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","ITA","Italy",49.4169083300223,23
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","JPN","Japan",65.3203796800343,3
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","KAZ","Kazakhstan",25.5516016759093,61
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","KEN","Kenya",20.7719958626311,73
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","KOR","Korea, Rep.",58.0865175669476,9
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","KWT","Kuwait",44.8121370652662,26
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","LKA","Sri Lanka",22.1246486820842,69
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","LTU","Lithuania",29.8997688929602,53
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","LUX","Luxembourg",51.5241950040179,18
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","LVA","Latvia",31.3410324750405,50
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","MAR","Morocco",27.4063084424599,58
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","MDA","Moldova",21.3273541727631,71
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","MDG","Madagascar",10.2972859110905,75
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","MEX","Mexico",39.5281455002892,37
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","MKD","North Macedonia",22.8460310049787,65
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","MLT","Malta",39.2785879408842,38
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","MUS","Mauritius",22.6776106857355,67
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","MYS","Malaysia",48.6028178810834,24
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","NLD","Netherlands",57.7695230258897,11
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","NOR","Norway",53.5051040381298,14
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","NZL","New Zealand",42.5517461136741,29
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","PAK","Pakistan",21.0706669869555,72
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","PAN","Panama",25.4987321274856,62
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","PER","Peru",24.6081744616741,63
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","PHL","Philippines",29.790791606599,55
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","POL","Poland",38.4099322865662,39
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","PRT","Portugal",40.2183094716195,35
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","ROU","Romania",33.899681588678,46
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","RUS","Russian Federation",44.2579886693872,27
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","SGP","Singapore",64.5826960317864,4
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","SLV","El Salvador",21.8390448419842,70
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","SVK","Slovak Republic",35.6019553645433,41
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","SVN","Slovenia",36.4490487947456,40
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","SWE","Sweden",57.9780693613127,10
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","THA","Thailand",41.9929443933286,31
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","TUN","Tunisia",26.8023161319439,59
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","TUR","Turkiye",35.4477647642888,42
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","UKR","Ukraine",32.1783049713628,48
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","URY","Uruguay",26.6162116339209,60
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","USA","United States",67.0807176807197,2
+"E01_Base_2lpmm_MM_Varimax_Geom","1995-2024","ZAF","South Africa",41.378031942422,32
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","ARG","Argentina",33.0415480865457,50
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","AUS","Australia",51.3048085017062,20
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","AUT","Austria",51.1886984847109,21
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","BEL","Belgium",53.7127256958203,15
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","BGR","Bulgaria",32.6201748628739,51
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","BLR","Belarus",34.0354926522144,48
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","BOL","Bolivia",21.7928359246881,72
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","BRA","Brazil",41.2204304841467,34
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","CAN","Canada",58.330451929106,11
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","CHE","Switzerland",69.0245278252192,1
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","CHL","Chile",34.9614698497002,47
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","CHN","China",53.4147233516672,16
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","COL","Colombia",31.3970072523795,55
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","CRI","Costa Rica",24.5807228920523,64
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","CYP","Cyprus",40.9149716430279,35
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","CZE","Czechia",44.1941532663148,29
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","DEU","Germany",60.7542096939541,7
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","DNK","Denmark",52.0766645030915,19
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","EGY","Egypt, Arab Rep.",30.3317806754369,57
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","ESP","Spain",49.6806850474678,23
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","EST","Estonia",35.632620515598,44
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","FIN","Finland",53.2606224065667,17
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","FRA","France",56.1964292763001,13
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","GBR","United Kingdom",61.9916743881385,6
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","GEO","Georgia",23.4661114685291,67
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","GRC","Greece",35.206682045357,45
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","GTM","Guatemala",24.2704283343402,65
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","HKG","Hong Kong SAR, China",58.2737980157822,12
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","HRV","Croatia",32.08259371307,52
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","HUN","Hungary",41.9232214576119,33
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","IDN","Indonesia",35.1948473942313,46
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","IND","India",45.4725071064489,28
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","IRL","Ireland",62.0696440212645,5
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","ISR","Israel",49.4716077876277,24
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","ITA","Italy",49.790754716627,22
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","JPN","Japan",65.6553934648966,3
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","KAZ","Kazakhstan",29.2656174172502,58
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","KEN","Kenya",21.1417254623085,74
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","KOR","Korea, Rep.",59.2989702064232,8
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","KWT","Kuwait",45.5051223209852,27
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","LKA","Sri Lanka",22.7384592157373,69
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","LTU","Lithuania",31.8809439179677,54
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","LUX","Luxembourg",52.2779614320865,18
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","LVA","Latvia",32.0469820192567,53
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","MAR","Morocco",27.6897876924936,59
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","MDA","Moldova",22.3234650497573,71
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","MDG","Madagascar",11.1808122182163,75
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","MEX","Mexico",40.1986892112883,37
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","MKD","North Macedonia",23.4035879012364,68
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","MLT","Malta",40.1272948387019,38
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","MUS","Mauritius",23.7011575231577,66
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","MYS","Malaysia",48.981040041384,25
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","NLD","Netherlands",58.3338940963401,10
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","NOR","Norway",54.1160447430661,14
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","NZL","New Zealand",42.7117142361372,30
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","PAK","Pakistan",21.7637492939764,73
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","PAN","Panama",27.6586103276956,60
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","PER","Peru",24.9232805460001,63
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","PHL","Philippines",30.9491941000685,56
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","POL","Poland",39.6007723548696,39
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","PRT","Portugal",40.4546462572535,36
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","ROU","Romania",35.8956749978483,43
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","RUS","Russian Federation",46.4903501848556,26
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","SGP","Singapore",64.7119460958725,4
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","SLV","El Salvador",22.66497998542,70
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","SVK","Slovak Republic",37.0794313365532,41
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","SVN","Slovenia",38.3168765562385,40
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","SWE","Sweden",58.9026755092578,9
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","THA","Thailand",42.5870405022499,31
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","TUN","Tunisia",27.3508869695401,62
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","TUR","Turkiye",36.4288012721131,42
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","UKR","Ukraine",33.6373273561049,49
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","URY","Uruguay",27.4008493219638,61
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","USA","United States",67.8366983399066,2
+"E02_2lpmm_MM_Varimax_Lin","1995-2024","ZAF","South Africa",42.4067237278067,32
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","ARG","Argentina",30.9710195428805,51
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","AUS","Australia",49.7678313683466,18
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","AUT","Austria",48.3763545469707,22
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","BEL","Belgium",51.8009092064786,14
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","BGR","Bulgaria",31.1306743578451,50
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","BLR","Belarus",29.0576851699384,55
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","BOL","Bolivia",19.9995793512694,74
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","BRA","Brazil",40.5141711271794,33
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","CAN","Canada",55.7225073697438,11
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","CHE","Switzerland",66.091455559678,1
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","CHL","Chile",34.565069947393,44
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","CHN","China",51.3905387186096,15
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","COL","Colombia",28.7345488461112,56
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","CRI","Costa Rica",23.4830179753245,66
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","CYP","Cyprus",39.6142327876701,36
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","CZE","Czechia",41.4958203019592,30
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","DEU","Germany",57.3690308601142,7
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","DNK","Denmark",49.855355609358,17
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","EGY","Egypt, Arab Rep.",28.3869279836708,57
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","ESP","Spain",47.7204517520339,23
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","EST","Estonia",34.6263820825808,43
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","FIN","Finland",48.5490914473641,21
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","FRA","France",53.8212458169979,13
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","GBR","United Kingdom",58.3804233572513,6
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","GEO","Georgia",23.6948857255334,65
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","GRC","Greece",33.6922543018359,45
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","GTM","Guatemala",24.1763157302267,64
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","HKG","Hong Kong SAR, China",55.8873866840983,10
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","HRV","Croatia",30.4080845671852,53
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","HUN","Hungary",40.8808705760622,31
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","IDN","Indonesia",33.224832232833,46
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","IND","India",42.4477852261563,27
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","IRL","Ireland",59.0471339835046,5
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","ISR","Israel",44.1537436693466,25
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","ITA","Italy",47.1530619380515,24
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","JPN","Japan",62.2925209187043,4
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","KAZ","Kazakhstan",26.0862349455946,61
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","KEN","Kenya",22.1090549888611,71
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","KOR","Korea, Rep.",56.3572855615386,9
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","KWT","Kuwait",40.6771341817025,32
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","LKA","Sri Lanka",22.1254083090107,70
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","LTU","Lithuania",29.9001855782763,54
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","LUX","Luxembourg",49.5528515830937,19
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","LVA","Latvia",31.4790510639028,49
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","MAR","Morocco",27.8145693323302,58
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","MDA","Moldova",22.7481277927594,67
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","MDG","Madagascar",11.5072760067626,75
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","MEX","Mexico",38.9771822144673,37
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","MKD","North Macedonia",22.7356567178439,68
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","MLT","Malta",39.7107316387055,34
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","MUS","Mauritius",22.6220674757343,69
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","MYS","Malaysia",48.8514919416679,20
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","NLD","Netherlands",56.8329914105174,8
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","NOR","Norway",50.7603761671316,16
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","NZL","New Zealand",42.5750720983701,26
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","PAK","Pakistan",21.0706117904247,73
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","PAN","Panama",25.9035803945193,62
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","PER","Peru",24.9905597529704,63
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","PHL","Philippines",30.7425690556746,52
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","POL","Poland",37.2567551719234,39
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","PRT","Portugal",38.597119978294,38
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","ROU","Romania",33.0509641379761,47
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","RUS","Russian Federation",41.9836843447591,28
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","SGP","Singapore",64.2482913700957,2
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","SLV","El Salvador",21.9049091557375,72
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","SVK","Slovak Republic",34.6758071586784,42
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","SVN","Slovenia",35.2617487134091,40
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","SWE","Sweden",55.5331739094414,12
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","THA","Thailand",41.5713558221471,29
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","TUN","Tunisia",26.5941221733808,60
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","TUR","Turkiye",34.7100226625386,41
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","UKR","Ukraine",31.7629615390783,48
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","URY","Uruguay",27.7431367212596,59
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","USA","United States",63.9598977041107,3
+"E03_2lpmm_MM_PesosIguales_Geom","1995-2024","ZAF","South Africa",39.6753177416696,35
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","ARG","Argentina",33.7176604948005,48
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","AUS","Australia",49.95762299,20
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","AUT","Austria",49.3401764716081,21
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","BEL","Belgium",52.441567515689,15
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","BGR","Bulgaria",32.0227373762837,53
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","BLR","Belarus",33.2707617936109,49
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","BOL","Bolivia",21.3231715302658,74
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","BRA","Brazil",40.906018838438,33
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","CAN","Canada",55.9650575521312,12
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","CHE","Switzerland",66.6018042406367,1
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","CHL","Chile",34.9887506904893,45
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","CHN","China",52.5646423182389,14
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","COL","Colombia",30.0173474622374,56
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","CRI","Costa Rica",26.2245369254767,63
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","CYP","Cyprus",40.652574016778,35
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","CZE","Czechia",43.4949938271887,28
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","DEU","Germany",58.1819397563041,7
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","DNK","Denmark",50.5176415344743,19
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","EGY","Egypt, Arab Rep.",29.0850445561321,57
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","ESP","Spain",47.9725674064625,23
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","EST","Estonia",35.690514095056,43
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","FIN","Finland",50.6095379602139,18
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","FRA","France",54.7794366785238,13
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","GBR","United Kingdom",59.317882568195,6
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","GEO","Georgia",24.3777505976009,66
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","GRC","Greece",34.3141022809549,47
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","GTM","Guatemala",25.039592568489,65
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","HKG","Hong Kong SAR, China",58.1097860669991,8
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","HRV","Croatia",31.3744753471773,55
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","HUN","Hungary",41.980121253744,31
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","IDN","Indonesia",35.0458139170075,44
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","IND","India",43.8330340977513,26
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","IRL","Ireland",60.2402930123836,5
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","ISR","Israel",47.594603413039,24
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","ITA","Italy",47.5610975983269,25
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","JPN","Japan",62.7605096484743,4
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","KAZ","Kazakhstan",29.0074037557307,58
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","KEN","Kenya",22.5441951923756,72
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","KOR","Korea, Rep.",57.9055651737691,9
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","KWT","Kuwait",41.1929994663688,32
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","LKA","Sri Lanka",23.0945324627455,70
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","LTU","Lithuania",31.6797957077364,54
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","LUX","Luxembourg",50.6265757988358,17
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","LVA","Latvia",32.1266252840168,52
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","MAR","Morocco",28.2882814749653,61
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","MDA","Moldova",24.3616538163353,67
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","MDG","Madagascar",12.8036264494262,75
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","MEX","Mexico",39.6147193212863,37
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","MKD","North Macedonia",23.3110991041675,69
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","MLT","Malta",40.6998830579557,34
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","MUS","Mauritius",23.8565583782163,68
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","MYS","Malaysia",49.2490546082751,22
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","NLD","Netherlands",57.5448405860092,10
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","NOR","Norway",51.2522504286844,16
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","NZL","New Zealand",42.8969293319737,29
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","PAK","Pakistan",21.5598552669424,73
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","PAN","Panama",28.8437778923322,59
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","PER","Peru",25.3986657037107,64
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","PHL","Philippines",32.3667873380167,51
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","POL","Poland",38.4471419025411,39
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","PRT","Portugal",38.8717337149835,38
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","ROU","Romania",34.976368488023,46
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","RUS","Russian Federation",43.8189249665696,27
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","SGP","Singapore",64.579288701614,3
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","SLV","El Salvador",22.7266653499656,71
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","SVK","Slovak Republic",36.163217112665,41
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","SVN","Slovenia",37.0761131386611,40
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","SWE","Sweden",56.5417116232024,11
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","THA","Thailand",42.2774214699267,30
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","TUN","Tunisia",27.1143474697694,62
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","TUR","Turkiye",35.8399261720069,42
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","UKR","Ukraine",33.2680147110193,50
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","URY","Uruguay",28.7869035665795,60
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","USA","United States",64.7108675221934,2
+"E04_2lpmm_MM_PesosIguales_Lin","1995-2024","ZAF","South Africa",40.545104405141,36
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","ARG","Argentina",-0.311449523287653,50
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","AUS","Australia",0.405545172746786,20
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","AUT","Austria",0.399123284513249,21
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","BEL","Belgium",0.514525123345027,15
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","BGR","Bulgaria",-0.322562784649075,51
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","BLR","Belarus",-0.242244186677456,48
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","BOL","Bolivia",-0.741516780338208,72
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","BRA","Brazil",0.00176690583500088,36
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","CAN","Canada",0.693872823596654,12
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","CHE","Switzerland",1.1330003655182,1
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","CHL","Chile",-0.228896804326284,46
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","CHN","China",0.498637600692751,16
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","COL","Colombia",-0.352231250744723,55
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","CRI","Costa Rica",-0.64509178680521,65
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","CYP","Cyprus",0.0233779070096311,34
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","CZE","Czechia",0.140773484211079,29
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","DEU","Germany",0.771514497887435,7
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","DNK","Denmark",0.427239923041735,19
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","EGY","Egypt, Arab Rep.",-0.411674303873779,57
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","ESP","Spain",0.341137380167873,24
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","EST","Estonia",-0.191265813103633,44
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","FIN","Finland",0.495828456705816,17
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","FRA","France",0.58965983289381,13
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","GBR","United Kingdom",0.823523274936472,6
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","GEO","Georgia",-0.681662396929587,67
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","GRC","Greece",-0.236989682193714,47
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","GTM","Guatemala",-0.641471844488167,64
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","HKG","Hong Kong SAR, China",0.731407490762752,8
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","HRV","Croatia",-0.348557681402036,54
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","HUN","Hungary",0.0563302495257381,32
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","IDN","Indonesia",-0.20363236076245,45
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","IND","India",0.218229670372448,28
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","IRL","Ireland",0.883370844951212,5
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","ISR","Israel",0.345789222833184,22
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","ITA","Italy",0.338993156810988,25
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","JPN","Japan",0.962542188240114,4
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","KAZ","Kazakhstan",-0.439482391893768,58
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","KEN","Kenya",-0.778285129525139,74
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","KOR","Korea, Rep.",0.727014469310119,9
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","KWT","Kuwait",0.242878711918477,26
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","LKA","Sri Lanka",-0.703755860195212,69
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","LTU","Lithuania",-0.344153578072509,53
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","LUX","Luxembourg",0.474594252460077,18
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","LVA","Latvia",-0.337121351331406,52
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","MAR","Morocco",-0.523371251008074,60
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","MDA","Moldova",-0.721426584091679,71
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","MDG","Madagascar",-1.17162675432867,75
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","MEX","Mexico",-0.0195712776524887,37
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","MKD","North Macedonia",-0.682290186939116,68
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","MLT","Malta",0.00403543590013183,35
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","MUS","Mauritius",-0.680596541015128,66
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","MYS","Malaysia",0.345003350300676,23
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","NLD","Netherlands",0.70643220754506,11
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","NOR","Norway",0.531287175560318,14
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","NZL","New Zealand",0.0559739834304443,33
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","PAK","Pakistan",-0.755631073024935,73
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","PAN","Panama",-0.51815240644835,59
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","PER","Peru",-0.630678813518465,63
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","PHL","Philippines",-0.376990341693396,56
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","POL","Poland",-0.0576619749825977,39
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","PRT","Portugal",-0.0294125831424065,38
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","ROU","Romania",-0.185385651991495,43
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","RUS","Russian Federation",0.229997993664155,27
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","SGP","Singapore",0.978008662271994,3
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","SLV","El Salvador",-0.707136224166668,70
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","SVK","Slovak Republic",-0.143612131645578,41
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","SVN","Slovenia",-0.100341686315254,40
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","SWE","Sweden",0.714289441272593,10
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","THA","Thailand",0.0740478120621201,30
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","TUN","Tunisia",-0.534126355065333,62
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","TUR","Turkiye",-0.179672848446868,42
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","UKR","Ukraine",-0.287054761459353,49
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","URY","Uruguay",-0.527297281625249,61
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","USA","United States",1.04524581681792,2
+"E05_2lpmm_Zscore_Varimax_Lin","1995-2024","ZAF","South Africa",0.0690840700490721,31
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","ARG","Argentina",-0.26174729167701,49
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","AUS","Australia",0.382319858582743,21
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","AUT","Austria",0.356022671000366,22
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","BEL","Belgium",0.500094894038414,15
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","BGR","Bulgaria",-0.322952775135129,53
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","BLR","Belarus",-0.251310221503791,48
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","BOL","Bolivia",-0.739262153435528,73
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","BRA","Brazil",0.0162413496568656,36
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","CAN","Canada",0.629865390146364,12
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","CHE","Switzerland",1.07451500915572,1
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","CHL","Chile",-0.196686649484419,45
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","CHN","China",0.50030454906338,14
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","COL","Colombia",-0.386003859593026,56
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","CRI","Costa Rica",-0.550511584354321,63
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","CYP","Cyprus",0.0550597586061228,34
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","CZE","Czechia",0.141964509511617,28
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","DEU","Germany",0.699794061155862,10
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","DNK","Denmark",0.39742545669914,19
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","EGY","Egypt, Arab Rep.",-0.440872849991748,58
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","ESP","Spain",0.304334176645808,23
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","EST","Estonia",-0.158220602833486,42
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","FIN","Finland",0.4176057828874,18
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","FRA","France",0.567132366801791,13
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","GBR","United Kingdom",0.749814506137701,7
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","GEO","Georgia",-0.61985806915317,67
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","GRC","Greece",-0.247271037138859,47
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","GTM","Guatemala",-0.588412111201148,65
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","HKG","Hong Kong SAR, China",0.780516061421782,6
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","HRV","Croatia",-0.351468453126732,55
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","HUN","Hungary",0.0935398443087422,30
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","IDN","Indonesia",-0.183693049559773,44
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","IND","India",0.175796774690854,26
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","IRL","Ireland",0.8465124214506,5
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","ISR","Israel",0.297577803367147,24
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","ITA","Italy",0.277198919385885,25
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","JPN","Japan",0.881920305518983,4
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","KAZ","Kazakhstan",-0.424839607602283,57
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","KEN","Kenya",-0.69852037315764,72
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","KOR","Korea, Rep.",0.706533483429805,9
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","KWT","Kuwait",0.0859641537827163,32
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","LKA","Sri Lanka",-0.665585962424834,70
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","LTU","Lithuania",-0.327905210836985,54
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","LUX","Luxembourg",0.454716919107115,16
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","LVA","Latvia",-0.307253674011055,52
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","MAR","Morocco",-0.471849908999259,61
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","MDA","Moldova",-0.615913485840661,66
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","MDG","Madagascar",-1.08209163185914,75
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","MEX","Mexico",-0.0156598703198365,37
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","MKD","North Macedonia",-0.662624019044606,69
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","MLT","Malta",0.0745310897939877,33
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","MUS","Mauritius",-0.648185665741621,68
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","MYS","Malaysia",0.392023282942396,20
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","NLD","Netherlands",0.721830805813552,8
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","NOR","Norway",0.444762298910345,17
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","NZL","New Zealand",0.0925728553530123,31
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","PAK","Pakistan",-0.743981138711306,74
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","PAN","Panama",-0.441480054628888,59
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","PER","Peru",-0.58730450357485,64
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","PHL","Philippines",-0.288210724173546,51
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","POL","Poland",-0.0787835831354369,39
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","PRT","Portugal",-0.0643941526540028,38
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","ROU","Romania",-0.198327458399067,46
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","RUS","Russian Federation",0.145125078341989,27
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","SGP","Singapore",1.01949835761655,2
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","SLV","El Salvador",-0.681322119011657,71
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","SVK","Slovak Republic",-0.154957949934067,41
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","SVN","Slovenia",-0.124859224041879,40
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","SWE","Sweden",0.652985462188184,11
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","THA","Thailand",0.094156305118592,29
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","TUN","Tunisia",-0.519930857468741,62
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","TUR","Turkiye",-0.176057715422556,43
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","UKR","Ukraine",-0.278606713844551,50
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","URY","Uruguay",-0.447141748529594,60
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","USA","United States",0.953810930832292,3
+"E06_2lpmm_Zscore_PesosIguales_Lin","1995-2024","ZAF","South Africa",0.0199905680923724,35
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","ARG","Argentina",37.1150373270025,46
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","AUS","Australia",52.5738600802905,22
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","AUT","Austria",54.6163704708647,18
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","BEL","Belgium",57.3399469897907,14
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","BGR","Bulgaria",34.5634052499285,50
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","BLR","Belarus",37.671087105266,44
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","BOL","Bolivia",20.2139812228891,74
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","BRA","Brazil",43.6474854765813,31
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","CAN","Canada",60.1022325061176,11
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","CHE","Switzerland",68.2519275218699,2
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","CHL","Chile",33.0830770440654,54
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","CHN","China",56.6443126252224,15
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","COL","Colombia",32.6860044798765,56
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","CRI","Costa Rica",26.4935150529977,62
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","CYP","Cyprus",36.7220028332263,48
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","CZE","Czechia",48.1595117716335,27
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","DEU","Germany",65.0623246012904,5
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","DNK","Denmark",54.3800233078084,19
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","EGY","Egypt, Arab Rep.",32.7420892709811,55
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","ESP","Spain",50.729393922932,25
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","EST","Estonia",37.1823516030472,45
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","FIN","Finland",58.4986484628339,13
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","FRA","France",60.0308270495457,12
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","GBR","United Kingdom",62.5618126575595,9
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","GEO","Georgia",23.0535349313925,67
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","GRC","Greece",36.9162514455876,47
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","GTM","Guatemala",23.5512019929703,66
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","HKG","Hong Kong SAR, China",53.9388943533717,20
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","HRV","Croatia",34.3467121418335,51
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","HUN","Hungary",45.7260949809021,29
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","IDN","Indonesia",37.6802531007929,43
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","IND","India",48.0360363354046,28
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","IRL","Ireland",64.4152499195256,6
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","ISR","Israel",55.465837291713,17
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","ITA","Italy",52.6244165339051,21
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","JPN","Japan",68.1608669075322,3
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","KAZ","Kazakhstan",31.5647538667934,58
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","KEN","Kenya",20.8643217794133,73
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","KOR","Korea, Rep.",64.218454939277,7
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","KWT","Kuwait",44.6426287051935,30
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","LKA","Sri Lanka",21.8661008512162,71
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","LTU","Lithuania",34.237879889705,52
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","LUX","Luxembourg",50.9146470666384,24
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","LVA","Latvia",32.1071151836855,57
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","MAR","Morocco",28.550431983471,59
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","MDA","Moldova",22.7543381824766,69
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","MDG","Madagascar",10.9271904123291,75
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","MEX","Mexico",42.7399623668877,34
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","MKD","North Macedonia",23.7304636829919,65
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","MLT","Malta",39.7437616404115,39
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","MUS","Mauritius",22.0133222640975,70
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","MYS","Malaysia",50.1297794114378,26
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","NLD","Netherlands",61.1242106139449,10
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","NOR","Norway",56.1117872449958,16
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","NZL","New Zealand",42.3059369865704,35
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","PAK","Pakistan",22.9240224092537,68
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","PAN","Panama",24.2339296179627,64
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","PER","Peru",25.1282986741701,63
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","PHL","Philippines",33.9476261295737,53
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","POL","Poland",43.4252140090784,32
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","PRT","Portugal",41.0693912581109,37
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","ROU","Romania",39.1257776082297,41
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","RUS","Russian Federation",51.8451074352835,23
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","SGP","Singapore",66.4021672690159,4
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","SLV","El Salvador",21.0881748799166,72
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","SVK","Slovak Republic",39.6368432067545,40
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","SVN","Slovenia",41.8898170017711,36
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","SWE","Sweden",62.7026578571739,8
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","THA","Thailand",43.3906673849062,33
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","TUN","Tunisia",28.4404660822718,60
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","TUR","Turkiye",38.9124219724527,42
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","UKR","Ukraine",36.5366408075806,49
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","URY","Uruguay",27.370369103893,61
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","USA","United States",68.6544090356454,1
+"E07_2lpmm_PCA_Global20_Lin","1995-2024","ZAF","South Africa",40.2481366374599,38
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","ARG","Argentina",30.3052678390474,43
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","AUS","Australia",41.5795071212848,19
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","AUT","Austria",39.5497595487479,21
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","BEL","Belgium",45.223123740509,11
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","BGR","Bulgaria",29.8010774389907,46
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","BLR","Belarus",32.2372965226162,35
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","BOL","Bolivia",18.8956504679118,70
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","BRA","Brazil",32.668845337793,34
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","CAN","Canada",50.8164501535472,2
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","CHE","Switzerland",49.44021422708,5
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","CHL","Chile",25.6928411341038,58
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","CHN","China",40.805428705297,20
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","COL","Colombia",29.8214054873755,45
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","CRI","Costa Rica",20.6551603085763,65
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","CYP","Cyprus",27.1107724836881,54
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","CZE","Czechia",36.6633962286938,27
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","DEU","Germany",46.0311778986985,10
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","DNK","Denmark",38.7737869157764,24
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","EGY","Egypt, Arab Rep.",28.059707116977,50
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","ESP","Spain",38.0309484615652,25
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","EST","Estonia",32.2094277737919,36
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","FIN","Finland",46.4361625617252,8
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","FRA","France",41.8345020891233,18
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","GBR","United Kingdom",46.4251278933203,9
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","GEO","Georgia",19.4665276848907,68
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","GRC","Greece",27.0923618417826,55
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","GTM","Guatemala",21.7784287133502,63
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","HKG","Hong Kong SAR, China",30.8537665221047,40
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","HRV","Croatia",28.5487655449624,49
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","HUN","Hungary",34.8565871794465,29
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","IDN","Indonesia",33.5639288465507,30
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","IND","India",44.3248575314224,13
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","IRL","Ireland",49.7406142880911,3
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","ISR","Israel",39.4478891258044,22
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","ITA","Italy",37.7166099705196,26
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","JPN","Japan",42.0391988924916,17
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","KAZ","Kazakhstan",26.9943471224566,57
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","KEN","Kenya",18.8331581531017,71
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","KOR","Korea, Rep.",44.8855381428849,12
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","KWT","Kuwait",39.1223094263883,23
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","LKA","Sri Lanka",19.0002451605504,69
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","LTU","Lithuania",30.2316017266902,44
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","LUX","Luxembourg",30.4249111315292,42
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","LVA","Latvia",28.0395458675403,51
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","MAR","Morocco",23.5144988954722,60
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","MDA","Moldova",18.3923229627052,73
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","MDG","Madagascar",9.78098960461973,75
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","MEX","Mexico",35.6940829902154,28
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","MKD","North Macedonia",20.8232198988722,64
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","MLT","Malta",27.5525488888623,53
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","MUS","Mauritius",16.8100139640733,74
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","MYS","Malaysia",44.1794780876591,14
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","NLD","Netherlands",46.8751274809801,7
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","NOR","Norway",43.3680813681905,15
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","NZL","New Zealand",30.4400714910538,41
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","PAK","Pakistan",20.1293428152261,66
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","PAN","Panama",18.7444200893538,72
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","PER","Peru",22.4651938144126,62
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","PHL","Philippines",29.091163650687,48
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","POL","Poland",33.3939625824535,32
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","PRT","Portugal",31.1224538427454,39
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","ROU","Romania",33.483004435708,31
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","RUS","Russian Federation",42.5650498374038,16
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","SGP","Singapore",53.7065250440041,1
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","SLV","El Salvador",19.6458398791571,67
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","SVK","Slovak Republic",31.9486496629453,37
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","SVN","Slovenia",31.6516378633623,38
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","SWE","Sweden",49.4459785212502,4
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","THA","Thailand",29.1995919580489,47
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","TUN","Tunisia",24.047751954771,59
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","TUR","Turkiye",27.5567969910942,52
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","UKR","Ukraine",27.0796191235331,56
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","URY","Uruguay",22.9209037571803,61
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","USA","United States",48.5746904230766,6
+"E08_2lpmm_PCA_Global20_Geom","1995-2024","ZAF","South Africa",33.2551226882728,33
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","ARG","Argentina",29.717984190587,54
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","AUS","Australia",51.247245908778,18
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","AUT","Austria",49.9831876513173,20
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","BEL","Belgium",53.3995626636254,14
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","BGR","Bulgaria",31.3731176891165,49
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","BLR","Belarus",30.2887533584676,51
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","BOL","Bolivia",19.3705237904004,74
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","BRA","Brazil",40.1641345331841,34
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","CAN","Canada",58.3438550561424,9
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","CHE","Switzerland",69.1027603740369,1
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","CHL","Chile",34.5162126731389,43
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","CHN","China",52.9061760896966,16
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","COL","Colombia",29.8276043424526,53
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","CRI","Costa Rica",22.0150169280153,66
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","CYP","Cyprus",38.1831668295474,38
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","CZE","Czechia",41.3576619224137,29
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","DEU","Germany",59.4887191067613,6
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","DNK","Denmark",52.2284969763097,17
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","EGY","Egypt, Arab Rep.",28.126444551745,57
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","ESP","Spain",48.566236763443,24
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","EST","Estonia",33.8722692590106,45
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","FIN","Finland",51.233069580765,19
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","FRA","France",55.1631246822183,13
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","GBR","United Kingdom",61.2234910179252,5
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","GEO","Georgia",21.706571269415,69
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","GRC","Greece",33.9436423373241,44
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","GTM","Guatemala",22.7407163876076,64
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","HKG","Hong Kong SAR, China",57.3669815130903,12
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","HRV","Croatia",31.3469157601912,50
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","HUN","Hungary",40.2654980792524,33
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","IDN","Indonesia",33.7126250510626,46
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","IND","India",42.6805778377543,27
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","IRL","Ireland",58.3576270397385,8
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","ISR","Israel",46.135366123575,25
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","ITA","Italy",49.031205311353,23
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","JPN","Japan",65.5311010382355,3
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","KAZ","Kazakhstan",26.4630740550592,59
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","KEN","Kenya",20.0395897791813,73
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","KOR","Korea, Rep.",58.3700744788685,7
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","KWT","Kuwait",40.784459848648,30
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","LKA","Sri Lanka",21.8051179295465,67
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","LTU","Lithuania",29.3420985559584,55
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","LUX","Luxembourg",49.9225435847046,21
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","LVA","Latvia",30.1206612026401,52
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","MAR","Morocco",25.1720867004303,62
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","MDA","Moldova",20.344657590359,71
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","MDG","Madagascar",9.45102629793904,75
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","MEX","Mexico",38.8995173816373,36
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","MKD","North Macedonia",21.7291381283581,68
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","MLT","Malta",38.2039090784042,37
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","MUS","Mauritius",22.5416221424384,65
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","MYS","Malaysia",49.3621458217558,22
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","NLD","Netherlands",58.0806094664235,10
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","NOR","Norway",53.2479723153527,15
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","NZL","New Zealand",40.6990287127147,31
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","PAK","Pakistan",20.2854922420448,72
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","PAN","Panama",25.6610514373331,61
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","PER","Peru",23.114186456191,63
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","PHL","Philippines",29.2732594566203,56
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","POL","Poland",37.4940957726454,39
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","PRT","Portugal",39.0190545896421,35
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","ROU","Romania",33.0677814033663,47
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","RUS","Russian Federation",44.1873846559274,26
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","SGP","Singapore",64.9768826557453,4
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","SLV","El Salvador",20.6975340082075,70
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","SVK","Slovak Republic",35.1424701512234,42
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","SVN","Slovenia",36.5516784764133,40
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","SWE","Sweden",57.9986311634511,11
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","THA","Thailand",40.4836853771544,32
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","TUN","Tunisia",26.4992316522838,58
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","TUR","Turkiye",35.4012263664584,41
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","UKR","Ukraine",32.0110421212246,48
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","URY","Uruguay",25.8810427889198,60
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","USA","United States",67.3396288268457,2
+"E09_rfpuro_MM_Varimax_Geom","1995-2024","ZAF","South Africa",41.8480142013446,28
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","ARG","Argentina",32.2913231955967,52
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","AUS","Australia",51.35506568759,19
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","AUT","Austria",50.9613321999742,20
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","BEL","Belgium",53.9768294731654,14
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","BGR","Bulgaria",32.4500282277196,50
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","BLR","Belarus",34.5331906706104,48
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","BOL","Bolivia",20.7493004045366,73
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","BRA","Brazil",40.4792253596161,34
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","CAN","Canada",58.5163251714807,12
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","CHE","Switzerland",69.6163907323151,1
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","CHL","Chile",35.0353178217167,46
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","CHN","China",53.6911366626843,16
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","COL","Colombia",31.4313555055405,54
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","CRI","Costa Rica",23.9425220618572,63
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","CYP","Cyprus",39.2672473518725,37
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","CZE","Czechia",43.5312163082299,28
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","DEU","Germany",60.2386881159385,6
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","DNK","Denmark",52.6590161651206,18
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","EGY","Egypt, Arab Rep.",29.2529916204819,58
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","ESP","Spain",48.8463002505822,25
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","EST","Estonia",35.0809207922378,45
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","FIN","Finland",53.3399940164162,17
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","FRA","France",55.8889664111151,13
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","GBR","United Kingdom",61.9800521912648,5
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","GEO","Georgia",22.3716109959105,69
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","GRC","Greece",34.5499813370173,47
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","GTM","Guatemala",23.2563015678797,66
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","HKG","Hong Kong SAR, China",59.502437693433,8
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","HRV","Croatia",32.3334410164109,51
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","HUN","Hungary",41.4115205266824,32
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","IDN","Indonesia",35.4107254035257,43
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","IND","India",44.0669605253023,27
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","IRL","Ireland",59.4686093699095,9
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","ISR","Israel",49.3926070466073,24
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","ITA","Italy",49.4220235524857,23
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","JPN","Japan",65.8867115967088,3
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","KAZ","Kazakhstan",29.8523392703962,57
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","KEN","Kenya",20.3996098958923,74
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","KOR","Korea, Rep.",59.6464701450405,7
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","KWT","Kuwait",42.0280119754873,30
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","LKA","Sri Lanka",22.4015721908984,68
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","LTU","Lithuania",31.5292294567389,53
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","LUX","Luxembourg",50.9581773513532,21
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","LVA","Latvia",30.9357799070745,55
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","MAR","Morocco",25.578730507628,62
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","MDA","Moldova",21.4724789903858,70
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","MDG","Madagascar",10.2029477182467,75
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","MEX","Mexico",39.6983868297872,35
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","MKD","North Macedonia",22.4296015574495,67
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","MLT","Malta",39.0029438544072,38
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","MUS","Mauritius",23.6007115391639,65
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","MYS","Malaysia",49.7226223393549,22
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","NLD","Netherlands",58.5285016432489,11
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","NOR","Norway",53.9443317563332,15
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","NZL","New Zealand",41.0596735737597,33
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","PAK","Pakistan",20.9050844065777,72
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","PAN","Panama",27.6097489638731,59
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","PER","Peru",23.6428017239641,64
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","PHL","Philippines",30.3309322104942,56
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","POL","Poland",38.739549664141,39
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","PRT","Portugal",39.3272822498283,36
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","ROU","Romania",35.2615108476902,44
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","RUS","Russian Federation",46.1204147629741,26
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","SGP","Singapore",65.123150599188,4
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","SLV","El Salvador",21.2859472452206,71
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","SVK","Slovak Republic",36.8730695794453,41
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","SVN","Slovenia",38.4707118467281,40
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","SWE","Sweden",58.8952832090857,10
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","THA","Thailand",41.4681593519555,31
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","TUN","Tunisia",27.0830642721059,60
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","TUR","Turkiye",36.4911613778677,42
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","UKR","Ukraine",33.5130069134546,49
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","URY","Uruguay",26.7654036663509,61
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","USA","United States",68.0905679371512,2
+"E10_rfpuro_MM_Varimax_Lin","1995-2024","ZAF","South Africa",43.0261144883359,29

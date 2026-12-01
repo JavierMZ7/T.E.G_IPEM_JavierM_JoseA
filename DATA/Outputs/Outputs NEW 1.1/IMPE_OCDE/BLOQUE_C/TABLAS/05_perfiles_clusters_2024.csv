@@ -1,0 +1,5 @@
+"cluster_id","tipologia","n_paises","impe_medio","impe_min","impe_max","prod_medio","fin_medio","tech_medio","paises_ejemplo"
+1,"Nivel 1: Potencias Multidimensionales",14,62.87,54.1,70.42,56.8,60.44,73.41,"USA, CHE, JPN, KOR, SGP, CHN"
+2,"Nivel 2: Economías Avanzadas / Especializadas",21,49.93,38.06,59.6,48.94,45.97,58.06,"HKG, NLD, NOR, BEL, FIN, IND"
+3,"Nivel 3: Potencias Emergentes / Intermedias",22,39.1,33.04,43.99,46.67,28.19,46.54,"POL, MEX, NZL, HUN, TUR, SVK"
+4,"Nivel 4: Economías en Desarrollo / Rezago",18,27.26,15.01,33.45,30.68,23.57,30.01,"URY, MAR, GEO, CRI, PAN, MKD"

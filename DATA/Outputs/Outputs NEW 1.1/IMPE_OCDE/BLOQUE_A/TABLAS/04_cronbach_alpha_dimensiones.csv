@@ -1,0 +1,7 @@
+"modelo","dimension","n_indicadores","cronbach_alpha","sd_entre_imp","cor_media_pares","cumple_umbral_070"
+"dep25_2l_pmm","Productiva",7,0.1798,0.0082,0.0304,FALSE
+"dep25_2l_pmm","Financiera",5,0.7463,0.022,0.3726,TRUE
+"dep25_2l_pmm","Tecnologica",8,0.8685,0.0087,0.4547,TRUE
+"dep25_rf_puro","Productiva",7,0.1918,0.0035,0.0328,FALSE
+"dep25_rf_puro","Financiera",5,0.7766,0.0025,0.4102,TRUE
+"dep25_rf_puro","Tecnologica",8,0.8785,0.0014,0.4748,TRUE
